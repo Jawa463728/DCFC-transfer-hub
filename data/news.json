@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-28T10:56:44.424Z",
+  "updatedAt": "2026-11-28T18:44:59.410Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 34,
-  "targetCount": 12,
+  "storyCount": 35,
+  "targetCount": 13,
   "targets": [
     {
       "name": "Isaac Gordon",
-      "score": 60,
+      "score": 59,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,7 +98,7 @@
     },
     {
       "name": "West Ham",
-      "score": 48,
+      "score": 46,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -110,8 +110,21 @@
       "isNew": false
     },
     {
+      "name": "Lancashire Telegraph",
+      "score": 42,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Lancashire Telegraph",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-11-27T11:01:41.000Z",
+      "firstSeen": "2026-11-28T18:44:59.410Z",
+      "isNew": true
+    },
+    {
       "name": "Back Isaac Gordon",
-      "score": 40,
+      "score": 38,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,7 +137,7 @@
     },
     {
       "name": "Long Loan",
-      "score": 40,
+      "score": 38,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -179,6 +192,23 @@
       "players": []
     },
     {
+      "id": "YmxhY2tidXJuIHJvdmVycyBjb25maXJtIGxvbmcgYW",
+      "title": "Blackburn Rovers confirm long-anticipated signing from Derby County - Lancashire Telegraph",
+      "description": "Blackburn Rovers confirm long-anticipated signing from Derby County &nbsp;&nbsp; Lancashire Telegraph",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWRXVk44RzVhdThZTW9pTlV3Q0lRZ1pna2lPWFB1Z3JmWVlwbDUxMjhoal9Bak5zalh1dWgwcnZVQ3ZYVXdVOE1wcW1KRjJUR3BVRXFtQmFkVEJkb3N3NFJDLWpEaENzd0J3cms3RXo2LUFxS3lYWGtCRENFRHBqQkJCcEExM0p1amlaazRPa2gtOGQxanI5N19lX1dVOWh1?oc=5",
+      "source": "Lancashire Telegraph",
+      "published": "2026-11-27T11:01:41.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Lancashire Telegraph"
+      ]
+    },
+    {
       "id": "Z2F0ZXNoZWFkIHNpZ24gZGVyYnkgY291bnR5IGZ1bG",
       "title": "Gateshead Sign Derby County Full-Back Isaac Gordon on Month-Long Loan - SSBCrack",
       "description": "Gateshead Sign Derby County Full-Back Isaac Gordon on Month-Long Loan &nbsp;&nbsp; SSBCrack",
@@ -212,6 +242,21 @@
       "players": [
         "Isaac Gordon"
       ]
+    },
+    {
+      "id": "YWNhZGVteSBnb3Jkb24gaGVhZHMgdG8gZ2F0ZXNoZW",
+      "title": "ACADEMY: Gordon heads to Gateshead on youth loan - Derby County",
+      "description": "ACADEMY: Gordon heads to Gateshead on youth loan &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDFFR3BVRGIxY0J6eUYtaUVZOXIyM2lENjkzazd1Y1FmSVVsUnlTZDlUcHJ5S1F5VDhoQUtKT0ZnMnRlUzNvMm81ME1XQzkxTkx2N2pWbF9YaEhLcDZkMVdhMGRCQ3FubVF6d0pFck9DbWxXQWxGbkE2TEZ6dWJGS3JoMFMzT1R2Sk1N?oc=5",
+      "source": "Derby County",
+      "published": "2026-11-26T18:03:21.000Z",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
     },
     {
       "id": "d2VzdCBoYW0gbXVzdCBwdXNoIHRvIHNpZ24gZGVyYn",
@@ -684,23 +729,6 @@
       "edition": "de",
       "overseas": true,
       "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHUxOCB3ZXJ0dm9sbHN0ZSBhYm",
-      "title": "Derby County U18 - Wertvollste Abgänge | Seite 2 - Transfermarkt",
-      "description": "Derby County U18 - Wertvollste Abgänge | Seite 2 &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1l1ako5MXp3cldkZEJDSHZBUjBkODdnMHp2RVNSVGdKOXpuOGp4N1c5cTdnMDkxOUhaT2swaDBiOGJsNzBNV0VWVjdDOHp5M3VGenR5VzJHQnRLdEEySS02OGlGWU00SXVtNmZPOWFyWFdkS3lacGY4SXNNWmxEc29abEN3S2owbzh3dVItRFhlSndXUE9BcURZNFlUdURYbVI2eEhJcThSSVJjSm9KMGRHNWN0RmNBbGc?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-11-07T18:30:23.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
-      "players": [
-        "Wertvollste Abgänge"
-      ]
     }
   ]
 }
