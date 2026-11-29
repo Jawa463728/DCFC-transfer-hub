@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-11-29T16:22:05.539Z",
+  "updatedAt": "2026-11-29T22:46:33.404Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 34,
-  "targetCount": 12,
+  "storyCount": 35,
+  "targetCount": 10,
   "targets": [
-    {
-      "name": "Isaac Gordon",
-      "score": 53,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "BBC",
-      "bestSourceScore": 94,
-      "maxLikelihood": 72,
-      "lastMention": "2026-11-26T18:58:03.000Z",
-      "firstSeen": "2026-11-27T02:50:46.477Z",
-      "isNew": false
-    },
     {
       "name": "Turki Al-",
       "score": 53,
@@ -29,6 +16,19 @@
       "maxLikelihood": 73,
       "lastMention": "2026-11-24T15:10:00.000Z",
       "firstSeen": "2026-11-25T09:09:44.534Z",
+      "isNew": false
+    },
+    {
+      "name": "Isaac Gordon",
+      "score": 52,
+      "status": "Fading",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "BBC",
+      "bestSourceScore": 94,
+      "maxLikelihood": 72,
+      "lastMention": "2026-11-26T18:58:03.000Z",
+      "firstSeen": "2026-11-27T02:50:46.477Z",
       "isNew": false
     },
     {
@@ -53,34 +53,8 @@
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 68,
-      "lastMention": "2026-11-21T15:25:27.000Z",
+      "lastMention": "2026-11-21T08:00:00.000Z",
       "firstSeen": "2026-11-21T23:56:49.551Z",
-      "isNew": false
-    },
-    {
-      "name": "Jacob Widell Zetterstrom",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-11-19T16:38:33.000Z",
-      "firstSeen": "2026-11-19T19:00:16.192Z",
-      "isNew": false
-    },
-    {
-      "name": "Owen Eames",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-11-19T16:38:33.000Z",
-      "firstSeen": "2026-11-19T19:00:16.192Z",
       "isNew": false
     },
     {
@@ -98,7 +72,7 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 36,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -111,8 +85,8 @@
     },
     {
       "name": "Back Isaac Gordon",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "SSBCrack",
@@ -124,8 +98,8 @@
     },
     {
       "name": "Long Loan",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "SSBCrack",
@@ -176,6 +150,21 @@
       "status": "rumour",
       "edition": "it",
       "overseas": true,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGJyZWFraW5nIG5ld3MgdHJhbn",
+      "title": "Derby County breaking news, transfer rumours, team-updates, line-ups, fixtures, player ratings, live match coverage, injury news, results, stats, photos and videos on DerbyshireLive - Derbyshire Live",
+      "description": "Derby County breaking news, transfer rumours, team-updates, line-ups, fixtures, player ratings, live match coverage, injury news, results, stats, photos and videos on DerbyshireLive &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyUWJaeS1zOXo3YXJ1cWhxdDhMUjdoTTJtQktiWkdtNE5YN3RGZURIUEFQSGd1ZXU5cFA0cFRUaE5kRmtlTzY2OVhIQ1l5TlkyZmVyM3AzcnF4dVJoYlNqa1hXTDNCQQ?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-11-27T14:09:29.000Z",
+      "reputation": 87,
+      "likelihood": 57,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
       "players": []
     },
     {
@@ -232,7 +221,7 @@
       "id": "aXNhYWMgZ29yZG9uIGdhdGVzaGVhZCBzaWduIGZ1bG",
       "title": "Isaac Gordon: Gateshead sign full-back on loan from Derby County - BBC",
       "description": "Isaac Gordon: Gateshead sign full-back on loan from Derby County &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14SS1fUldqcWozMTdtc0szVWhqTEMyeXRJRDhERGotay1HdWdrSEJxMXp2cnFwSnBwZXhWcnQteDRBcEdPQzMyYW1XNFhDczdFXzUwWjVlcnh1N1ZhLTk2a2VtQlVNbDVrald3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RW1VQ1hxZGdHSHQ3NE1sdFFaQ0hXZUpvaEJMdXRqS1FPbGlSQmZKbFRVOVBDZTB1aHh0NDVScUxONm1HczNUVWpWeVZJRTNpRmZBSDlYaHhySXFnekxCSzJCUHM3b3Vk?oc=5",
       "source": "BBC",
       "published": "2026-11-26T18:58:03.000Z",
       "reputation": 94,
@@ -338,7 +327,7 @@
       "likelihood": 68,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": [
         "Bobby Clark"
@@ -365,7 +354,7 @@
       "description": "Patrick Agyemang faces Derby County SOS as major January transfer question looms &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjFHYkwtaGpYZ1pKT2ZmVDVqeFAyTkFPdkNvRGdGRVZ1ZmFsTHhMVkF6dmpCSG9wTjVZSW4tUTJNOHNwSUZWWlBuSGNfVWZsc2h1eWFPbUgtWi1pXzdHRElMcFRLS2lFMDFPakRaTVNWbW5GaFJCWmdpaWZjTGI4T3RDYUl2ZmtJZ2R5Nk04VU13UTdpTWRSWHFTOW9LNno2VmFDdFY5VlNHUdIBrwFBVV95cUxOUnM1V3Z2NFBoR0ZxS1lFTTkxMnR2MXBDQk9lZV85R05YMWVPUGpUalNoUVNFdkF6X28yU3ZnUWFOQTVtRGZNc1U1YnNKR1Y3dE12dGMzSE1HZjVURHprQ2xIU25mOHg0VHgtVE1PUVRKbXh4SHQxcWF5MDdQWjN2cXNhWEQ0dnRxZHN6MlF1NUJXb3l5M3lJU3Z0RV93V1FySUdzNzBfZzNaWnpGM1hn?oc=5",
       "source": "Derbyshire Live",
-      "published": "2026-11-21T15:25:27.000Z",
+      "published": "2026-11-21T08:00:00.000Z",
       "reputation": 87,
       "likelihood": 68,
       "ratingLabel": "Watch",
