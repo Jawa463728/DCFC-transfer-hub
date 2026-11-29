@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-28T18:44:59.410Z",
+  "updatedAt": "2026-11-29T00:05:15.908Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 35,
+  "storyCount": 33,
   "targetCount": 13,
   "targets": [
     {
       "name": "Isaac Gordon",
-      "score": 59,
+      "score": 57,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,7 +98,7 @@
     },
     {
       "name": "West Ham",
-      "score": 46,
+      "score": 45,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 42,
+      "score": 40,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,7 +124,7 @@
     },
     {
       "name": "Back Isaac Gordon",
-      "score": 38,
+      "score": 37,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -137,7 +137,7 @@
     },
     {
       "name": "Long Loan",
-      "score": 38,
+      "score": 37,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -274,21 +274,6 @@
       "players": [
         "West Ham"
       ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGJyZWFraW5nIG5ld3MgdHJhbn",
-      "title": "Derby County breaking news, transfer rumours, team-updates, line-ups, fixtures, player ratings, live match coverage, injury news, results, stats, photos and videos on DerbyshireLive - Derbyshire Live",
-      "description": "Derby County breaking news, transfer rumours, team-updates, line-ups, fixtures, player ratings, live match coverage, injury news, results, stats, photos and videos on DerbyshireLive &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyUWJaeS1zOXo3YXJ1cWhxdDhMUjdoTTJtQktiWkdtNE5YN3RGZURIUEFQSGd1ZXU5cFA0cFRUaE5kRmtlTzY2OVhIQ1l5TlkyZmVyM3AzcnF4dVJoYlNqa1hXTDNCQQ?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-25T11:59:10.000Z",
-      "reputation": 87,
-      "likelihood": 57,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
     },
     {
       "id": "ZGVyYnkgY291bnR5IG5lZWQgbW9yZSBmcm9tIHN1bW",
@@ -714,21 +699,6 @@
         "Bobby Clark's",
         "David Clowes"
       ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHUyMSB0cmFuc2ZlcnN0ciBtZS",
-      "title": "Derby County U21 - Transferströme | Seite 2 - Transfermarkt",
-      "description": "Derby County U21 - Transferströme | Seite 2 &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcm1yNmYzSC13cHpzVm01aWVEN1ZVNDVGQXF1Tm1aU09HN3M4VlZoc2ZkbHNNQUI5SFAzTFdfSG5yZGZSbTg3TWVLdFB6Zi1nLVQyekloS3ExWjhJT2lxdGJGdHprdUtFMlpEWU1VcndLbmFEWkNkaVFIWmZtbXFRTVowZzRvVXN4?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-11-07T22:21:55.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
-      "players": []
     }
   ]
 }
