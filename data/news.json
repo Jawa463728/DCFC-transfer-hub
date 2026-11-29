@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T07:15:02.878Z",
+  "updatedAt": "2026-11-29T16:22:05.539Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 33,
-  "targetCount": 13,
+  "storyCount": 34,
+  "targetCount": 12,
   "targets": [
     {
       "name": "Isaac Gordon",
-      "score": 55,
+      "score": 53,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -75,7 +75,7 @@
       "score": 49,
       "status": "Fading",
       "independentReports": 1,
-      "totalStories": 2,
+      "totalStories": 1,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 68,
@@ -84,22 +84,9 @@
       "isNew": false
     },
     {
-      "name": "Kenzo Goudmijn",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-11-19T08:00:00.000Z",
-      "firstSeen": "2026-11-19T19:00:16.192Z",
-      "isNew": false
-    },
-    {
       "name": "West Ham",
       "score": 43,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Football League World",
@@ -111,7 +98,7 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 39,
+      "score": 36,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,7 +111,7 @@
     },
     {
       "name": "Back Isaac Gordon",
-      "score": 35,
+      "score": 33,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -137,7 +124,7 @@
     },
     {
       "name": "Long Loan",
-      "score": 35,
+      "score": 33,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -176,6 +163,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IHdhdGZvcmQgcHJvbm9zdGljby",
+      "title": "Derby County-Watford: Pronostico e Quote Championship – 28/11/2026 - ToffeeWeb",
+      "description": "Derby County-Watford: Pronostico e Quote Championship – 28/11/2026 &nbsp;&nbsp; ToffeeWeb",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1lRcFpDLWltekdhQ3ZOMVV2aDZLZVVmQWF2Skc4X1JQVjNOWGpvazg5b3lVckJUYXQzNWhHM281ZjhsaFVTZ1Vkdlg2X0N6MndZU0tCdEtCa0JUNEp0QU5JVTk3Y3BUUWdnNkV2NWMxYWxxeVVTenFKdUlZMDBrbXpkQzhYSG1wdURjY29qc1F6Yy11UlRhVQ?oc=5",
+      "source": "ToffeeWeb",
+      "published": "2026-11-28T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "it",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "ZGVyYnkgY291bnR5IHJlYWNoIHRyYW5zZmVyIGFncm",
       "title": "Derby County reach transfer agreement as long-term contract signed - Derbyshire Live",
@@ -230,7 +232,7 @@
       "id": "aXNhYWMgZ29yZG9uIGdhdGVzaGVhZCBzaWduIGZ1bG",
       "title": "Isaac Gordon: Gateshead sign full-back on loan from Derby County - BBC",
       "description": "Isaac Gordon: Gateshead sign full-back on loan from Derby County &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RW1VQ1hxZGdHSHQ3NE1sdFFaQ0hXZUpvaEJMdXRqS1FPbGlSQmZKbFRVOVBDZTB1aHh0NDVScUxONm1HczNUVWpWeVZJRTNpRmZBSDlYaHhySXFnekxCSzJCUHM3b3Vk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14SS1fUldqcWozMTdtc0szVWhqTEMyeXRJRDhERGotay1HdWdrSEJxMXp2cnFwSnBwZXhWcnQteDRBcEdPQzMyYW1XNFhDczdFXzUwWjVlcnh1N1ZhLTk2a2VtQlVNbDVrald3?oc=5",
       "source": "BBC",
       "published": "2026-11-26T18:58:03.000Z",
       "reputation": 94,
