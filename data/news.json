@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T00:05:15.908Z",
+  "updatedAt": "2026-11-29T07:15:02.878Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 33,
@@ -7,8 +7,8 @@
   "targets": [
     {
       "name": "Isaac Gordon",
-      "score": 57,
-      "status": "Developing",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "BBC",
@@ -98,7 +98,7 @@
     },
     {
       "name": "West Ham",
-      "score": 45,
+      "score": 43,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 40,
+      "score": 39,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -120,11 +120,11 @@
       "maxLikelihood": 43,
       "lastMention": "2026-11-27T11:01:41.000Z",
       "firstSeen": "2026-11-28T18:44:59.410Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Back Isaac Gordon",
-      "score": 37,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -137,7 +137,7 @@
     },
     {
       "name": "Long Loan",
-      "score": 37,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
