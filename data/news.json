@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T03:46:48.407Z",
+  "updatedAt": "2026-11-30T14:36:40.049Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 35,
@@ -72,8 +72,8 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 34,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Lancashire Telegraph",
@@ -137,6 +137,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "d2h5IHBhdHJpY2sgYWd5ZW1hbmcgcyByZXR1cm4gd2",
+      "title": "Why Patrick Agyemang’s return will be crucial in Derby County's bid to fend off Championship relegation - The72",
+      "description": "Why Patrick Agyemang’s return will be crucial in Derby County's bid to fend off Championship relegation &nbsp;&nbsp; The72",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMklGd29aeEtiV2hTOVQxanV6UXY0ZVVpOGZZdFJLcTU2MExsT1ZJNTVuc0NzWkFIWlE2T3FLbTRBNDItVVBCS2QwOEN5bVo0YlhJQXJBY2tmelJnTkV6dlhCMnRKSzhVVFk3VFZSalZzT0N3Vmc3NVVkSVgwbGhLdzFhTGMwdUN2X1U4S09oTkJveF9GMGJxc1QzOGkxQjF6V0VjSndqMzNsZ05nei0wSGpKOC1DajJPaVRuUjNEUE1LT2JKdDZMOVRXY2NZUQ?oc=5",
+      "source": "The72",
+      "published": "2026-11-30T09:48:00.000Z",
+      "reputation": 66,
+      "likelihood": 62,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGNvbnNpZGVyIG1vdmUgZm9yIG",
+      "title": "Derby County consider move for Championship promotion-winner as John Eustace pressure persists - The72",
+      "description": "Derby County consider move for Championship promotion-winner as John Eustace pressure persists &nbsp;&nbsp; The72",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMzJuU2dESjk5VVB1bnptM3hqVzBXUlJVcFp0ZVNjRjFBZU9ZTFQ2YzFTNW1nTTczNXpkTHlrcDVjS3hhUGV1WF9OODlIak5ZYmJycGhUc3RJTDlZNXA5bjdQd3d1cjVySkpZR0psRm00ZWh5T2hkV3dBc1g5aTFJUGNfbEQ?oc=5",
+      "source": "The72",
+      "published": "2026-11-30T07:00:00.000Z",
+      "reputation": 66,
+      "likelihood": 54,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
     {
       "id": "ZGVyYnkgY291bnR5IHdhdGZvcmQgcHJvbm9zdGljby",
       "title": "Derby County-Watford: Pronostico e Quote Championship – 28/11/2026 - ToffeeWeb",
@@ -327,7 +357,7 @@
       "likelihood": 68,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Bobby Clark"
@@ -657,39 +687,6 @@
       "edition": "de",
       "overseas": true,
       "players": []
-    },
-    {
-      "id": "YWRkcyBxdWFsaXR5IGxvYW4gbWFuYWdlciBrZWVuIH",
-      "title": "‘Adds quality’: Loan manager keen to keep Derby County player - The72",
-      "description": "‘Adds quality’: Loan manager keen to keep Derby County player &nbsp;&nbsp; The72",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRkgxLURjZUl1eTNZVEhoT0NPcy1vVWZWSVpoTFFDZFVWNXY4S3djLXNFR09ibG1PaTlFd1pkSTBONm41SFRkN0lkQVhoMUw2bVFVUmJLZm11UjhNSEZnT2NwaHhWdmJIOWlUaE1kdDcyWEdjU2EtQUdKdlFPc1dYWFVWd0txMDZ5VFZUYmhmRzdwY3c?oc=5",
-      "source": "The72",
-      "published": "2026-11-09T12:21:00.000Z",
-      "reputation": 66,
-      "likelihood": 54,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "Ym9iYnkgY2xhcmsgcyB0cmFuc2ZlciB2YWx1ZSBzb2",
-      "title": "Bobby Clark's transfer value soars again in huge boost for Derby County and David Clowes - Derbyshire Live",
-      "description": "Bobby Clark's transfer value soars again in huge boost for Derby County and David Clowes &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcU9VS2V0QktsbV95LVdNZUxTQVVOMmtYUm40cVBWaU93YTRCUnFnMXprU0o2QnJkSUJsOGIwcno5ZGFVX3FGRTRKWFJJQmxWaTZ4Y1dYcW5pekI2Znp2MkpfdzRNekNiRTFHT3Q2aEJsbkY1V3QyNl9KbENLSXV3VGlISlU1VWNkQnZDV1VycklycVpscW5Vd08tTzFtUTVjZ1ZfMVJ6bw?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-09T10:47:00.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Bobby Clark's",
-        "David Clowes"
-      ]
     }
   ]
 }
