@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T23:44:20.364Z",
+  "updatedAt": "2026-12-02T18:34:56.488Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 35,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "Jack Thompson",
-      "score": 66,
+      "score": 61,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,11 +16,11 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-01T18:41:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Pride Park",
-      "score": 66,
+      "score": 61,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -29,11 +29,11 @@
       "maxLikelihood": 62,
       "lastMention": "2026-12-01T12:18:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Gary Rowett",
-      "score": 62,
+      "score": 58,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -42,7 +42,7 @@
       "maxLikelihood": 57,
       "lastMention": "2026-12-01T14:04:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Turki Al-",
@@ -84,19 +84,6 @@
       "isNew": false
     },
     {
-      "name": "Lancashire Telegraph",
-      "score": 47,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 2,
-      "bestSource": "Lancashire Telegraph",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-01T11:00:00.000Z",
-      "firstSeen": "2026-11-28T18:44:59.410Z",
-      "isNew": false
-    },
-    {
       "name": "West Ham",
       "score": 43,
       "status": "Fading",
@@ -107,6 +94,19 @@
       "maxLikelihood": 73,
       "lastMention": "2026-11-26T07:40:13.000Z",
       "firstSeen": "2026-11-27T02:50:46.477Z",
+      "isNew": false
+    },
+    {
+      "name": "Lancashire Telegraph",
+      "score": 42,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 2,
+      "bestSource": "Lancashire Telegraph",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-01T11:00:00.000Z",
+      "firstSeen": "2026-11-28T18:44:59.410Z",
       "isNew": false
     },
     {
@@ -360,7 +360,7 @@
       "id": "aXNhYWMgZ29yZG9uIGdhdGVzaGVhZCBzaWduIGZ1bG",
       "title": "Isaac Gordon: Gateshead sign full-back on loan from Derby County - BBC",
       "description": "Isaac Gordon: Gateshead sign full-back on loan from Derby County &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14SS1fUldqcWozMTdtc0szVWhqTEMyeXRJRDhERGotay1HdWdrSEJxMXp2cnFwSnBwZXhWcnQteDRBcEdPQzMyYW1XNFhDczdFXzUwWjVlcnh1N1ZhLTk2a2VtQlVNbDVrald3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RW1VQ1hxZGdHSHQ3NE1sdFFaQ0hXZUpvaEJMdXRqS1FPbGlSQmZKbFRVOVBDZTB1aHh0NDVScUxONm1HczNUVWpWeVZJRTNpRmZBSDlYaHhySXFnekxCSzJCUHM3b3Vk?oc=5",
       "source": "BBC",
       "published": "2026-11-26T18:58:03.000Z",
       "reputation": 94,
