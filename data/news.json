@@ -1,14 +1,27 @@
 {
-  "updatedAt": "2026-12-02T18:34:56.488Z",
+  "updatedAt": "2026-12-03T19:57:59.757Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 35,
-  "targetCount": 12,
+  "storyCount": 38,
+  "targetCount": 14,
   "targets": [
     {
-      "name": "Jack Thompson",
-      "score": 61,
+      "name": "Carlton Morris",
+      "score": 67,
       "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-03T16:30:00.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
+      "isNew": true
+    },
+    {
+      "name": "Jack Thompson",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -20,27 +33,14 @@
     },
     {
       "name": "Pride Park",
-      "score": 61,
-      "status": "Developing",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "The72",
       "bestSourceScore": 96,
       "maxLikelihood": 62,
       "lastMention": "2026-12-01T12:18:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": false
-    },
-    {
-      "name": "Gary Rowett",
-      "score": 58,
-      "status": "Developing",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 57,
-      "lastMention": "2026-12-01T14:04:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
     },
@@ -71,6 +71,32 @@
       "isNew": false
     },
     {
+      "name": "Gary Rowett",
+      "score": 51,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 57,
+      "lastMention": "2026-12-01T14:04:00.000Z",
+      "firstSeen": "2026-12-01T23:44:20.364Z",
+      "isNew": false
+    },
+    {
+      "name": "Andreas Weimann",
+      "score": 49,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-03T16:44:54.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
+      "isNew": true
+    },
+    {
       "name": "Bobby Clark",
       "score": 49,
       "status": "Fading",
@@ -98,7 +124,7 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 42,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 2,
@@ -164,6 +190,40 @@
   ],
   "stories": [
     {
+      "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
+      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - www.footballtransfers.com",
+      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZW1PVDVLNFhIbFIxQ0lvUUFnbmZXNUY0Mk1lV09fdTVfZFNGVjlHMkl1dWRrdWpmT3pycERCQ3FtRTFfLXVUeTkxVGY5bzhOaHZCTDdMeExibDAyb2xTMjBYZnJZakNscThVUmd6azdqWEtlaWtnZV94LTR3aXdCYy0yci1ISC1scDdVZC13RGpxS3ZwS2FiNmpsZGFrbmVPLTZXdnRnZw?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-03T16:44:54.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "nl",
+      "overseas": true,
+      "players": [
+        "Andreas Weimann"
+      ]
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
+      "title": "Derby County press conference notebook: Transfer plans, contract hope and Carlton Morris backing - Derbyshire Live",
+      "description": "Derby County press conference notebook: Transfer plans, contract hope and Carlton Morris backing &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0dTVUkwTVlGV3FMVkpSXzN5VVpfLUZNT2J6U0Yybm1ZdXRwOHJUbUZrS0NKNEU4WXpGNnNmSGxYRWpfaF95OGJEMkhIZ242WnYta016V2ljYk5YY2twQUtDNHNYYW1DZlpjUk1HU3FHT0duMk00YWFjclhWZm8yVS1yMjJKSk5XRFg0aDZRRXBObS1UQVc2VXd5Y1RmY3hTclRFVFMxb1NyMzQ1elE?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-03T16:30:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Carlton Morris"
+      ]
+    },
+    {
       "id": "amFjayB0aG9tcHNvbiByZXZlYWxzIHJlYXNvbiBmb3",
       "title": "Jack Thompson reveals reason for Derby County exit as he lifts lid on Blackburn Rovers transfer - Derbyshire Live",
       "description": "Jack Thompson reveals reason for Derby County exit as he lifts lid on Blackburn Rovers transfer &nbsp;&nbsp; Derbyshire Live",
@@ -211,6 +271,21 @@
       "players": [
         "Gary Rowett"
       ]
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IG1hbiBzIGZ1dHVyZSBhc3Nlc3",
+      "title": "Derby County man’s future assessed as financial issues at loan club could end option to buy hopes - Yahoo",
+      "description": "Derby County man’s future assessed as financial issues at loan club could end option to buy hopes &nbsp;&nbsp; Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNem5qY2UtM1JXeWxpNERfNTB3dENKRDIwZkZOX0lXdE1zdFplemdRMjB6Y2xKRDRlZjRmS3F4NWtSWlFoV1ZqVDBvMUtGNnNLeXRyZWN4SGJUZ3M0SW1LRDQzSEZtMWVvdmlFYmo4OGVyYnRMNnNOSGwtZ3Y3cncxWXJYSmtrZ28?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-01T12:18:17.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "us",
+      "overseas": false,
+      "players": []
     },
     {
       "id": "ZGVyYnkgY291bnR5IHN0cnVjayBhIGxvYW4gdG8gYn",
@@ -466,7 +541,7 @@
       "likelihood": 68,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": [
         "Bobby Clark"
@@ -498,7 +573,7 @@
       "likelihood": 68,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": [
         "Patrick Agyemang"
