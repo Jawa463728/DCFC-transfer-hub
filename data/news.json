@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:57:59.757Z",
+  "updatedAt": "2026-12-04T10:11:37.787Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 38,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "Carlton Morris",
-      "score": 67,
+      "score": 63,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,32 +16,6 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-03T16:30:00.000Z",
       "firstSeen": "2026-12-03T19:57:59.757Z",
-      "isNew": true
-    },
-    {
-      "name": "Jack Thompson",
-      "score": 55,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-01T18:41:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": false
-    },
-    {
-      "name": "Pride Park",
-      "score": 55,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "The72",
-      "bestSourceScore": 96,
-      "maxLikelihood": 62,
-      "lastMention": "2026-12-01T12:18:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
     },
     {
@@ -58,6 +32,19 @@
       "isNew": false
     },
     {
+      "name": "Jack Thompson",
+      "score": 52,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-01T18:41:00.000Z",
+      "firstSeen": "2026-12-01T23:44:20.364Z",
+      "isNew": false
+    },
+    {
       "name": "Isaac Gordon",
       "score": 52,
       "status": "Fading",
@@ -71,30 +58,17 @@
       "isNew": false
     },
     {
-      "name": "Gary Rowett",
+      "name": "Pride Park",
       "score": 51,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 57,
-      "lastMention": "2026-12-01T14:04:00.000Z",
+      "bestSource": "The72",
+      "bestSourceScore": 96,
+      "maxLikelihood": 62,
+      "lastMention": "2026-12-01T12:18:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
-    },
-    {
-      "name": "Andreas Weimann",
-      "score": 49,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-03T16:44:54.000Z",
-      "firstSeen": "2026-12-03T19:57:59.757Z",
-      "isNew": true
     },
     {
       "name": "Bobby Clark",
@@ -107,6 +81,32 @@
       "maxLikelihood": 68,
       "lastMention": "2026-11-24T13:25:00.000Z",
       "firstSeen": "2026-11-24T16:05:46.332Z",
+      "isNew": false
+    },
+    {
+      "name": "Gary Rowett",
+      "score": 48,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 57,
+      "lastMention": "2026-12-01T14:04:00.000Z",
+      "firstSeen": "2026-12-01T23:44:20.364Z",
+      "isNew": false
+    },
+    {
+      "name": "Andreas Weimann",
+      "score": 45,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-03T16:44:54.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -124,7 +124,7 @@
     },
     {
       "name": "Lancashire Telegraph",
-      "score": 35,
+      "score": 32,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 2,
@@ -283,7 +283,7 @@
       "likelihood": 32,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": []
     },
@@ -573,7 +573,7 @@
       "likelihood": 68,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Patrick Agyemang"
