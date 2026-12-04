@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-04T10:11:37.787Z",
+  "updatedAt": "2026-12-04T19:08:28.720Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 38,
-  "targetCount": 14,
+  "targetCount": 12,
   "targets": [
     {
       "name": "Carlton Morris",
-      "score": 63,
+      "score": 61,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,32 +16,6 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-03T16:30:00.000Z",
       "firstSeen": "2026-12-03T19:57:59.757Z",
-      "isNew": false
-    },
-    {
-      "name": "Turki Al-",
-      "score": 53,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 96,
-      "maxLikelihood": 73,
-      "lastMention": "2026-11-24T15:10:00.000Z",
-      "firstSeen": "2026-11-25T09:09:44.534Z",
-      "isNew": false
-    },
-    {
-      "name": "Jack Thompson",
-      "score": 52,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-01T18:41:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
     },
     {
@@ -60,7 +34,7 @@
     {
       "name": "Pride Park",
       "score": 51,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "The72",
@@ -71,7 +45,7 @@
       "isNew": false
     },
     {
-      "name": "Bobby Clark",
+      "name": "Jack Thompson",
       "score": 49,
       "status": "Fading",
       "independentReports": 1,
@@ -79,14 +53,14 @@
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 68,
-      "lastMention": "2026-11-24T13:25:00.000Z",
-      "firstSeen": "2026-11-24T16:05:46.332Z",
+      "lastMention": "2026-12-01T18:41:00.000Z",
+      "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
     },
     {
       "name": "Gary Rowett",
-      "score": 48,
-      "status": "Watch",
+      "score": 47,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -98,14 +72,14 @@
     },
     {
       "name": "Andreas Weimann",
-      "score": 45,
+      "score": 43,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "www.footballtransfers.com",
       "bestSourceScore": 48,
       "maxLikelihood": 43,
-      "lastMention": "2026-12-03T16:44:54.000Z",
+      "lastMention": "2026-12-03T16:44:07.000Z",
       "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
@@ -125,7 +99,7 @@
     {
       "name": "Lancashire Telegraph",
       "score": 32,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 2,
       "bestSource": "Lancashire Telegraph",
@@ -195,7 +169,7 @@
       "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; www.footballtransfers.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZW1PVDVLNFhIbFIxQ0lvUUFnbmZXNUY0Mk1lV09fdTVfZFNGVjlHMkl1dWRrdWpmT3pycERCQ3FtRTFfLXVUeTkxVGY5bzhOaHZCTDdMeExibDAyb2xTMjBYZnJZakNscThVUmd6azdqWEtlaWtnZV94LTR3aXdCYy0yci1ISC1scDdVZC13RGpxS3ZwS2FiNmpsZGFrbmVPLTZXdnRnZw?oc=5",
       "source": "www.footballtransfers.com",
-      "published": "2026-12-03T16:44:54.000Z",
+      "published": "2026-12-03T16:44:07.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
