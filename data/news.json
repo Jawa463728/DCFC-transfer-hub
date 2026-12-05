@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T01:47:01.502Z",
+  "updatedAt": "2026-12-05T09:52:05.023Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 40,
-  "targetCount": 13,
+  "storyCount": 41,
+  "targetCount": 11,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 71,
-      "status": "Strong",
+      "score": 69,
+      "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "BBC",
@@ -20,7 +20,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 59,
+      "score": 57,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -84,6 +84,19 @@
       "isNew": false
     },
     {
+      "name": "Andreas Weimann",
+      "score": 45,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 2,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 65,
+      "lastMention": "2026-12-03T17:37:49.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
+      "isNew": false
+    },
+    {
       "name": "West Ham",
       "score": 43,
       "status": "Fading",
@@ -94,19 +107,6 @@
       "maxLikelihood": 73,
       "lastMention": "2026-11-26T07:40:13.000Z",
       "firstSeen": "2026-11-27T02:50:46.477Z",
-      "isNew": false
-    },
-    {
-      "name": "Andreas Weimann",
-      "score": 41,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-03T16:44:07.000Z",
-      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -146,32 +146,6 @@
       "maxLikelihood": 43,
       "lastMention": "2026-11-26T20:04:11.000Z",
       "firstSeen": "2026-11-27T02:50:46.477Z",
-      "isNew": false
-    },
-    {
-      "name": "Freddie Turley",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "The Courier",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-11-25T06:30:49.000Z",
-      "firstSeen": "2026-11-25T19:16:16.168Z",
-      "isNew": false
-    },
-    {
-      "name": "The Courier",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "The Courier",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-11-25T06:30:49.000Z",
-      "firstSeen": "2026-11-25T19:16:16.168Z",
       "isNew": false
     }
   ],
@@ -222,6 +196,23 @@
       "edition": "gb",
       "overseas": false,
       "players": []
+    },
+    {
+      "id": "Y29uZmlybWVkIGFuZHJlYXMgd2VpbWFubiBzaWducy",
+      "title": "CONFIRMED: Andreas Weimann signs for Derby County - www.footballtransfers.com",
+      "description": "CONFIRMED: Andreas Weimann signs for Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzYyd2o0aEtwaDJWQ3hnNkI2bXJXTExFUTRNZXYtX3lSelVuaHU3NGJ4V1pLSEJVQ3pISVktcjlKUW13Nl9ZemgzNXFTbnFxTGtxdW53SVFwbVV6Y290d1FwZXlZVG1ENE9wUWhiSWh0MFpiem91SURINlBPMWp2TWxLbDVpcE9kNjE3czhXNXYzMjRpMkVxeVhIczBpVkNuOU1qNA?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-03T17:37:49.000Z",
+      "reputation": 48,
+      "likelihood": 65,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Andreas Weimann"
+      ]
     },
     {
       "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
