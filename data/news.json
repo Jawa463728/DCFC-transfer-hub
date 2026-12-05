@@ -1,13 +1,26 @@
 {
-  "updatedAt": "2026-12-04T19:08:28.720Z",
+  "updatedAt": "2026-12-05T01:47:01.502Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 38,
-  "targetCount": 12,
+  "storyCount": 40,
+  "targetCount": 13,
   "targets": [
     {
+      "name": "Turki Alalshikh",
+      "score": 71,
+      "status": "Strong",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "BBC",
+      "bestSourceScore": 94,
+      "maxLikelihood": 80,
+      "lastMention": "2026-12-04T21:58:19.000Z",
+      "firstSeen": "2026-12-05T01:47:01.501Z",
+      "isNew": true
+    },
+    {
       "name": "Carlton Morris",
-      "score": 61,
+      "score": 59,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -27,7 +40,7 @@
       "bestSource": "BBC",
       "bestSourceScore": 94,
       "maxLikelihood": 72,
-      "lastMention": "2026-11-26T18:58:03.000Z",
+      "lastMention": "2026-11-26T08:00:00.000Z",
       "firstSeen": "2026-11-27T02:50:46.477Z",
       "isNew": false
     },
@@ -71,19 +84,6 @@
       "isNew": false
     },
     {
-      "name": "Andreas Weimann",
-      "score": 43,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-03T16:44:07.000Z",
-      "firstSeen": "2026-12-03T19:57:59.757Z",
-      "isNew": false
-    },
-    {
       "name": "West Ham",
       "score": 43,
       "status": "Fading",
@@ -94,6 +94,19 @@
       "maxLikelihood": 73,
       "lastMention": "2026-11-26T07:40:13.000Z",
       "firstSeen": "2026-11-27T02:50:46.477Z",
+      "isNew": false
+    },
+    {
+      "name": "Andreas Weimann",
+      "score": 41,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-03T16:44:07.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -163,6 +176,53 @@
     }
   ],
   "stories": [
+    {
+      "id": "dHVya2kgYWxhbHNoaWtoIHJldml2ZXMgZGVyYnkgY2",
+      "title": "Turki Alalshikh Revives Derby County Takeover Bid - cwibc.co.id",
+      "description": "Turki Alalshikh Revives Derby County Takeover Bid &nbsp;&nbsp; cwibc.co.id",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MmpEZloyU1JYMG5IZzZEa3VSQ0I4RnJzSFZWOWNsVE11WXI4TG1nbjBabnJFbENsWlVBcmdSbi1WWW1oZFlsY0lYaE5LLVFCam5CZExsT2NoaXZxNlZYY1BLTQ?oc=5",
+      "source": "cwibc.co.id",
+      "published": "2026-12-04T23:13:00.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHRha2VvdmVyIHR1cmtpIGFsYW",
+      "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club - BBC",
+      "description": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club &nbsp;&nbsp; BBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGN2t3cW1BbXpjU3dmaHhMWTNuOG9NWTRTcWF6ZHVyQXFoOEQyYWh0WDRJbjdxYk5wVDhIX1g1aHVUZS03NjFmOERKV2JId3gyUU1vNHBieDgwQWlxNi1keUppdU5zYWli?oc=5",
+      "source": "BBC",
+      "published": "2026-12-04T21:58:19.000Z",
+      "reputation": 94,
+      "likelihood": 80,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
+    {
+      "id": "c2hvdHMgb24gdGFyZ2V0IHBlciA5MCBkZXJieSBjb3",
+      "title": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 - FotMob",
+      "description": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 &nbsp;&nbsp; FotMob",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUVRsNnVHTEhyNXJhYW9HX3l4RmstTnY1d3JtSDRvUmQybEphLVJLbmNUTV9Qa1FnSW9aa0d4eE9NMG4tRlhXT2J4T05ERjVlQmVxV2RaNXRhSWlnUEFidlo4Q1h6SDRMLUdsekhIMTVhcnItZzhCTE1uZ2dyRXV0ZnVpbGhiRHVjVnhndUFUWUdxb2dMRGgyWmwtb1FkZnZLMWtNRGF6cS1XaTFfa0hvSk41eE5iSV9M?oc=5",
+      "source": "FotMob",
+      "published": "2026-12-04T10:21:31.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
     {
       "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
       "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - www.footballtransfers.com",
@@ -406,23 +466,6 @@
       ]
     },
     {
-      "id": "aXNhYWMgZ29yZG9uIGdhdGVzaGVhZCBzaWduIGZ1bG",
-      "title": "Isaac Gordon: Gateshead sign full-back on loan from Derby County - BBC",
-      "description": "Isaac Gordon: Gateshead sign full-back on loan from Derby County &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RW1VQ1hxZGdHSHQ3NE1sdFFaQ0hXZUpvaEJMdXRqS1FPbGlSQmZKbFRVOVBDZTB1aHh0NDVScUxONm1HczNUVWpWeVZJRTNpRmZBSDlYaHhySXFnekxCSzJCUHM3b3Vk?oc=5",
-      "source": "BBC",
-      "published": "2026-11-26T18:58:03.000Z",
-      "reputation": 94,
-      "likelihood": 72,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Isaac Gordon"
-      ]
-    },
-    {
       "id": "YWNhZGVteSBnb3Jkb24gaGVhZHMgdG8gZ2F0ZXNoZW",
       "title": "ACADEMY: Gordon heads to Gateshead on youth loan - Derby County",
       "description": "ACADEMY: Gordon heads to Gateshead on youth loan &nbsp;&nbsp; Derby County",
@@ -436,6 +479,23 @@
       "edition": "gb",
       "overseas": false,
       "players": []
+    },
+    {
+      "id": "aXNhYWMgZ29yZG9uIGdhdGVzaGVhZCBzaWduIGZ1bG",
+      "title": "Isaac Gordon: Gateshead sign full-back on loan from Derby County - BBC",
+      "description": "Isaac Gordon: Gateshead sign full-back on loan from Derby County &nbsp;&nbsp; BBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RW1VQ1hxZGdHSHQ3NE1sdFFaQ0hXZUpvaEJMdXRqS1FPbGlSQmZKbFRVOVBDZTB1aHh0NDVScUxONm1HczNUVWpWeVZJRTNpRmZBSDlYaHhySXFnekxCSzJCUHM3b3Vk?oc=5",
+      "source": "BBC",
+      "published": "2026-11-26T08:00:00.000Z",
+      "reputation": 94,
+      "likelihood": 72,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Isaac Gordon"
+      ]
     },
     {
       "id": "d2VzdCBoYW0gbXVzdCBwdXNoIHRvIHNpZ24gZGVyYn",
@@ -753,21 +813,6 @@
       "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "es",
-      "overseas": true,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHdvIHNwaWVsdCBlaWdlbnRsaW",
-      "title": "Derby County - Wo spielt eigentlich..? (Galerie) | Seite 45 - Transfermarkt",
-      "description": "Derby County - Wo spielt eigentlich..? (Galerie) | Seite 45 &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNE9OV3JJUU9FemVqajRQUEowRlh5NENib0hnMkttNWNmT2NNZWNUSGdSNnlwbzJoZUttejRJNVdGSW9SUnpEUm1lcGowS0EwNlQ4eVB3ZERfWHZxb2Z1ZHFFdklaYXBRWVB1MGVwNHY4Z2JsQzN0SVNFUDVLeXRFSlF0WEk?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-11-14T01:17:22.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
       "overseas": true,
       "players": []
     }
