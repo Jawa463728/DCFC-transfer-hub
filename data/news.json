@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-05T18:33:38.558Z",
+  "updatedAt": "2026-12-06T00:32:20.642Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 42,
+  "storyCount": 43,
   "targetCount": 12,
   "targets": [
     {
       "name": "David Clowes",
-      "score": 68,
+      "score": 66,
       "status": "Developing",
       "independentReports": 1,
-      "totalStories": 1,
+      "totalStories": 2,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 76,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Turki Alalshikh",
-      "score": 67,
+      "score": 66,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 55,
+      "score": 53,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -97,19 +97,6 @@
       "isNew": false
     },
     {
-      "name": "Andreas Weimann",
-      "score": 43,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 2,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 65,
-      "lastMention": "2026-12-03T17:37:49.000Z",
-      "firstSeen": "2026-12-03T19:57:59.757Z",
-      "isNew": false
-    },
-    {
       "name": "West Ham",
       "score": 43,
       "status": "Fading",
@@ -120,6 +107,19 @@
       "maxLikelihood": 73,
       "lastMention": "2026-11-26T07:40:13.000Z",
       "firstSeen": "2026-11-27T02:50:46.477Z",
+      "isNew": false
+    },
+    {
+      "name": "Andreas Weimann",
+      "score": 41,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 2,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 65,
+      "lastMention": "2026-12-03T17:37:49.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -177,6 +177,23 @@
       "edition": "gb",
       "overseas": false,
       "players": []
+    },
+    {
+      "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
+      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live - Derbyshire Live",
+      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVJOc1ZwS1VWeHBIMTBma1M4enZGc0dlemZmQ3FfQ043QnJqOXpfS2xuUnNDekdfQ29QQlRNRUs1d3EzMlhqcjFEY2JjSmd2MU9sendaVHlaY3hIQ2ZUSkpxQlNGYWhHRmZ4c3luVmhXTzgzdFdmeDBSLVBKT2ROT1piU3J4Sk5COGR0dHN2VXJXaFJuVVZKUXBJSURLRHFqR0x0VlR2QmZmNXdPNUE?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-05T12:23:00.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "David Clowes"
+      ]
     },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
