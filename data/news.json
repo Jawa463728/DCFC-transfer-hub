@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:05:34.250Z",
+  "updatedAt": "2026-12-06T17:02:55.810Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 43,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "David Clowes",
-      "score": 64,
+      "score": 62,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 2,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Turki Alalshikh",
-      "score": 64,
+      "score": 62,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -29,19 +29,6 @@
       "maxLikelihood": 80,
       "lastMention": "2026-12-04T21:58:19.000Z",
       "firstSeen": "2026-12-05T01:47:01.501Z",
-      "isNew": false
-    },
-    {
-      "name": "Carlton Morris",
-      "score": 52,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-03T16:30:00.000Z",
-      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -55,6 +42,19 @@
       "maxLikelihood": 62,
       "lastMention": "2026-12-01T12:18:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
+      "isNew": false
+    },
+    {
+      "name": "Carlton Morris",
+      "score": 49,
+      "status": "Fading",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-03T16:30:00.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -85,7 +85,7 @@
     },
     {
       "name": "Andreas Weimann",
-      "score": 39,
+      "score": 37,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 2,
@@ -359,7 +359,7 @@
       "likelihood": 32,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": []
     },
