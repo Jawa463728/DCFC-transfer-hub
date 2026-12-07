@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T23:16:19.257Z",
+  "updatedAt": "2026-12-07T04:20:40.608Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 38,
+  "storyCount": 37,
   "targetCount": 8,
   "targets": [
     {
       "name": "David Clowes",
-      "score": 61,
+      "score": 59,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 2,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Turki Alalshikh",
-      "score": 60,
+      "score": 59,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -171,7 +171,7 @@
       "likelihood": 51,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": []
     },
@@ -301,7 +301,7 @@
       "likelihood": 57,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": []
     },
@@ -710,21 +710,6 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHUxOCB3byBzcGllbHQgZWlnZW",
-      "title": "Derby County U18 - Wo spielt eigentlich..? (Galerie) | Seite 6 - Transfermarkt",
-      "description": "Derby County U18 - Wo spielt eigentlich..? (Galerie) | Seite 6 &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObzlGNk9JN19qak9SOXZFV1luRzdvQ2hvRUo3SDVIUDhLQzItMWFYTEQ0cThrT3cwWWlHbFJHN3hlSjhreTAxR1UyQ1k5Q25hZDFlaktRaG45cms4dUtldFQtUzUySS1jcXItTHNodzYtMmpjVjdvckxCWkpVSVh5clpURWdkTmpiQ1BOVw?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-11-16T02:06:23.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
       "players": []
     }
   ]
