@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-08T04:46:59.961Z",
+  "updatedAt": "2026-12-08T16:01:03.485Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 35,
-  "targetCount": 8,
+  "storyCount": 39,
+  "targetCount": 10,
   "targets": [
     {
       "name": "Turki Alalshikh",
@@ -20,8 +20,8 @@
     },
     {
       "name": "David Clowes",
-      "score": 53,
-      "status": "Watch",
+      "score": 51,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 2,
       "bestSource": "Derbyshire Live",
@@ -43,6 +43,32 @@
       "lastMention": "2026-12-01T12:18:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
+    },
+    {
+      "name": "Insider Media Ltd",
+      "score": 50,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Insider Media Ltd",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-08T15:11:34.000Z",
+      "firstSeen": "2026-12-08T16:01:03.485Z",
+      "isNew": true
+    },
+    {
+      "name": "Turki Alalsheikh",
+      "score": 49,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Yahoo",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-08T13:51:58.000Z",
+      "firstSeen": "2026-12-08T16:01:03.485Z",
+      "isNew": true
     },
     {
       "name": "Carlton Morris",
@@ -111,6 +137,74 @@
     }
   ],
   "stories": [
+    {
+      "id": "bG9zc2VzIGRvdWJsZSBhdCBkZXJieSBjb3VudHkgZG",
+      "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded - Insider Media Ltd",
+      "description": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
+      "source": "Insider Media Ltd",
+      "published": "2026-12-08T15:11:34.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Insider Media Ltd"
+      ]
+    },
+    {
+      "id": "dHVya2kgYWxhbHNoZWlraCBleWVzIGZhc3QgZGVyYn",
+      "title": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week - Yahoo",
+      "description": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week &nbsp;&nbsp; Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHpHM1pkWUU2V2tlQlVydVNTektRUHZlVzhFSWNsRUVQU0ROejV3d2l4X0lDc09MREhOM1JWVFVncnd6NDNnakVyeUt4QmsyZUJWbFk3SWMyTTQ5b0hTQmdzLXZQMGJKWUZtMU11cG9uZ1N4TDdZejVmVzE0c3dOTWd2Y3FPeXM?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-08T13:51:58.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalsheikh"
+      ]
+    },
+    {
+      "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
+      "title": "EVENTS: December Signing Session Sold Out - Derby County",
+      "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-08T10:54:16.000Z",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "confirmed",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "December Signing Session Sold"
+      ]
+    },
+    {
+      "id": "c3VwcG9ydGVycyBiZSBhIHlvdW5nIHJhbXMgcmVwb3",
+      "title": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session - Derby County",
+      "description": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2dYVGZlcklMejdmZE5NM3l3WnlZRW9yNDBrZVMtMHRTWDFRdlB5SG9zNTBwSmFCbVd4clM1c0Jqbnp6RVd0X1hKamNlNTJMLW1HaGsybTFZR2d4Z3JvdXlEa1dhR1FvMEpHOThSYWdfR0tHbDNpSWVRYzc5cmFsNmhpVG1aSlI3MjNsNUw2bVBUMVVHSTdlWUJKdERtY3pMWjhmMWJHakFlR1VrR09HY1BCQQ?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-07T16:07:22.000Z",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "confirmed",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Our Player Signing Session"
+      ]
+    },
     {
       "id": "ZGVyYnkgY291bnR5IGNvdWxkIGJlIGhhbmRlZCBuZX",
       "title": "Derby County could be handed new transfer mission after Middlesbrough worry - Derbyshire Live",
