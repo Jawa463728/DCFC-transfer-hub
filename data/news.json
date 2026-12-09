@@ -1,10 +1,23 @@
 {
-  "updatedAt": "2026-12-08T16:01:03.485Z",
+  "updatedAt": "2026-12-09T01:48:06.263Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 39,
-  "targetCount": 10,
+  "storyCount": 41,
+  "targetCount": 11,
   "targets": [
+    {
+      "name": "Simon Jordan",
+      "score": 67,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 76,
+      "lastMention": "2026-12-08T16:45:00.000Z",
+      "firstSeen": "2026-12-09T01:48:06.263Z",
+      "isNew": true
+    },
     {
       "name": "Turki Alalshikh",
       "score": 54,
@@ -45,32 +58,6 @@
       "isNew": false
     },
     {
-      "name": "Insider Media Ltd",
-      "score": 50,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Insider Media Ltd",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-08T15:11:34.000Z",
-      "firstSeen": "2026-12-08T16:01:03.485Z",
-      "isNew": true
-    },
-    {
-      "name": "Turki Alalsheikh",
-      "score": 49,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Yahoo",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-08T13:51:58.000Z",
-      "firstSeen": "2026-12-08T16:01:03.485Z",
-      "isNew": true
-    },
-    {
       "name": "Carlton Morris",
       "score": 49,
       "status": "Fading",
@@ -95,6 +82,32 @@
       "lastMention": "2026-12-01T18:41:00.000Z",
       "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
+    },
+    {
+      "name": "Insider Media Ltd",
+      "score": 47,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Insider Media Ltd",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-08T15:11:34.000Z",
+      "firstSeen": "2026-12-08T16:01:03.485Z",
+      "isNew": true
+    },
+    {
+      "name": "Turki Alalsheikh",
+      "score": 47,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Yahoo",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-08T13:51:58.000Z",
+      "firstSeen": "2026-12-08T16:01:03.485Z",
+      "isNew": true
     },
     {
       "name": "Gary Rowett",
@@ -137,6 +150,38 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IGFsIHNoZWlraCBhY2NlbGVyYS",
+      "title": "Derby County, Al-Sheikh accelera! Accordo atteso in settimana: obiettivo mercato di gennaio - DirettaCalcioMercato",
+      "description": "Derby County, Al-Sheikh accelera! Accordo atteso in settimana: obiettivo mercato di gennaio &nbsp;&nbsp; DirettaCalcioMercato",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZENPM2RDYXE4Mi1DYzcyMEFYT0h0azNtRkpPcUF4ZzR5bVpCLVRLcHlBZzBhSGNscmR3R3hzTnBWM3hOaEppU1FUQlFFRVo5T0ZSanF2cVdoalRZY3JvTFRwZlpEaXpEejZERUxhODJvM0ZyaHFXbVIzcE5iZXllam5SUzItQnYzMkR3TUdjTnNvNjNIcDRsTENxaEVoTFcyME9HcWg5QlF4YXlVTDg1azJRX0JZTUd3eEhnaFRsLWFCVEFw?oc=5",
+      "source": "DirettaCalcioMercato",
+      "published": "2026-12-08T18:40:47.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "it",
+      "overseas": true,
+      "players": []
+    },
+    {
+      "id": "c2ltb24gam9yZGFuIHJldmVhbHMga2V5IHRvIHR1cm",
+      "title": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice - Derbyshire Live",
+      "description": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR25XdzN0OFhqc3hoWjRpNnc1MzE0QUlzQ24wWWh2WktBMW5FbGJnQjJiWlA0OW5RWDBfaUdIRVZJY1RPbWxHeHpXa2QybUNBV05ZOG84dkttakFvenF2d1lqSnlQbFVGRGk0bWFkbjNySGtkRERyeGt2ZnBLTmd0TzVLQ3FERUZ2Y1BhQ3dRT09RRC1sbG1iYW9QVTlLMDhRY2ZzUGNSbmtWT0l2?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-08T16:45:00.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Simon Jordan"
+      ]
+    },
     {
       "id": "bG9zc2VzIGRvdWJsZSBhdCBkZXJieSBjb3VudHkgZG",
       "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded - Insider Media Ltd",
