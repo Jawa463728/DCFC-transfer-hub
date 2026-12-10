@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-10T04:41:26.650Z",
+  "updatedAt": "2026-12-10T20:17:30.163Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 40,
+  "storyCount": 38,
   "targetCount": 11,
   "targets": [
     {
       "name": "Simon Jordan",
-      "score": 60,
+      "score": 56,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Insider Media Ltd",
-      "score": 40,
+      "score": 36,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,7 +124,7 @@
     },
     {
       "name": "Turki Alalsheikh",
-      "score": 40,
+      "score": 36,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -766,42 +766,6 @@
       "overseas": false,
       "players": [
         "Patrick Agyemang"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2UgYX",
-      "title": "Derby County press conference as Jacob Widell Zetterstrom contract and Owen Eames recall addressed - Derbyshire Live",
-      "description": "Derby County press conference as Jacob Widell Zetterstrom contract and Owen Eames recall addressed &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVzBEUGtwSFl6d05yN3RBOThZZGxfSHgwdG1VWG5LTklJcHlJYkV4bzZ6RVJUaF9WbllrUjF1b1BwWW5QQXVhbG9ybEJBbUswLXdqY3lmM3FORzJHd0lndTBGbTZxa2N5a1hEdl9XVHFPRFh0V2tsTHAySDZUOVNacUJkbHVEajFXUGl2ZnRBMHEzejZlZndEUmc0d01mUjNoRW5rR3NsemRIUEpxekpaZ2Zn?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-19T16:38:33.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Jacob Widell Zetterstrom",
-        "Owen Eames"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGxvYW4gd2F0Y2ggYW1pZCB0cm",
-      "title": "Derby County loan watch amid transfer wish, Owen Eames scores again and Kenzo Goudmijn makes mark - Derbyshire Live",
-      "description": "Derby County loan watch amid transfer wish, Owen Eames scores again and Kenzo Goudmijn makes mark &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSl92UTl6cWhRUW9ONnFOZGRFbzh5cUVVVG5yWEZxLWtLc3dFTG9NVnJua0xCajF4YWlaaHJsOE5fNU5ldnlEZXlWMjdMLVNHLTJfeUFkWG00ZFFFel9zODlYWF9xQ25nSGR2OEYzWXdhcVozU1MzckR6MXZucmt1RG1YdXJkVTJxTUg3VXU5LWNtbXg5QkR4SHdwZDNEakdPNlZfX293?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-19T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Owen Eames",
-        "Kenzo Goudmijn"
       ]
     }
   ]
