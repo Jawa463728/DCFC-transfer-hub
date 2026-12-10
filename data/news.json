@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T13:45:04.752Z",
+  "updatedAt": "2026-12-10T04:41:26.650Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 41,
+  "storyCount": 40,
   "targetCount": 11,
   "targets": [
     {
       "name": "Simon Jordan",
-      "score": 64,
+      "score": 60,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,7 +16,7 @@
       "maxLikelihood": 76,
       "lastMention": "2026-12-08T16:45:00.000Z",
       "firstSeen": "2026-12-09T01:48:06.263Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Turki Alalshikh",
@@ -97,8 +97,21 @@
       "isNew": false
     },
     {
-      "name": "Insider Media Ltd",
+      "name": "Andreas Weimann",
       "score": 44,
+      "status": "Fading",
+      "independentReports": 2,
+      "totalStories": 2,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 65,
+      "lastMention": "2026-12-03T17:37:49.000Z",
+      "firstSeen": "2026-12-03T19:57:59.757Z",
+      "isNew": false
+    },
+    {
+      "name": "Insider Media Ltd",
+      "score": 40,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -111,7 +124,7 @@
     },
     {
       "name": "Turki Alalsheikh",
-      "score": 44,
+      "score": 40,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -120,19 +133,6 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-08T13:51:58.000Z",
       "firstSeen": "2026-12-08T16:01:03.485Z",
-      "isNew": false
-    },
-    {
-      "name": "Andreas Weimann",
-      "score": 37,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 2,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 65,
-      "lastMention": "2026-12-03T17:37:49.000Z",
-      "firstSeen": "2026-12-03T19:57:59.757Z",
       "isNew": false
     },
     {
@@ -267,8 +267,8 @@
     },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
-      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live - Derbyshire Live",
-      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
+      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes - Derbyshire Live",
+      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVJOc1ZwS1VWeHBIMTBma1M4enZGc0dlemZmQ3FfQ043QnJqOXpfS2xuUnNDekdfQ29QQlRNRUs1d3EzMlhqcjFEY2JjSmd2MU9sendaVHlaY3hIQ2ZUSkpxQlNGYWhHRmZ4c3luVmhXTzgzdFdmeDBSLVBKT2ROT1piU3J4Sk5COGR0dHN2VXJXaFJuVVZKUXBJSURLRHFqR0x0VlR2QmZmNXdPNUE?oc=5",
       "source": "Derbyshire Live",
       "published": "2026-12-05T12:23:00.000Z",
@@ -284,8 +284,8 @@
     },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
-      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes - Derbyshire Live",
-      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes &nbsp;&nbsp; Derbyshire Live",
+      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live - Derbyshire Live",
+      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVJOc1ZwS1VWeHBIMTBma1M4enZGc0dlemZmQ3FfQ043QnJqOXpfS2xuUnNDekdfQ29QQlRNRUs1d3EzMlhqcjFEY2JjSmd2MU9sendaVHlaY3hIQ2ZUSkpxQlNGYWhHRmZ4c3luVmhXTzgzdFdmeDBSLVBKT2ROT1piU3J4Sk5COGR0dHN2VXJXaFJuVVZKUXBJSURLRHFqR0x0VlR2QmZmNXdPNUE?oc=5",
       "source": "Derbyshire Live",
       "published": "2026-12-05T12:23:00.000Z",
@@ -380,11 +380,11 @@
     },
     {
       "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
-      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - www.footballtransfers.com",
-      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRFlKYXMycnFiaEVJSFVwdGlhV3UtT0dxYkRYZ25IQmFmRGxKZmloQlNDZ2dmMExyUk1FSEJocEo3dnBiaUxSb0JGTnBrZ0drRS1USVBLNEZVeGZwUVNrejQxNE5nOGZmU1VoemJ2Xy0xYUdKMkdjZE1PQWNHOWdJVnpVUGFOcDMxNV9qZmJ1YVFsU1dPNlhTVUdOU09LNDhrRUtueHQ4dkxSaU9ULWc?oc=5",
-      "source": "www.footballtransfers.com",
-      "published": "2026-12-03T17:32:46.000Z",
+      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - footballtransfers.com",
+      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1JueFM3UV9ObDBhTGdIaXBwdF9wZjRlSkFadDBic3BLSUpvOFJLRkxHV3hMdEdEOXFuZElSbTc0SWUzQjFBWnd2TkFnMGxvb2h3ZkxzeS1ES1A3NkxCMHJXZ20tUzI0cXI3RXlyYmlMRldSMVFnQzU3Q0dJdE44UkZ3MzZGSzNQMTBhTjhCSlp5R0lwWnpIbGZnZ21YMWR0aEFudUw3M1dVU1U?oc=5",
+      "source": "footballtransfers.com",
+      "published": "2026-12-03T17:11:10.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
@@ -803,21 +803,6 @@
         "Owen Eames",
         "Kenzo Goudmijn"
       ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
-      "title": "Derby County Jugend - Transfermarkt",
-      "description": "Derby County Jugend &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaU12ZE1ZRlZpLVpIQVZxUnRPbE1BZEx2a1UzWDc0TFZBM0luSnZMN0V6aVlpOXd2ZGo1MVF5My1kUXZWWVhfSHlRTTg4OXZHVmJYbzBSckMzeWVJYUt4TVhTQjNVYUswaEZXWHlGUmx4blZYSUlWcmxvNmFzVm0xNENfU3lDdHpDbFA0VVBwTQ?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-11-19T03:41:56.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
-      "players": []
     }
   ]
 }
