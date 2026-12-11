@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-10T20:17:30.163Z",
+  "updatedAt": "2026-12-11T10:24:56.145Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 38,
+  "storyCount": 39,
   "targetCount": 11,
   "targets": [
-    {
-      "name": "Simon Jordan",
-      "score": 56,
-      "status": "Developing",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 76,
-      "lastMention": "2026-12-08T16:45:00.000Z",
-      "firstSeen": "2026-12-09T01:48:06.263Z",
-      "isNew": false
-    },
     {
       "name": "Turki Alalshikh",
       "score": 54,
@@ -29,6 +16,19 @@
       "maxLikelihood": 80,
       "lastMention": "2026-12-04T21:58:19.000Z",
       "firstSeen": "2026-12-05T01:47:01.501Z",
+      "isNew": false
+    },
+    {
+      "name": "Simon Jordan",
+      "score": 53,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 76,
+      "lastMention": "2026-12-08T16:45:00.000Z",
+      "firstSeen": "2026-12-09T01:48:06.263Z",
       "isNew": false
     },
     {
@@ -111,7 +111,7 @@
     },
     {
       "name": "Insider Media Ltd",
-      "score": 36,
+      "score": 33,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,7 +124,7 @@
     },
     {
       "name": "Turki Alalsheikh",
-      "score": 36,
+      "score": 33,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -150,6 +150,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "YmxhY2tidXJuIHJvdmVycyBkZXJieSBjb3VudHkgcH",
+      "title": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 - ToffeeWeb",
+      "description": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 &nbsp;&nbsp; ToffeeWeb",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUtpRlR2VERaSUNCWHJ6bGJDRTlzNkJ2S1B5cjZQV2JoUEM0Q0xoNzRnTXo0YUQ3YXNQQXdDbnVxUEtBdkViNUw0VmtMSjRFR3N4UVVUQXMzMGo5aUM3NDY4WUloaFZ5M1FuVmRRX1lVYkdFcDVpc2Z4dE5hT1RYYlpScmRIb0d4QzZhcWYxTWN1OEtCd29lby1uLUExWkNaVWxpQw?oc=5",
+      "source": "ToffeeWeb",
+      "published": "2026-12-11T10:01:58.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "it",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "ZGVyYnkgY291bnR5IGFsIHNoZWlraCBhY2NlbGVyYS",
       "title": "Derby County, Al-Sheikh accelera! Accordo atteso in settimana: obiettivo mercato di gennaio - DirettaCalcioMercato",
@@ -382,9 +397,9 @@
       "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
       "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - footballtransfers.com",
       "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNY1JueFM3UV9ObDBhTGdIaXBwdF9wZjRlSkFadDBic3BLSUpvOFJLRkxHV3hMdEdEOXFuZElSbTc0SWUzQjFBWnd2TkFnMGxvb2h3ZkxzeS1ES1A3NkxCMHJXZ20tUzI0cXI3RXlyYmlMRldSMVFnQzU3Q0dJdE44UkZ3MzZGSzNQMTBhTjhCSlp5R0lwWnpIbGZnZ21YMWR0aEFudUw3M1dVU1U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZW1PVDVLNFhIbFIxQ0lvUUFnbmZXNUY0Mk1lV09fdTVfZFNGVjlHMkl1dWRrdWpmT3pycERCQ3FtRTFfLXVUeTkxVGY5bzhOaHZCTDdMeExibDAyb2xTMjBYZnJZakNscThVUmd6azdqWEtlaWtnZV94LTR3aXdCYy0yci1ISC1scDdVZC13RGpxS3ZwS2FiNmpsZGFrbmVPLTZXdnRnZw?oc=5",
       "source": "footballtransfers.com",
-      "published": "2026-12-03T17:11:10.000Z",
+      "published": "2026-12-03T16:44:07.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
