@@ -1,10 +1,23 @@
 {
-  "updatedAt": "2026-12-11T10:24:56.145Z",
+  "updatedAt": "2026-12-12T03:37:17.271Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 39,
+  "storyCount": 46,
   "targetCount": 11,
   "targets": [
+    {
+      "name": "Valore Equo Contratti",
+      "score": 66,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "懂球帝",
+      "bestSourceScore": 96,
+      "maxLikelihood": 73,
+      "lastMention": "2026-12-11T05:23:17.000Z",
+      "firstSeen": "2026-12-12T03:37:17.271Z",
+      "isNew": true
+    },
     {
       "name": "Turki Alalshikh",
       "score": 54,
@@ -20,8 +33,8 @@
     },
     {
       "name": "Simon Jordan",
-      "score": 53,
-      "status": "Watch",
+      "score": 51,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -45,19 +58,6 @@
       "isNew": false
     },
     {
-      "name": "Pride Park",
-      "score": 51,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "The72",
-      "bestSourceScore": 96,
-      "maxLikelihood": 62,
-      "lastMention": "2026-12-01T12:18:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": false
-    },
-    {
       "name": "Carlton Morris",
       "score": 49,
       "status": "Fading",
@@ -68,32 +68,6 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-03T16:30:00.000Z",
       "firstSeen": "2026-12-03T19:57:59.757Z",
-      "isNew": false
-    },
-    {
-      "name": "Jack Thompson",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-01T18:41:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
-      "isNew": false
-    },
-    {
-      "name": "Gary Rowett",
-      "score": 47,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 57,
-      "lastMention": "2026-12-01T14:04:00.000Z",
-      "firstSeen": "2026-12-01T23:44:20.364Z",
       "isNew": false
     },
     {
@@ -110,9 +84,48 @@
       "isNew": false
     },
     {
-      "name": "Insider Media Ltd",
-      "score": 33,
+      "name": "Precio Justo",
+      "score": 44,
       "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "懂球帝",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-11T05:23:14.000Z",
+      "firstSeen": "2026-12-12T03:37:17.271Z",
+      "isNew": true
+    },
+    {
+      "name": "Preço Justo Sim",
+      "score": 44,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "懂球帝",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-11T05:18:03.000Z",
+      "firstSeen": "2026-12-12T03:37:17.271Z",
+      "isNew": true
+    },
+    {
+      "name": "Jordan Backs Alalshikh Bid",
+      "score": 34,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Peradaban.id",
+      "bestSourceScore": 48,
+      "maxLikelihood": 51,
+      "lastMention": "2026-12-09T05:18:00.000Z",
+      "firstSeen": "2026-12-12T03:37:17.271Z",
+      "isNew": true
+    },
+    {
+      "name": "Insider Media Ltd",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Insider Media Ltd",
@@ -124,8 +137,8 @@
     },
     {
       "name": "Turki Alalsheikh",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Yahoo",
@@ -134,22 +147,39 @@
       "lastMention": "2026-12-08T13:51:58.000Z",
       "firstSeen": "2026-12-08T16:01:03.485Z",
       "isNew": false
-    },
-    {
-      "name": "Lancashire Telegraph",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Lancashire Telegraph",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-01T11:00:00.000Z",
-      "firstSeen": "2026-11-28T18:44:59.410Z",
-      "isNew": false
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
+      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
+      "published": "2026-12-11T22:13:57.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
+      "title": "ACADEMY: Halliwell heads on loan with Stalybridge - Derby County",
+      "description": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjhJOFRpa1BrbTAxTmRGNG1mVTZSZVhsYWJ5Y3BITTJWZE9jUzhhMlJlM2xIcTVqMEhSbFRkbDZsWEZEU05NM2NZX0hOemxHREstaFZTNFdCUldJM2ZiUXVGbWlSdmVwOG9DbTVGSFVROVR6SzBVam54bnk3Q3pHWmE1Z2x6RmNhYWRzWg?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-11T13:40:57.000Z",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
     {
       "id": "YmxhY2tidXJuIHJvdmVycyBkZXJieSBjb3VudHkgcH",
       "title": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 - ToffeeWeb",
@@ -164,6 +194,89 @@
       "edition": "it",
       "overseas": true,
       "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHN1YiAyMSBmYyBicmVudGZvcm",
+      "title": "Derby County Sub-21 - FC Brentford U21, 11/12/2026 - Premier League Cup - Ficha de jogo - Transfermarkt",
+      "description": "Derby County Sub-21 - FC Brentford U21, 11/12/2026 - Premier League Cup - Ficha de jogo &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX2ZMYUtfSnZHQjFmTmk2Zy1iOGV4MlZzYlM5bG5qVzk1d1JxeHQwb0hIU2d5bjBVYUdkRXJfUnBtcWptdUxibnZpTTJEVk1FV0xGT0drVHdjSTJDQ2FTa0VKajlKaHFva0lqS25UTmpEUXBlQVhZ?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-11T06:48:05.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "pt",
+      "overseas": true,
+      "players": []
+    },
+    {
+      "id": "bWVyY2F0byBwcmVkaXR0aXZvIGJsYWNrYnVybiByb3",
+      "title": "Mercato Predittivo Blackburn Rovers vs Derby County – Valore Equo Contratti Sì/No e Analisi | All Football - 懂球帝",
+      "description": "Mercato Predittivo Blackburn Rovers vs Derby County – Valore Equo Contratti Sì/No e Analisi | All Football &nbsp;&nbsp; 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OVDhQdnlFS2g3cWk5NGVuQW1rbjcwOUluUktwRExobmJRR2pRN3VzUHAwS2JrQ2Q0Zm9kLUVwZmhRNzRDOVp3SUJ5ZE1iUGNheGh2dmg3WlM3Q0NsTEFLMGZOb1FFS1VqeUxvTg?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T05:23:17.000Z",
+      "reputation": 96,
+      "likelihood": 73,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "it",
+      "overseas": true,
+      "players": [
+        "Valore Equo Contratti"
+      ]
+    },
+    {
+      "id": "bWVyY2FkbyBkZSBwcmVkaWNjaSBuIGJsYWNrYnVybi",
+      "title": "Mercado de Predicción Blackburn Rovers vs Derby County – Precio Justo de Contratos Sí/No y Estrategia | All Football - 懂球帝",
+      "description": "Mercado de Predicción Blackburn Rovers vs Derby County – Precio Justo de Contratos Sí/No y Estrategia | All Football &nbsp;&nbsp; 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwaUZZOU9TaUlGQndtNUkzRGRCZG5vdmI4RVV3ZG1QUGdJbC1nbWN1VGVmM291SlFOczE3VGFFOHVTQ1l3c1VuNUdTaFpjYXpLY0E0ZllTNlozT0pvOW1fN0RJNS13OXprVllQTA?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T05:23:14.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "es",
+      "overseas": true,
+      "players": [
+        "Precio Justo"
+      ]
+    },
+    {
+      "id": "bWVyY2FkbyBkZSBwcmV2aXMgbyBibGFja2J1cm4gcm",
+      "title": "Mercado de Previsão Blackburn Rovers vs Derby County – Preço Justo Sim/Não e Estratégia | All Football - 懂球帝",
+      "description": "Mercado de Previsão Blackburn Rovers vs Derby County – Preço Justo Sim/Não e Estratégia | All Football &nbsp;&nbsp; 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcm51R3lFY0RuckxfMlRQbVpnc2dVWHNQOTg2eGxRclRvUl9vYk9raXg1N2w2Y2xNZEpkaEFUN3FRdkc5S25SR1JPSmtFQlVBQ0xZM08zcER5bk5fYUNFdHloUUlsU25MVWlfRw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T05:18:03.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "pt",
+      "overseas": true,
+      "players": [
+        "Preço Justo Sim"
+      ]
+    },
+    {
+      "id": "am9yZGFuIGJhY2tzIGFsYWxzaGlraCBiaWQgdG8gdG",
+      "title": "Jordan Backs Alalshikh Bid to Take Over Derby County - Peradaban.id",
+      "description": "Jordan Backs Alalshikh Bid to Take Over Derby County &nbsp;&nbsp; Peradaban.id",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JR2puNUc5MUtFb3RydVlJbTU5SmdVcVYyNFpTYkNyLWxnMGRSU1FOMkJMU0NCQ1QtTG1vRTNYTkdJeUw3YzZBcEdOaWxEeF9WYjczRnBZY2pNOUtTRzFfeW9FY1E3QQ?oc=5",
+      "source": "Peradaban.id",
+      "published": "2026-12-09T05:18:00.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Jordan Backs Alalshikh Bid"
+      ]
     },
     {
       "id": "ZGVyYnkgY291bnR5IGFsIHNoZWlraCBhY2NlbGVyYS",
@@ -487,7 +600,7 @@
       "likelihood": 32,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": []
     },
