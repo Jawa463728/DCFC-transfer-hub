@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-12T03:37:17.271Z",
+  "updatedAt": "2026-12-12T18:56:08.549Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 46,
+  "storyCount": 45,
   "targetCount": 11,
   "targets": [
     {
       "name": "Valore Equo Contratti",
-      "score": 66,
+      "score": 62,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,7 +16,7 @@
       "maxLikelihood": 73,
       "lastMention": "2026-12-11T05:23:17.000Z",
       "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Turki Alalshikh",
@@ -85,7 +85,7 @@
     },
     {
       "name": "Precio Justo",
-      "score": 44,
+      "score": 40,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -94,11 +94,11 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-11T05:23:14.000Z",
       "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Preço Justo Sim",
-      "score": 44,
+      "score": 40,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -107,12 +107,12 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-11T05:18:03.000Z",
       "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Jordan Backs Alalshikh Bid",
       "score": 34,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Peradaban.id",
@@ -120,7 +120,7 @@
       "maxLikelihood": 51,
       "lastMention": "2026-12-09T05:18:00.000Z",
       "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Insider Media Ltd",
@@ -156,7 +156,7 @@
       "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
       "source": "Brentford FC",
-      "published": "2026-12-11T22:13:57.000Z",
+      "published": "2026-12-12T02:27:05.000Z",
       "reputation": 48,
       "likelihood": 51,
       "ratingLabel": "Speculative",
@@ -754,7 +754,7 @@
       "description": "ACADEMY: Gordon heads to Gateshead on youth loan &nbsp;&nbsp; Derby County",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDFFR3BVRGIxY0J6eUYtaUVZOXIyM2lENjkzazd1Y1FmSVVsUnlTZDlUcHJ5S1F5VDhoQUtKT0ZnMnRlUzNvMm81ME1XQzkxTkx2N2pWbF9YaEhLcDZkMVdhMGRCQ3FubVF6d0pFck9DbWxXQWxGbkE2TEZ6dWJGS3JoMFMzT1R2Sk1N?oc=5",
       "source": "Derby County",
-      "published": "2026-11-26T18:03:21.000Z",
+      "published": "2026-11-26T08:00:00.000Z",
       "reputation": 99,
       "likelihood": 75,
       "ratingLabel": "Strong",
@@ -878,23 +878,6 @@
       "edition": "gb",
       "overseas": false,
       "players": []
-    },
-    {
-      "id": "cGF0cmljayBhZ3llbWFuZyBmYWNlcyBkZXJieSBjb3",
-      "title": "Patrick Agyemang faces Derby County SOS as major January transfer question looms - Derbyshire Live",
-      "description": "Patrick Agyemang faces Derby County SOS as major January transfer question looms &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbjFHYkwtaGpYZ1pKT2ZmVDVqeFAyTkFPdkNvRGdGRVZ1ZmFsTHhMVkF6dmpCSG9wTjVZSW4tUTJNOHNwSUZWWlBuSGNfVWZsc2h1eWFPbUgtWi1pXzdHRElMcFRLS2lFMDFPakRaTVNWbW5GaFJCWmdpaWZjTGI4T3RDYUl2ZmtJZ2R5Nk04VU13UTdpTWRSWHFTOW9LNno2VmFDdFY5VlNHUdIBrwFBVV95cUxOUnM1V3Z2NFBoR0ZxS1lFTTkxMnR2MXBDQk9lZV85R05YMWVPUGpUalNoUVNFdkF6X28yU3ZnUWFOQTVtRGZNc1U1YnNKR1Y3dE12dGMzSE1HZjVURHprQ2xIU25mOHg0VHgtVE1PUVRKbXh4SHQxcWF5MDdQWjN2cXNhWEQ0dnRxZHN6MlF1NUJXb3l5M3lJU3Z0RV93V1FySUdzNzBfZzNaWnpGM1hn?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-21T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Patrick Agyemang"
-      ]
     }
   ]
 }
