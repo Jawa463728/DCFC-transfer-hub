@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-13T23:29:36.383Z",
+  "updatedAt": "2026-12-14T10:57:37.744Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 45,
   "targetCount": 9,
   "targets": [
-    {
-      "name": "Valore Equo Contratti",
-      "score": 55,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "懂球帝",
-      "bestSourceScore": 96,
-      "maxLikelihood": 73,
-      "lastMention": "2026-12-11T05:23:17.000Z",
-      "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": false
-    },
     {
       "name": "Turki Alalshikh",
       "score": 54,
@@ -29,6 +16,19 @@
       "maxLikelihood": 80,
       "lastMention": "2026-12-04T21:58:19.000Z",
       "firstSeen": "2026-12-05T01:47:01.501Z",
+      "isNew": false
+    },
+    {
+      "name": "Valore Equo Contratti",
+      "score": 53,
+      "status": "Fading",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "懂球帝",
+      "bestSourceScore": 96,
+      "maxLikelihood": 73,
+      "lastMention": "2026-12-11T05:23:17.000Z",
+      "firstSeen": "2026-12-12T03:37:17.271Z",
       "isNew": false
     },
     {
@@ -72,8 +72,8 @@
     },
     {
       "name": "Precio Justo",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "懂球帝",
@@ -85,8 +85,8 @@
     },
     {
       "name": "Preço Justo Sim",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "懂球帝",
