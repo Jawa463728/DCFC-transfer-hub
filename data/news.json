@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-14T10:57:37.744Z",
+  "updatedAt": "2026-12-15T08:28:56.561Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 45,
   "targetCount": 9,
   "targets": [
     {
-      "name": "Turki Alalshikh",
-      "score": 54,
-      "status": "Fading",
+      "name": "Winter Sale",
+      "score": 67,
+      "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
-      "bestSource": "BBC",
-      "bestSourceScore": 94,
-      "maxLikelihood": 80,
-      "lastMention": "2026-12-04T21:58:19.000Z",
-      "firstSeen": "2026-12-05T01:47:01.501Z",
-      "isNew": false
+      "bestSource": "Yahoo Sports",
+      "bestSourceScore": 96,
+      "maxLikelihood": 73,
+      "lastMention": "2026-12-14T15:57:21.000Z",
+      "firstSeen": "2026-12-15T08:28:56.561Z",
+      "isNew": true
     },
     {
       "name": "Valore Equo Contratti",
@@ -124,6 +124,23 @@
     }
   ],
   "stories": [
+    {
+      "id": "Z2V0IGV2ZW4gbW9yZSBkZXJieSBjb3VudHkgdGFrZW",
+      "title": "Get even more Derby County takeover news, analysis & transfers latest for £1 with our Winter Sale - Yahoo Sports",
+      "description": "Get even more Derby County takeover news, analysis & transfers latest for £1 with our Winter Sale &nbsp;&nbsp; Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjJDMFIyNm93N2pGZ3ROU20ycjNiamt2QmRmdUNLVlNRQ0prWkVwMXJKa3hFamExQWIwQlFjVXNSa2Y2bHVjRHpSenZhLWRMV0dfTzhnWWt2UzhFMlB6eFlrd0pmWjg2bURRdTVPYWVnb3dqLWpHdGg4ckRoTC04c0hMbkp0QQ?oc=5",
+      "source": "Yahoo Sports",
+      "published": "2026-12-14T15:57:21.000Z",
+      "reputation": 96,
+      "likelihood": 73,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Winter Sale"
+      ]
+    },
     {
       "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
       "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
@@ -353,15 +370,15 @@
       ]
     },
     {
-      "id": "ZGVyYnkgY291bnR5IGNvdWxkIGJlIGhhbmRlZCBuZX",
-      "title": "Derby County could be handed new transfer mission after Middlesbrough worry - Derbyshire Live",
-      "description": "Derby County could be handed new transfer mission after Middlesbrough worry &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXdIYjV4el9Jb3FIZDh0TlI0RkV5WUQwRG9xSUpoTjV0b2xmTlo5YTNJVjU4RWkxQmZPT1IwRlk0ZGZxTDRtSzU5c29ITWpFZnVKTTZtU3h0LWg1MHVLemI0LVEta2pyXzFiZDlNbWItUDBiSEM1VVpDaDdhbVJwT0ZPczRqeGlibVY2eDNnMDhmSEU4MUo2VUtNM1BsYUZaVkHSAacBQVVfeXFMUERMb1h6OXdmY2daVmpJMzB1STY0S3dlX3RiWlFQa3pMYWVNRHYxa0JlbDEwVV9lWkYtV0NTM2psMkV3UWFrU29zSG5faExCbU53LWFCRUNma18yZld2Z1JTREhKS1dtMmhjYVNFZkt2MGI4ZW40NGlpaXVaalMtdHNvamc5MU5CTW1ST29vZnJneEhTdzNWblRkZW9nVGdXUUNIOWZ3YjQ?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-05T14:50:00.000Z",
-      "reputation": 87,
-      "likelihood": 57,
-      "ratingLabel": "Watch",
+      "id": "c2hlZmZpZWxkIHVuaXRlZCBkZXJieSBjb3VudHkgbX",
+      "title": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January - Yardbarker",
+      "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
+      "source": "Yardbarker",
+      "published": "2026-12-07T10:48:05.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
@@ -417,6 +434,21 @@
       "players": []
     },
     {
+      "id": "ZGVyYnkgY291bnR5IGNvdWxkIGJlIGhhbmRlZCBuZX",
+      "title": "Derby County could be handed new transfer mission after Middlesbrough worry - Derbyshire Live",
+      "description": "Derby County could be handed new transfer mission after Middlesbrough worry &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXdIYjV4el9Jb3FIZDh0TlI0RkV5WUQwRG9xSUpoTjV0b2xmTlo5YTNJVjU4RWkxQmZPT1IwRlk0ZGZxTDRtSzU5c29ITWpFZnVKTTZtU3h0LWg1MHVLemI0LVEta2pyXzFiZDlNbWItUDBiSEM1VVpDaDdhbVJwT0ZPczRqeGlibVY2eDNnMDhmSEU4MUo2VUtNM1BsYUZaVkHSAacBQVVfeXFMUERMb1h6OXdmY2daVmpJMzB1STY0S3dlX3RiWlFQa3pMYWVNRHYxa0JlbDEwVV9lWkYtV0NTM2psMkV3UWFrU29zSG5faExCbU53LWFCRUNma18yZld2Z1JTREhKS1dtMmhjYVNFZkt2MGI4ZW40NGlpaXVaalMtdHNvamc5MU5CTW1ST29vZnJneEhTdzNWblRkZW9nVGdXUUNIOWZ3YjQ?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-05T08:00:00.000Z",
+      "reputation": 87,
+      "likelihood": 57,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
       "id": "dHVya2kgYWxhbHNoaWtoIHJldml2ZXMgZGVyYnkgY2",
       "title": "Turki Alalshikh Revives Derby County Takeover Bid - cwibc.co.id",
       "description": "Turki Alalshikh Revives Derby County Takeover Bid &nbsp;&nbsp; cwibc.co.id",
@@ -432,23 +464,6 @@
       "players": []
     },
     {
-      "id": "ZGVyYnkgY291bnR5IHRha2VvdmVyIHR1cmtpIGFsYW",
-      "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club - BBC",
-      "description": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGN2t3cW1BbXpjU3dmaHhMWTNuOG9NWTRTcWF6ZHVyQXFoOEQyYWh0WDRJbjdxYk5wVDhIX1g1aHVUZS03NjFmOERKV2JId3gyUU1vNHBieDgwQWlxNi1keUppdU5zYWli?oc=5",
-      "source": "BBC",
-      "published": "2026-12-04T21:58:19.000Z",
-      "reputation": 94,
-      "likelihood": 80,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Turki Alalshikh"
-      ]
-    },
-    {
       "id": "c2hvdHMgb24gdGFyZ2V0IHBlciA5MCBkZXJieSBjb3",
       "title": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 - FotMob",
       "description": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 &nbsp;&nbsp; FotMob",
@@ -462,6 +477,23 @@
       "edition": "gb",
       "overseas": false,
       "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHRha2VvdmVyIHR1cmtpIGFsYW",
+      "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club - BBC",
+      "description": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club &nbsp;&nbsp; BBC",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGN2t3cW1BbXpjU3dmaHhMWTNuOG9NWTRTcWF6ZHVyQXFoOEQyYWh0WDRJbjdxYk5wVDhIX1g1aHVUZS03NjFmOERKV2JId3gyUU1vNHBieDgwQWlxNi1keUppdU5zYWli?oc=5",
+      "source": "BBC",
+      "published": "2026-12-04T08:00:00.000Z",
+      "reputation": 94,
+      "likelihood": 80,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
     },
     {
       "id": "Y29uZmlybWVkIGFuZHJlYXMgd2VpbWFubiBzaWducy",
@@ -820,38 +852,6 @@
       "players": [
         "Turki Al-"
       ]
-    },
-    {
-      "id": "Ym9iYnkgY2xhcmsgdmFsdWUgcmlzZXMgYWdhaW4gYX",
-      "title": "Bobby Clark value rises again as Derby County transfer plan clear - Derbyshire Live",
-      "description": "Bobby Clark value rises again as Derby County transfer plan clear &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVnpxMWtBZ3B1U2h3RUFtTGI1M3VYVU5KR29lYWFGWkVPNDVGNDAyc2Z3SmtlaXVpSy1fTzcteUVocWN2WXByaHdnS1dsdndBbHZxMmQzSjdOOEVmelRLMEJnUTN1cUhsM19QZnpsTm1Id2tnRU5PYS02RmRDSll1bmtpaHQ2SmlLSmIxZEpLSDAzRDZwOW4xRzVJRldJSTFFUE1LeW95aw?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-24T13:25:00.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "us",
-      "overseas": false,
-      "players": [
-        "Bobby Clark"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGRlYWx0IGFub3RoZXIgaW5qdX",
-      "title": "Derby County dealt another injury blow with summer signing ruled out until January - The72",
-      "description": "Derby County dealt another injury blow with summer signing ruled out until January &nbsp;&nbsp; The72",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nRTV5X29kT2l4dkxMa0RHdVVzR3Z1QkVRWWVXLVRyUWQ5MVVNZ2xjMGxMakZyeElIbUNzeHJHVndqd2NXRlEzTXQ1emJ0REw1RzdJdWU5SEIyTG8xNXdOTGF2UTBuVEw2ek5NQk9INndqV0l2MUJIRDFtYw?oc=5",
-      "source": "The72",
-      "published": "2026-11-24T08:25:00.000Z",
-      "reputation": 66,
-      "likelihood": 54,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
     }
   ]
 }
