@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T15:04:49.155Z",
+  "updatedAt": "2026-12-16T22:36:37.177Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 45,
+  "storyCount": 46,
   "targetCount": 11,
   "targets": [
     {
       "name": "Darren Bent",
-      "score": 66,
+      "score": 65,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 66,
+      "score": 65,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Winter Sale",
-      "score": 60,
+      "score": 58,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -72,7 +72,7 @@
     },
     {
       "name": "Calciomercato Pisa",
-      "score": 43,
+      "score": 41,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -81,7 +81,7 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-15T11:35:47.000Z",
       "firstSeen": "2026-12-16T03:53:56.466Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Jordan Backs Alalshikh Bid",
@@ -227,6 +227,21 @@
       "reputation": 87,
       "likelihood": 90,
       "ratingLabel": "Very strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZXggbWFuIGNpdHkgYWR2aXNlciBpc3N1ZXMgdmVyZG",
+      "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' - Derbyshire Live",
+      "description": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmIwcHl4b3Z6RHBwQWVZYnJzN1M5NV9iSlFfRXJZcm9DY0lrZjBVN3VDTzFMSXVZcmVMVDQ1eW10WVNmaTJKVjBaTzQtVmNSd054eVZjR0pLNnEzbmpXeXdMdEZsRXdua0ZIemc0ODBPZDJpRDFJbU5qM3NQU3hPbG5XNU9XeDM2NU00ZjFTSTZjUDBRUl9MbGUwQmN1Q0lpcHZhdkZHVnF3a09V?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-11T15:34:00.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
@@ -451,7 +466,7 @@
       "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
       "source": "Yardbarker",
-      "published": "2026-12-07T10:48:05.000Z",
+      "published": "2026-12-07T08:00:00.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
@@ -572,23 +587,6 @@
       ]
     },
     {
-      "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
-      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - www.footballtransfers.com",
-      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU0lncXFmNWlUT2Z3dXZoOExSdnYxckI3aUdKZ0NoaHk1a2xINmNLNWw0MC1RQ3NsVGJHcEtqX1Rqdmp1TUk1MlBqczl3UnlrM3JWd2lob2t3bXNLSmVQS0pBdVNaX3pEYWVxYWlKMVN3aDB0QUpaa1BueGhZblZiNmdiNmdWcTNKYmVGcUtieUxXbFVsbGdwdnZGdzdkSGR4VGNUcXF2ZS1odDdI?oc=5",
-      "source": "www.footballtransfers.com",
-      "published": "2026-12-03T18:06:36.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "nl",
-      "overseas": true,
-      "players": [
-        "Andreas Weimann"
-      ]
-    },
-    {
       "id": "Y29uZmlybWVkIGFuZHJlYXMgd2VpbWFubiBzaWducy",
       "title": "CONFIRMED: Andreas Weimann signs for Derby County - www.footballtransfers.com",
       "description": "CONFIRMED: Andreas Weimann signs for Derby County &nbsp;&nbsp; www.footballtransfers.com",
@@ -601,6 +599,23 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
+      "players": [
+        "Andreas Weimann"
+      ]
+    },
+    {
+      "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
+      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - footballtransfers.com",
+      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWIteVl4RlA0WGpuWGhkN01IdG13M29ZZ0NndWU3ZVBLVkhJVzFSUkpiQUNKcl9ucFNiN0dpVmhFSlVpRDJ2bDVGcEdFT09TdTBjdGRkalJrb29RdzR3a0NhWW1FUXlscE5wYUw5cDlOcHBOU2NHdXZ1akhEbkF5Smk2Z1lrd0Q1RnlzUVF5QnhqMktFSkNQRTVKMmhCNE56MkZGV0Rsa0UwNERhODdtbnpR?oc=5",
+      "source": "footballtransfers.com",
+      "published": "2026-12-03T17:32:47.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "nl",
+      "overseas": true,
       "players": [
         "Andreas Weimann"
       ]
