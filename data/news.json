@@ -1,13 +1,39 @@
 {
-  "updatedAt": "2026-12-16T03:53:56.466Z",
+  "updatedAt": "2026-12-16T15:04:49.155Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 46,
-  "targetCount": 9,
+  "storyCount": 45,
+  "targetCount": 11,
   "targets": [
     {
+      "name": "Darren Bent",
+      "score": 66,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-16T11:16:00.000Z",
+      "firstSeen": "2026-12-16T15:04:49.155Z",
+      "isNew": true
+    },
+    {
+      "name": "Carlton Morris",
+      "score": 66,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-16T11:16:00.000Z",
+      "firstSeen": "2026-12-16T15:04:49.155Z",
+      "isNew": true
+    },
+    {
       "name": "Winter Sale",
-      "score": 62,
+      "score": 60,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -46,7 +72,7 @@
     },
     {
       "name": "Calciomercato Pisa",
-      "score": 46,
+      "score": 43,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,6 +150,24 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGFycmVuIGJlbnQgcGlja3Mgb3V0IGRlcmJ5IGNvdW",
+      "title": "Darren Bent picks out Derby County January transfer as Carlton Morris defended - Derbyshire Live",
+      "description": "Darren Bent picks out Derby County January transfer as Carlton Morris defended &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlRULUc2WlYwRThKTFFsWDkwYzBmalZ6QS14NlQxd1A4Z2pGM1A4empCZWpoVWd6NFJ0OGJzUm9hdENkR19nTk43bERBTFplb1o3TF9FOFZNRXNMcDlZWGJJU3d6bHlXa3M3TEh5SjRSTGRheHVJdnBkWktaQndkRW91dGE0ZHpOTGdXdmtLRUpkUVZmMzN6alA3X0pUUUZDbFFhTtIBqgFBVV95cUxNSWNYVUpGc3ZxcVlNbUNPWXVYYzY5MkNTUTBPYmtpOU1ZaUo0bXlJMHNINEM4aXRmbWFrQVVQeENZUWYzWS1zSklWVkhCUGNsQTVXTzRIYmdGb1Z4bU9hQmE5RFlOLTVrQ2JEOFJrV3Y5bmh1VEZMQ1R5MXpibjJUTGt0a3hyTEJONzdiTDRIaUJhODhWblB3QU80cXZWUW5yaVVKOXUzUDlxdw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-16T11:16:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Darren Bent",
+        "Carlton Morris"
+      ]
+    },
     {
       "id": "Y2FsY2lvbWVyY2F0byBwaXNhIHBvc3NpYmlsZSByaX",
       "title": "Calciomercato Pisa, possibile ritorno di Meister a gennaio: il Derby County riflette sul prestito - VTrend",
@@ -412,7 +456,7 @@
       "likelihood": 43,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": []
     },
@@ -528,6 +572,23 @@
       ]
     },
     {
+      "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
+      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - www.footballtransfers.com",
+      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU0lncXFmNWlUT2Z3dXZoOExSdnYxckI3aUdKZ0NoaHk1a2xINmNLNWw0MC1RQ3NsVGJHcEtqX1Rqdmp1TUk1MlBqczl3UnlrM3JWd2lob2t3bXNLSmVQS0pBdVNaX3pEYWVxYWlKMVN3aDB0QUpaa1BueGhZblZiNmdiNmdWcTNKYmVGcUtieUxXbFVsbGdwdnZGdzdkSGR4VGNUcXF2ZS1odDdI?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-03T18:06:36.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "nl",
+      "overseas": true,
+      "players": [
+        "Andreas Weimann"
+      ]
+    },
+    {
       "id": "Y29uZmlybWVkIGFuZHJlYXMgd2VpbWFubiBzaWducy",
       "title": "CONFIRMED: Andreas Weimann signs for Derby County - www.footballtransfers.com",
       "description": "CONFIRMED: Andreas Weimann signs for Derby County &nbsp;&nbsp; www.footballtransfers.com",
@@ -540,23 +601,6 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
-      "players": [
-        "Andreas Weimann"
-      ]
-    },
-    {
-      "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
-      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - footballtransfers.com",
-      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZW1PVDVLNFhIbFIxQ0lvUUFnbmZXNUY0Mk1lV09fdTVfZFNGVjlHMkl1dWRrdWpmT3pycERCQ3FtRTFfLXVUeTkxVGY5bzhOaHZCTDdMeExibDAyb2xTMjBYZnJZakNscThVUmd6azdqWEtlaWtnZV94LTR3aXdCYy0yci1ISC1scDdVZC13RGpxS3ZwS2FiNmpsZGFrbmVPLTZXdnRnZw?oc=5",
-      "source": "footballtransfers.com",
-      "published": "2026-12-03T16:44:07.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "nl",
-      "overseas": true,
       "players": [
         "Andreas Weimann"
       ]
@@ -833,39 +877,6 @@
       "overseas": false,
       "players": [
         "West Ham"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IG5lZWQgbW9yZSBmcm9tIHN1bW",
-      "title": "Derby County ‘need more’ from summer signing following Wolves loss, says reporter - The72",
-      "description": "Derby County ‘need more’ from summer signing following Wolves loss, says reporter &nbsp;&nbsp; The72",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS01obXNrX212ZnhPajhnUFBvVHhtN0FMMXh5bmJGUnFKLVc1dTNQeFJodWZyOEFhakwwQ1p2WUFReF80SkpjTEFRVDAxNUZMNlNQN2wtWng5VWgtMnU4bHpTWE9XOWtLcGlWSlN1QnNFX0lHUC1wbmlNREhUUl9QM3h1bS04S0NQWk5zTnNn?oc=5",
-      "source": "The72",
-      "published": "2026-11-25T08:25:00.000Z",
-      "reputation": 66,
-      "likelihood": 54,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZnJlZGRpZSB0dXJsZXkgbGlrZSBhIG5ldyBzaWduaW",
-      "title": "Freddie Turley 'like a new signing' for Dunfermline after Derby County youngster finally makes comeback - The Courier",
-      "description": "Freddie Turley 'like a new signing' for Dunfermline after Derby County youngster finally makes comeback &nbsp;&nbsp; The Courier",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaHRjZkgxY3g2RlJJY09pYWthNWZVZTlqX1lFSmQ0elVFY1VfU2Q5cXFkOFdUVDBfSXJ2X2hfZEl3cm9uUDdmZFRLTGFkVjd3Uy1mU2Q3elNRYV9IenpZal9PRDFPMXlkQnNXYUpoOFhmYkg2VVh0VWFENUhEeWpJVk5rQ29sMExWUU1PcmpPMGZBMUNKakdHYzh3ZUdDbGlCTFhqaHA2LXp2czlTZExQZ1VPQ2t5TGVIMVE?oc=5",
-      "source": "The Courier",
-      "published": "2026-11-25T06:30:49.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Freddie Turley",
-        "The Courier"
       ]
     }
   ]
