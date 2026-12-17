@@ -1,13 +1,39 @@
 {
-  "updatedAt": "2026-12-17T08:57:18.702Z",
+  "updatedAt": "2026-12-17T15:42:58.104Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 43,
-  "targetCount": 11,
+  "storyCount": 44,
+  "targetCount": 13,
   "targets": [
     {
+      "name": "Archie Brown",
+      "score": 67,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-17T14:32:00.000Z",
+      "firstSeen": "2026-12-17T15:42:58.103Z",
+      "isNew": true
+    },
+    {
+      "name": "Man Utd",
+      "score": 67,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-17T14:32:00.000Z",
+      "firstSeen": "2026-12-17T15:42:58.104Z",
+      "isNew": true
+    },
+    {
       "name": "Darren Bent",
-      "score": 62,
+      "score": 60,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -20,7 +46,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 62,
+      "score": 60,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +59,7 @@
     },
     {
       "name": "Winter Sale",
-      "score": 55,
+      "score": 53,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -72,7 +98,7 @@
     },
     {
       "name": "Calciomercato Pisa",
-      "score": 38,
+      "score": 37,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -150,6 +176,24 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IGFjYWRlbXkgZ3JhZHVhdGUgYX",
+      "title": "Derby County academy graduate Archie Brown eyed for sensational Man Utd transfer - Derbyshire Live",
+      "description": "Derby County academy graduate Archie Brown eyed for sensational Man Utd transfer &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2M0a2JxV1A0RU1RWFRRbnNkMS0wQXhjMDI5eV9nYzN4T2xvN3g3Ri1QdkNQUDF2NDhUdWRUaGVVZGNnal9zUFVVbUE5dGFLZ2doMDBNTW1CLTM0aWhOeWIxRFRTRUNOV1N5MERlXzVsci1hOTFpdDVLcVJ4bmJkUDROakdCNk1Udl9aanpoOUtiM1NvYnRlM1BEbVFWei0tZklON2NaS3NFQ1pOM0HSAbMBQVVfeXFMT3RnOGpFNzhjZTZ2Wnc3TE1GYllPMVJ2MVZRdC1veTI5YW53aU1lUmk4SER3V0w0OUE4dk95eVFTUEJKcl9NWUVBZXota0hkcDQyclQyTGpNT2EtU0pQR1NkVDlkaE5FTlAyQlpITENBMXRvTEV3MWhaUzBucTF3VTBPX1hlZURmanFsd3JQTlREMmRzSGJSSTgxMlZ6RExxVjV3aGJMWHZLMWt6SjJvdzl1bHM?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-17T14:32:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Archie Brown",
+        "Man Utd"
+      ]
+    },
     {
       "id": "ZGFycmVuIGJlbnQgcGlja3Mgb3V0IGRlcmJ5IGNvdW",
       "title": "Darren Bent picks out Derby County January transfer as Carlton Morris defended - Derbyshire Live",
@@ -471,7 +515,7 @@
       "likelihood": 43,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": []
     },
