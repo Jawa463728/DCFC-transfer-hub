@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T02:48:08.622Z",
+  "updatedAt": "2026-12-17T08:57:18.702Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 46,
+  "storyCount": 43,
   "targetCount": 11,
   "targets": [
     {
       "name": "Darren Bent",
-      "score": 64,
+      "score": 62,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,11 +16,11 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-16T11:16:00.000Z",
       "firstSeen": "2026-12-16T15:04:49.155Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Carlton Morris",
-      "score": 64,
+      "score": 62,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -29,12 +29,12 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-16T11:16:00.000Z",
       "firstSeen": "2026-12-16T15:04:49.155Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Winter Sale",
-      "score": 57,
-      "status": "Developing",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Yahoo Sports",
@@ -72,7 +72,7 @@
     },
     {
       "name": "Calciomercato Pisa",
-      "score": 40,
+      "score": 38,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -228,7 +228,7 @@
       "likelihood": 90,
       "ratingLabel": "Very strong",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": []
     },
@@ -843,55 +843,6 @@
       "players": [
         "Back Isaac Gordon",
         "Long Loan"
-      ]
-    },
-    {
-      "id": "YWNhZGVteSBnb3Jkb24gaGVhZHMgdG8gZ2F0ZXNoZW",
-      "title": "ACADEMY: Gordon heads to Gateshead on youth loan - Derby County",
-      "description": "ACADEMY: Gordon heads to Gateshead on youth loan &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdDFFR3BVRGIxY0J6eUYtaUVZOXIyM2lENjkzazd1Y1FmSVVsUnlTZDlUcHJ5S1F5VDhoQUtKT0ZnMnRlUzNvMm81ME1XQzkxTkx2N2pWbF9YaEhLcDZkMVdhMGRCQ3FubVF6d0pFck9DbWxXQWxGbkE2TEZ6dWJGS3JoMFMzT1R2Sk1N?oc=5",
-      "source": "Derby County",
-      "published": "2026-11-26T08:00:00.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "aXNhYWMgZ29yZG9uIGdhdGVzaGVhZCBzaWduIGZ1bG",
-      "title": "Isaac Gordon: Gateshead sign full-back on loan from Derby County - BBC",
-      "description": "Isaac Gordon: Gateshead sign full-back on loan from Derby County &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52RW1VQ1hxZGdHSHQ3NE1sdFFaQ0hXZUpvaEJMdXRqS1FPbGlSQmZKbFRVOVBDZTB1aHh0NDVScUxONm1HczNUVWpWeVZJRTNpRmZBSDlYaHhySXFnekxCSzJCUHM3b3Vk?oc=5",
-      "source": "BBC",
-      "published": "2026-11-26T08:00:00.000Z",
-      "reputation": 94,
-      "likelihood": 72,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Isaac Gordon"
-      ]
-    },
-    {
-      "id": "d2VzdCBoYW0gbXVzdCBwdXNoIHRvIHNpZ24gZGVyYn",
-      "title": "West Ham must push to sign Derby County star that Leeds United nearly signed - Football League World",
-      "description": "West Ham must push to sign Derby County star that Leeds United nearly signed &nbsp;&nbsp; Football League World",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMGNxcWVWcVN2TUtwTDNRWGYyNlNNdlpNekZuRUhqd0VvckVzel80MjBndEFxTUswcUtWb21YaFN1TGx0TVlaMnU0SVBic0pGc1dwdUw2ZGhuejJFbF9jUDFSb2wwempxeVV5eXhWc2dCdGVpMVdnMWgybGU0SjcyNlBucEU5QU8wY0k3Rjl6ODZLV2xUTV92RTMzRldWcDZqTUxOMDJsY05ZOVZCSV9ORw?oc=5",
-      "source": "Football League World",
-      "published": "2026-11-26T07:40:13.000Z",
-      "reputation": 61,
-      "likelihood": 73,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "West Ham"
       ]
     }
   ]
