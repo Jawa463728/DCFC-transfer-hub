@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T20:00:25.998Z",
+  "updatedAt": "2026-12-17T23:32:09.274Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 45,
+  "storyCount": 44,
   "targetCount": 14,
   "targets": [
     {
       "name": "Archie Brown",
-      "score": 66,
+      "score": 65,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 66,
+      "score": 65,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Darren Bent",
-      "score": 59,
+      "score": 58,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -46,7 +46,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 59,
+      "score": 58,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -85,7 +85,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 52,
+      "score": 51,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Calciomercato Pisa",
-      "score": 36,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -545,7 +545,7 @@
       "likelihood": 43,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": []
     },
@@ -899,24 +899,6 @@
       "overseas": false,
       "players": [
         "Lancashire Telegraph"
-      ]
-    },
-    {
-      "id": "Z2F0ZXNoZWFkIHNpZ24gZGVyYnkgY291bnR5IGZ1bG",
-      "title": "Gateshead Sign Derby County Full-Back Isaac Gordon on Month-Long Loan - SSBCrack",
-      "description": "Gateshead Sign Derby County Full-Back Isaac Gordon on Month-Long Loan &nbsp;&nbsp; SSBCrack",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0htdWZDV2xhdHB6OEFURVJzOUNXVGlwUG9rcmszN0IxeXBTQ0RZVUVRNGJNTVc4Y2htQU5aQlcydjBKUmgwajl6ZU1KcHU1bnlrM0xoWkFBZGFYYWk3QkMzM2hYbUJiT1lIaUprMHhwQWREUldxblJVZlRBSHJWczFGZ2tSeW1mVk1Wekh6eVdjN2xSVWdDNktyRVA?oc=5",
-      "source": "SSBCrack",
-      "published": "2026-11-26T20:04:11.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Back Isaac Gordon",
-        "Long Loan"
       ]
     }
   ]
