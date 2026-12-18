@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:41:10.645Z",
+  "updatedAt": "2026-12-18T08:50:42.020Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 45,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "Archie Brown",
-      "score": 64,
+      "score": 63,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,11 +16,11 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-17T14:32:00.000Z",
       "firstSeen": "2026-12-17T15:42:58.103Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Man Utd",
-      "score": 64,
+      "score": 63,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -29,11 +29,11 @@
       "maxLikelihood": 68,
       "lastMention": "2026-12-17T14:32:00.000Z",
       "firstSeen": "2026-12-17T15:42:58.104Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Darren Bent",
-      "score": 58,
+      "score": 56,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -46,7 +46,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 58,
+      "score": 56,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 50,
+      "score": 48,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -107,19 +107,6 @@
       "maxLikelihood": 46,
       "lastMention": "2026-12-17T18:40:21.000Z",
       "firstSeen": "2026-12-17T20:00:25.998Z",
-      "isNew": true
-    },
-    {
-      "name": "Calciomercato Pisa",
-      "score": 34,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "VTrend",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-15T11:35:47.000Z",
-      "firstSeen": "2026-12-16T03:53:56.466Z",
       "isNew": false
     },
     {
@@ -133,6 +120,19 @@
       "maxLikelihood": 51,
       "lastMention": "2026-12-09T05:18:00.000Z",
       "firstSeen": "2026-12-12T03:37:17.271Z",
+      "isNew": false
+    },
+    {
+      "name": "Calciomercato Pisa",
+      "score": 32,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "VTrend",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-15T11:35:47.000Z",
+      "firstSeen": "2026-12-16T03:53:56.466Z",
       "isNew": false
     },
     {
