@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T23:32:09.274Z",
+  "updatedAt": "2026-12-18T02:41:10.645Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 44,
+  "storyCount": 45,
   "targetCount": 14,
   "targets": [
     {
       "name": "Archie Brown",
-      "score": 65,
+      "score": 64,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 65,
+      "score": 64,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -84,19 +84,6 @@
       "isNew": false
     },
     {
-      "name": "Jacob Shilton",
-      "score": 51,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Football Insider",
-      "bestSourceScore": 53,
-      "maxLikelihood": 46,
-      "lastMention": "2026-12-17T18:40:21.000Z",
-      "firstSeen": "2026-12-17T20:00:25.998Z",
-      "isNew": true
-    },
-    {
       "name": "Simon Jordan",
       "score": 51,
       "status": "Fading",
@@ -110,8 +97,21 @@
       "isNew": false
     },
     {
+      "name": "Jacob Shilton",
+      "score": 50,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Football Insider",
+      "bestSourceScore": 53,
+      "maxLikelihood": 46,
+      "lastMention": "2026-12-17T18:40:21.000Z",
+      "firstSeen": "2026-12-17T20:00:25.998Z",
+      "isNew": true
+    },
+    {
       "name": "Calciomercato Pisa",
-      "score": 35,
+      "score": 34,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -275,6 +275,21 @@
       "players": [
         "Winter Sale"
       ]
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHNoZWZmaWVsZCB1bml0ZWQgbX",
+      "title": "Derby County & Sheffield United must make Barnsley swoop ASAP after transfer bombshell - Yardbarker",
+      "description": "Derby County & Sheffield United must make Barnsley swoop ASAP after transfer bombshell &nbsp;&nbsp; Yardbarker",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUE5EQ1JwWW54Tmw4OTl0TGpvbE5mb3ZVSUlZN3I1NHpMbWVNRF9HcWZLM3hZdjVqbjBTejRyMUVaX0NyeFQxekRibDRramNLQnh3QzJyOVRHUGM3SmJQZm05N2V6MmdZbXByQVFtb1RYRTRGd21KcEh2dzY4RzZ3eHRDLWZMZ2dVWDVRNHc2SlJNekhLak5XdGRrVVNLX1NaVXBNTEMxMDlubF8xVlh1MkhUeXpwNXlhQXFzTzdLVkF6Qml3WW5oblg2LVUyY1RrRzVBSzg3VTZIa0hRX0E?oc=5",
+      "source": "Yardbarker",
+      "published": "2026-12-13T11:15:40.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
     },
     {
       "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
