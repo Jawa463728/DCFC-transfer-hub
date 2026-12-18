@@ -1,13 +1,26 @@
 {
-  "updatedAt": "2026-12-18T08:50:42.020Z",
+  "updatedAt": "2026-12-18T15:28:43.321Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 45,
-  "targetCount": 14,
+  "targetCount": 13,
   "targets": [
     {
+      "name": "Turki Alalshikh",
+      "score": 68,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 76,
+      "lastMention": "2026-12-18T09:30:00.000Z",
+      "firstSeen": "2026-12-18T15:28:43.321Z",
+      "isNew": true
+    },
+    {
       "name": "Archie Brown",
-      "score": 63,
+      "score": 61,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -20,7 +33,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 63,
+      "score": 61,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,8 +46,8 @@
     },
     {
       "name": "Darren Bent",
-      "score": 56,
-      "status": "Developing",
+      "score": 54,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -46,8 +59,8 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 56,
-      "status": "Developing",
+      "score": 54,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -98,7 +111,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 48,
+      "score": 47,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -125,7 +138,7 @@
     {
       "name": "Calciomercato Pisa",
       "score": 32,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "VTrend",
@@ -160,35 +173,26 @@
       "lastMention": "2026-12-11T05:18:03.000Z",
       "firstSeen": "2026-12-12T03:37:17.271Z",
       "isNew": false
-    },
-    {
-      "name": "Insider Media Ltd",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Insider Media Ltd",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-08T15:11:34.000Z",
-      "firstSeen": "2026-12-08T16:01:03.485Z",
-      "isNew": false
-    },
-    {
-      "name": "Turki Alalsheikh",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Yahoo",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-08T13:51:58.000Z",
-      "firstSeen": "2026-12-08T16:01:03.485Z",
-      "isNew": false
     }
   ],
   "stories": [
+    {
+      "id": "dHVya2kgYWxhbHNoaWtoIGRvdWJsZXMgZG93biBvbi",
+      "title": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid - Derbyshire Live",
+      "description": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLTRQdTd1elY0LXh3QnF3S3ZSd05xN2Y5dDZTbTJOcXlxQTc3cHppb0g5dDNaOUVibkRFdy16TkhfM0RzWUtzMjRyWFJTMTF4LWZ4a3RpVi1scFc3RlFZNVNVUW9Pa0RocXIybHZXMGJyUUFoRDlRVklSRXhETDk4dG9CTDdMYU5sbThpSGdfbFBfYTl4YTZWXzRRNGU5RzEtd1dNY3c2NHrSAa4BQVVfeXFMTmVmNnJPX1lLQThZNVhfOUh3a1hwVHFIcnlfYjNGZTk4NUxXMTRDMDEtWlNDZkNRb3dfTTU0Zy0tVnZRbE10My1PZ0ZaN0EzM0NBMHZhVzhhSndtNFRKb3V3R1dKM1k0VHlVZXg0SHF5SXJHU2M3TWFqVEZfZmt3eTJpNWQ3aEJvcEY5MVptUUhfV2wzb0ZfTmNNNjZvWUlhbFhVbjhyN0pCNDBfLTBR?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-18T09:30:00.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
     {
       "id": "c291cmNlcyBkZXJieSBjb3VudHkgam9pbmVkIGJ5IG",
       "title": "Sources: Derby County joined by Fulham and Coventry City in race to sign Jacob Shilton - Football Insider",
@@ -258,6 +262,21 @@
       "players": [
         "Calciomercato Pisa"
       ]
+    },
+    {
+      "id": "Z2V0IGRlcmJ5IGNvdW50eSBwcmVtaXVtIGNvdmVyYW",
+      "title": "Get Derby County Premium coverage for £1 for 4 months with our winter offer - Derbyshire Live",
+      "description": "Get Derby County Premium coverage for £1 for 4 months with our winter offer &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXg4YUZhS0lrYmlLWmY2aWt5YU5YSmVOX0NkRURFSDFSNE9kS24wdUxKbzZTSGtJRkFCN1QyWEhDbXc5azBVczBWelZRRHlpWXNQcW9maWtyQ1RMQTBYT0ozQWt6ZUVQMUllR09ZVDNSdzh1bVczR1dFbmhvdkNoRG1Vc2Zjak5VYUZjUnhFV1hpT0lkN0taNkVwZFdXM0h6el9yWg?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-14T15:58:21.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
     },
     {
       "id": "Z2V0IGV2ZW4gbW9yZSBkZXJieSBjb3VudHkgdGFrZW",
@@ -499,23 +518,6 @@
       ]
     },
     {
-      "id": "bG9zc2VzIGRvdWJsZSBhdCBkZXJieSBjb3VudHkgZG",
-      "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded - Insider Media Ltd",
-      "description": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
-      "source": "Insider Media Ltd",
-      "published": "2026-12-08T15:11:34.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Insider Media Ltd"
-      ]
-    },
-    {
       "id": "dHVya2kgYWxhbHNoZWlraCBleWVzIGZhc3QgZGVyYn",
       "title": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week - Yahoo",
       "description": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week &nbsp;&nbsp; Yahoo",
@@ -530,6 +532,23 @@
       "overseas": false,
       "players": [
         "Turki Alalsheikh"
+      ]
+    },
+    {
+      "id": "bG9zc2VzIGRvdWJsZSBhdCBkZXJieSBjb3VudHkgZG",
+      "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded - Insider Media Ltd",
+      "description": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
+      "source": "Insider Media Ltd",
+      "published": "2026-12-08T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Insider Media Ltd"
       ]
     },
     {
@@ -883,38 +902,6 @@
       "edition": "it",
       "overseas": true,
       "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHJlYWNoIHRyYW5zZmVyIGFncm",
-      "title": "Derby County reach transfer agreement as long-term contract signed - Derbyshire Live",
-      "description": "Derby County reach transfer agreement as long-term contract signed &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY052Zm1DZk13SlNvNnlqSlNOQWlVdVNzSGxCV0dsLS02dnl2Uy1qQ3c2V0FpNXVjTzJUY0phZDM5TC1TTUVOdG5VQ2JkWG9BTnRnMkVFQ1A5ZDhZUkNKWUE4V3U2dFBqeVpuZk9vM0Q4WkdldjdPdmhaVzRicEZhQ2Vpd3RHcGpwbVJtTFhQaXR0VklSV2lvTmtFRUFzZFFGN0dRLWZpQjV3NDVm?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-11-27T14:09:00.000Z",
-      "reputation": 87,
-      "likelihood": 90,
-      "ratingLabel": "Very strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "YmxhY2tidXJuIHJvdmVycyBjb25maXJtIGxvbmcgYW",
-      "title": "Blackburn Rovers confirm long-anticipated signing from Derby County - Lancashire Telegraph",
-      "description": "Blackburn Rovers confirm long-anticipated signing from Derby County &nbsp;&nbsp; Lancashire Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWRXVk44RzVhdThZTW9pTlV3Q0lRZ1pna2lPWFB1Z3JmWVlwbDUxMjhoal9Bak5zalh1dWgwcnZVQ3ZYVXdVOE1wcW1KRjJUR3BVRXFtQmFkVEJkb3N3NFJDLWpEaENzd0J3cms3RXo2LUFxS3lYWGtCRENFRHBqQkJCcEExM0p1amlaazRPa2gtOGQxanI5N19lX1dVOWh1?oc=5",
-      "source": "Lancashire Telegraph",
-      "published": "2026-11-27T11:01:41.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Lancashire Telegraph"
-      ]
     }
   ]
 }
