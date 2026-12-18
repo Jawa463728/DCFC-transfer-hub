@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T15:28:43.321Z",
+  "updatedAt": "2026-12-18T23:32:47.875Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 45,
-  "targetCount": 13,
+  "targetCount": 12,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 68,
+      "score": 66,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Archie Brown",
-      "score": 61,
+      "score": 59,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 61,
+      "score": 59,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -45,41 +45,15 @@
       "isNew": false
     },
     {
-      "name": "Darren Bent",
-      "score": 54,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-16T11:16:00.000Z",
-      "firstSeen": "2026-12-16T15:04:49.155Z",
-      "isNew": false
-    },
-    {
-      "name": "Carlton Morris",
-      "score": 54,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-16T11:16:00.000Z",
-      "firstSeen": "2026-12-16T15:04:49.155Z",
-      "isNew": false
-    },
-    {
       "name": "Winter Sale",
       "score": 53,
       "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
-      "bestSource": "Yahoo Sports",
+      "bestSource": "Yahoo",
       "bestSourceScore": 96,
       "maxLikelihood": 73,
-      "lastMention": "2026-12-14T15:57:21.000Z",
+      "lastMention": "2026-12-14T16:40:53.000Z",
       "firstSeen": "2026-12-15T08:28:56.561Z",
       "isNew": false
     },
@@ -97,21 +71,34 @@
       "isNew": false
     },
     {
-      "name": "Simon Jordan",
-      "score": 51,
-      "status": "Fading",
+      "name": "Darren Bent",
+      "score": 52,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
-      "maxLikelihood": 76,
-      "lastMention": "2026-12-08T16:45:00.000Z",
-      "firstSeen": "2026-12-09T01:48:06.263Z",
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-16T11:16:00.000Z",
+      "firstSeen": "2026-12-16T15:04:49.155Z",
+      "isNew": false
+    },
+    {
+      "name": "Carlton Morris",
+      "score": 52,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-16T11:16:00.000Z",
+      "firstSeen": "2026-12-16T15:04:49.155Z",
       "isNew": false
     },
     {
       "name": "Jacob Shilton",
-      "score": 47,
+      "score": 45,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -264,6 +251,23 @@
       ]
     },
     {
+      "id": "Z2V0IGV2ZW4gbW9yZSBkZXJieSBjb3VudHkgdGFrZW",
+      "title": "Get even more Derby County takeover news, analysis & transfers latest for £1 with our Winter Sale - Yahoo",
+      "description": "Get even more Derby County takeover news, analysis & transfers latest for £1 with our Winter Sale &nbsp;&nbsp; Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjJDMFIyNm93N2pGZ3ROU20ycjNiamt2QmRmdUNLVlNRQ0prWkVwMXJKa3hFamExQWIwQlFjVXNSa2Y2bHVjRHpSenZhLWRMV0dfTzhnWWt2UzhFMlB6eFlrd0pmWjg2bURRdTVPYWVnb3dqLWpHdGg4ckRoTC04c0hMbkp0QQ?oc=5",
+      "source": "Yahoo",
+      "published": "2026-12-14T16:40:53.000Z",
+      "reputation": 96,
+      "likelihood": 73,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "us",
+      "overseas": false,
+      "players": [
+        "Winter Sale"
+      ]
+    },
+    {
       "id": "Z2V0IGRlcmJ5IGNvdW50eSBwcmVtaXVtIGNvdmVyYW",
       "title": "Get Derby County Premium coverage for £1 for 4 months with our winter offer - Derbyshire Live",
       "description": "Get Derby County Premium coverage for £1 for 4 months with our winter offer &nbsp;&nbsp; Derbyshire Live",
@@ -277,23 +281,6 @@
       "edition": "gb",
       "overseas": false,
       "players": []
-    },
-    {
-      "id": "Z2V0IGV2ZW4gbW9yZSBkZXJieSBjb3VudHkgdGFrZW",
-      "title": "Get even more Derby County takeover news, analysis & transfers latest for £1 with our Winter Sale - Yahoo Sports",
-      "description": "Get even more Derby County takeover news, analysis & transfers latest for £1 with our Winter Sale &nbsp;&nbsp; Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWjJDMFIyNm93N2pGZ3ROU20ycjNiamt2QmRmdUNLVlNRQ0prWkVwMXJKa3hFamExQWIwQlFjVXNSa2Y2bHVjRHpSenZhLWRMV0dfTzhnWWt2UzhFMlB6eFlrd0pmWjg2bURRdTVPYWVnb3dqLWpHdGg4ckRoTC04c0hMbkp0QQ?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-14T15:57:21.000Z",
-      "reputation": 96,
-      "likelihood": 73,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Winter Sale"
-      ]
     },
     {
       "id": "ZGVyYnkgY291bnR5IHNoZWZmaWVsZCB1bml0ZWQgbX",
