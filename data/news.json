@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T02:36:31.650Z",
+  "updatedAt": "2026-12-19T08:33:53.945Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 45,
-  "targetCount": 12,
+  "storyCount": 44,
+  "targetCount": 11,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 65,
+      "score": 64,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -16,11 +16,11 @@
       "maxLikelihood": 76,
       "lastMention": "2026-12-18T09:30:00.000Z",
       "firstSeen": "2026-12-18T15:28:43.321Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Archie Brown",
-      "score": 58,
+      "score": 57,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 58,
+      "score": 57,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 1,
@@ -72,7 +72,7 @@
     },
     {
       "name": "Darren Bent",
-      "score": 52,
+      "score": 50,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -85,7 +85,7 @@
     },
     {
       "name": "Carlton Morris",
-      "score": 52,
+      "score": 50,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 44,
+      "score": 42,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -107,19 +107,6 @@
       "maxLikelihood": 46,
       "lastMention": "2026-12-17T18:40:21.000Z",
       "firstSeen": "2026-12-17T20:00:25.998Z",
-      "isNew": false
-    },
-    {
-      "name": "Jordan Backs Alalshikh Bid",
-      "score": 34,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Peradaban.id",
-      "bestSourceScore": 48,
-      "maxLikelihood": 51,
-      "lastMention": "2026-12-09T05:18:00.000Z",
-      "firstSeen": "2026-12-12T03:37:17.271Z",
       "isNew": false
     },
     {
@@ -261,7 +248,7 @@
       "likelihood": 73,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Winter Sale"
@@ -873,21 +860,6 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHdhdGZvcmQgcHJvbm9zdGljby",
-      "title": "Derby County-Watford: Pronostico e Quote Championship – 28/11/2026 - ToffeeWeb",
-      "description": "Derby County-Watford: Pronostico e Quote Championship – 28/11/2026 &nbsp;&nbsp; ToffeeWeb",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1lRcFpDLWltekdhQ3ZOMVV2aDZLZVVmQWF2Skc4X1JQVjNOWGpvazg5b3lVckJUYXQzNWhHM281ZjhsaFVTZ1Vkdlg2X0N6MndZU0tCdEtCa0JUNEp0QU5JVTk3Y3BUUWdnNkV2NWMxYWxxeVVTenFKdUlZMDBrbXpkQzhYSG1wdURjY29qc1F6Yy11UlRhVQ?oc=5",
-      "source": "ToffeeWeb",
-      "published": "2026-11-28T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "it",
-      "overseas": true,
       "players": []
     }
   ]
