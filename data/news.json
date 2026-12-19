@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2026-12-19T14:36:30.731Z",
+  "updatedAt": "2026-12-19T18:48:22.092Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 44,
+  "storyCount": 47,
   "targetCount": 11,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 62,
+      "score": 68,
       "status": "Developing",
       "independentReports": 1,
-      "totalStories": 1,
+      "totalStories": 3,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 76,
-      "lastMention": "2026-12-18T09:30:00.000Z",
+      "lastMention": "2026-12-19T11:38:00.000Z",
       "firstSeen": "2026-12-18T15:28:43.321Z",
       "isNew": false
     },
     {
       "name": "Archie Brown",
-      "score": 55,
+      "score": 54,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 55,
+      "score": 54,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 41,
+      "score": 40,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -150,6 +150,57 @@
     }
   ],
   "stories": [
+    {
+      "id": "am9obiBldXN0YWNlIG1ha2VzIGRlcmJ5IGNvdW50eS",
+      "title": "John Eustace makes Derby County takeover 'honesty' request amid Turki Alalshikh bid - Derbyshire Live",
+      "description": "John Eustace makes Derby County takeover 'honesty' request amid Turki Alalshikh bid &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeVVkZ2s2cTlpbE5JX09MZzJnWkVvUGFOdHlFOF9xMURYSVZoaXhaMC0wNElYR0lvcWRJZjg4ZU9yb21ld0FVS25VS3M5QnRPOG5mUzdESWRIVk0teGxDeGpycXJYc18yTk1Mckl1MFAxYWpKSGl4VWlGN2FRdWdtMFhfR1RLWU53bXJoby1aUmFBSTFxZ2VZdGJXMFB0MXZWcEVhVdIBqgFBVV95cUxOSC00a01UVlgwYzNtNFNEeGZTcDFnT2lZZ0ItczU4cXRqbnlma2NsNmp0M0Z3V1NzX2FtTkh1Y2xyTk1FbUZrVmYtNXFpbXdQVDAwVFJycTE0M0RJRmhKV0ZTSUd4SGpvUGduSGtHLUhUeklVUjZBY3NEMDhqeEVDNEgxY016MmpEU1J4RG9nMGhUZTNLWWZ4TGJmZm5RNmZZQTYwMV9nLWxjUQ?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-19T11:38:00.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
+    {
+      "id": "YWNhZGVteSBkamVkamUgam9pbnMgd29yY2VzdGVyIG",
+      "title": "ACADEMY: Djedje joins Worcester City on Youth Loan - Derby County",
+      "description": "ACADEMY: Djedje joins Worcester City on Youth Loan &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNenQ0Ujcxb1V0RWptU0dqX0VvelBnRExwU2hDNDVUWXNXeWhybmxnNTYydldQUkNMMmhRdmhCWmQ3ZF9sQzdnbkRpUHluVk9ndHRZZVdSS2FqRlhBOERDRDk2d05HT1NTcV91ZFdqN2Rpa1NlWUt4b0NfQ215c1cyajZrcVZXS3Rna1lLSGtR?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-19T11:02:19.000Z",
+      "reputation": 99,
+      "likelihood": 97,
+      "ratingLabel": "Very strong",
+      "status": "confirmed",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Youth Loan"
+      ]
+    },
+    {
+      "id": "dHVya2kgYWxhbHNoaWtoIHRlYXNlcyBiaWcgYW5ub3",
+      "title": "Turki Alalshikh teases 'big announcement' amid Derby County takeover bid - Derbyshire Live",
+      "description": "Turki Alalshikh teases 'big announcement' amid Derby County takeover bid &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGVyUHp5bUxGdHpMUERDVVF2cXhjMkpoSFdXcEtDVXBlelB3UldpLVNYMm9FMW4wRzExNk4yY0lfWl9PdFdVZy1IRmV3dGRLNFlXeVhuaWZsODVmY3gxUjNNRG9jRlZ5N01ZUDRWcGtxc0NyN2RpazQ0WHRITW5mNWxFc29udGkwNkYwclZNQjZ3a3kxN09mYTFiS3czaDJ2LTJEME8wYkIzNFRFRFhz0gG0AUFVX3lxTE1FX2UxamZtVWprV01Hbmt6TWVzT2RVUEw2NlhCZWlvUmFycXdQbWJtX2Q1ZkJvUzl5alRSbmd4cFVTWlFKMk1MaURaM05LY085NFNRVE5Ob19MMmt6T2JTWmc0SGhmM3hLNlVadlRjOEk1c25rc0lUdGdNWkZUd0JJR3Vwb1UyeTRGQV83dVBpSjBJV3ZYVjAwWlV2MEt4SzdlZ3NCLUdKZDNvQmU5LVJkVFRGSw?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-19T10:18:23.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIGRvdWJsZXMgZG93biBvbi",
       "title": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid - Derbyshire Live",
@@ -315,21 +366,6 @@
       "players": []
     },
     {
-      "id": "ZXggbWFuIGNpdHkgYWR2aXNlciBpc3N1ZXMgdmVyZG",
-      "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' - Derbyshire Live",
-      "description": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmIwcHl4b3Z6RHBwQWVZYnJzN1M5NV9iSlFfRXJZcm9DY0lrZjBVN3VDTzFMSXVZcmVMVDQ1eW10WVNmaTJKVjBaTzQtVmNSd054eVZjR0pLNnEzbmpXeXdMdEZsRXdua0ZIemc0ODBPZDJpRDFJbU5qM3NQU3hPbG5XNU9XeDM2NU00ZjFTSTZjUDBRUl9MbGUwQmN1Q0lpcHZhdkZHVnF3a09V?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-11T15:34:00.000Z",
-      "reputation": 87,
-      "likelihood": 76,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
       "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
       "title": "ACADEMY: Halliwell heads on loan with Stalybridge - Derby County",
       "description": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
@@ -357,6 +393,21 @@
       "status": "rumour",
       "edition": "it",
       "overseas": true,
+      "players": []
+    },
+    {
+      "id": "ZXggbWFuIGNpdHkgYWR2aXNlciBpc3N1ZXMgdmVyZG",
+      "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' - Derbyshire Live",
+      "description": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmIwcHl4b3Z6RHBwQWVZYnJzN1M5NV9iSlFfRXJZcm9DY0lrZjBVN3VDTzFMSXVZcmVMVDQ1eW10WVNmaTJKVjBaTzQtVmNSd054eVZjR0pLNnEzbmpXeXdMdEZsRXdua0ZIemc0ODBPZDJpRDFJbU5qM3NQU3hPbG5XNU9XeDM2NU00ZjFTSTZjUDBRUl9MbGUwQmN1Q0lpcHZhdkZHVnF3a09V?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 87,
+      "likelihood": 76,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
       "players": []
     },
     {
