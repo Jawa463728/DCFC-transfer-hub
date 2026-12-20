@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T04:59:32.594Z",
+  "updatedAt": "2026-12-20T10:43:20.529Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 50,
+  "storyCount": 51,
   "targetCount": 12,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 65,
+      "score": 64,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 3,
@@ -46,7 +46,7 @@
     },
     {
       "name": "Archie Brown",
-      "score": 52,
+      "score": 50,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -59,7 +59,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 52,
+      "score": 50,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -69,19 +69,6 @@
       "lastMention": "2026-12-17T14:32:00.000Z",
       "firstSeen": "2026-12-17T15:42:58.104Z",
       "isNew": false
-    },
-    {
-      "name": "Dominic Iorfa",
-      "score": 49,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-20T01:22:40.000Z",
-      "firstSeen": "2026-12-20T04:59:32.594Z",
-      "isNew": true
     },
     {
       "name": "Darren Bent",
@@ -110,8 +97,21 @@
       "isNew": false
     },
     {
+      "name": "Dominic Iorfa",
+      "score": 47,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 2,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-20T01:22:40.000Z",
+      "firstSeen": "2026-12-20T04:59:32.594Z",
+      "isNew": true
+    },
+    {
       "name": "Jacob Shilton",
-      "score": 37,
+      "score": 36,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -176,6 +176,23 @@
       "status": "rumour",
       "edition": "nl",
       "overseas": true,
+      "players": [
+        "Dominic Iorfa"
+      ]
+    },
+    {
+      "id": "dHJhbnNmZXIgcnVtb3VyIGRvbWluaWMgaW9yZmEgZn",
+      "title": "Transfer rumour: Dominic Iorfa from Wolverhampton Wanderers to Derby County - www.footballtransfers.com",
+      "description": "Transfer rumour: Dominic Iorfa from Wolverhampton Wanderers to Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVQ1YlpfMWd3a01fa0ZaZUk5eFBHTnRJc1VDeTItZEE1b2p2SkhxMkJPaUdwZkNNNTRuekFtR05uS1UyWlBnRGNIZVc1SXVlWkVFd29CV0RDR3pQay1OOFVLaG1XYzZpZmpqTktzM3JVdE9XR0JNQkhIWHQ4VDlSRFhTdU9DNlVhUHVMYUc4UU9QOFp6Z2xyRDUzM0tXMWkycnlFMw?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-20T00:21:02.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
       "players": [
         "Dominic Iorfa"
       ]
@@ -426,21 +443,6 @@
       "players": []
     },
     {
-      "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
-      "title": "ACADEMY: Halliwell heads on loan with Stalybridge - Derby County",
-      "description": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjhJOFRpa1BrbTAxTmRGNG1mVTZSZVhsYWJ5Y3BITTJWZE9jUzhhMlJlM2xIcTVqMEhSbFRkbDZsWEZEU05NM2NZX0hOemxHREstaFZTNFdCUldJM2ZiUXVGbWlSdmVwOG9DbTVGSFVROVR6SzBVam54bnk3Q3pHWmE1Z2x6RmNhYWRzWg?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-11T13:40:57.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
       "id": "YmxhY2tidXJuIHJvdmVycyBkZXJieSBjb3VudHkgcH",
       "title": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 - ToffeeWeb",
       "description": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 &nbsp;&nbsp; ToffeeWeb",
@@ -453,6 +455,21 @@
       "status": "rumour",
       "edition": "it",
       "overseas": true,
+      "players": []
+    },
+    {
+      "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
+      "title": "ACADEMY: Halliwell heads on loan with Stalybridge - Derby County",
+      "description": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjhJOFRpa1BrbTAxTmRGNG1mVTZSZVhsYWJ5Y3BITTJWZE9jUzhhMlJlM2xIcTVqMEhSbFRkbDZsWEZEU05NM2NZX0hOemxHREstaFZTNFdCUldJM2ZiUXVGbWlSdmVwOG9DbTVGSFVROVR6SzBVam54bnk3Q3pHWmE1Z2x6RmNhYWRzWg?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
       "players": []
     },
     {
