@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T00:09:31.470Z",
+  "updatedAt": "2026-12-20T04:59:32.594Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 47,
-  "targetCount": 11,
+  "storyCount": 50,
+  "targetCount": 12,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 66,
+      "score": 65,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 3,
@@ -16,32 +16,6 @@
       "maxLikelihood": 76,
       "lastMention": "2026-12-19T11:38:00.000Z",
       "firstSeen": "2026-12-18T15:28:43.321Z",
-      "isNew": false
-    },
-    {
-      "name": "Archie Brown",
-      "score": 53,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-17T14:32:00.000Z",
-      "firstSeen": "2026-12-17T15:42:58.103Z",
-      "isNew": false
-    },
-    {
-      "name": "Man Utd",
-      "score": 53,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-17T14:32:00.000Z",
-      "firstSeen": "2026-12-17T15:42:58.104Z",
       "isNew": false
     },
     {
@@ -71,6 +45,45 @@
       "isNew": false
     },
     {
+      "name": "Archie Brown",
+      "score": 52,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-17T14:32:00.000Z",
+      "firstSeen": "2026-12-17T15:42:58.103Z",
+      "isNew": false
+    },
+    {
+      "name": "Man Utd",
+      "score": 52,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-17T14:32:00.000Z",
+      "firstSeen": "2026-12-17T15:42:58.104Z",
+      "isNew": false
+    },
+    {
+      "name": "Dominic Iorfa",
+      "score": 49,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-20T01:22:40.000Z",
+      "firstSeen": "2026-12-20T04:59:32.594Z",
+      "isNew": true
+    },
+    {
       "name": "Darren Bent",
       "score": 49,
       "status": "Fading",
@@ -98,7 +111,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 39,
+      "score": 37,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -150,6 +163,53 @@
     }
   ],
   "stories": [
+    {
+      "id": "dHJhbnNmZXJnZXJ1Y2h0IGRvbWluaWMgaW9yZmEgdm",
+      "title": "Transfergerucht: Dominic Iorfa van Wolverhampton Wanderers naar Derby County - www.footballtransfers.com",
+      "description": "Transfergerucht: Dominic Iorfa van Wolverhampton Wanderers naar Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVThDUWc2Q3M4NjctNVhxOXVpeUs4bHhfVG42WC0xek5IM2lpUnQyS29MVUVmVlpDRFlqYm5QZk5JRlExUXdrTzhfWHY2NVhxdEp6dFFnYnhfRFB5azJzZVlHcVBBT0dSZU5aWFdzWjVhbVl1ZWxFVTd5UEJ3QTZRcGZxVHg3eVpLbG9kZXFlbGJZZXRhVHYxazFuS1NMYXhKVTlWRHZHRQ?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-20T01:22:40.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "nl",
+      "overseas": true,
+      "players": [
+        "Dominic Iorfa"
+      ]
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGxpbmNvbG4gY2l0eSAxOSAxMi",
+      "title": "Derby County - Lincoln City, 19.12.2026 - Championship - Spielbericht - Transfermarkt",
+      "description": "Derby County - Lincoln City, 19.12.2026 - Championship - Spielbericht &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZzhscGVTc09VZW5aTy1DX3VYZ1dFaTRhMEVFaG5YcGpWNllZMTFjMk9PQzcyaFBRcVZJV1kzX1hDWU9JOUVRcXZSRkRYTDc2cDNNV2szdjhJVklTejhkeWZXWFE5N19QcGJPeVhsX0Z3TUxFWWpz?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-19T15:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGJ8VHJhbnNmZXJtYXJrdA",
+      "title": "Derby County B - Transfermarkt",
+      "description": "Derby County B &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dDdOUXBYM0tIUzJqbk1hcFMxNEhOeVNtUVROY1pmRHM5R05oaGJnd3ZGMGtlMDk3NGZEQUpYekZuSUlIejJlcFV3YTh5MVhybVVzMmJDdGF2aW1wakxQelZDaVI2SXhJN0xISGVQYXZ5T0E?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-19T14:42:02.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "am9obiBldXN0YWNlIG1ha2VzIGRlcmJ5IGNvdW50eS",
       "title": "John Eustace makes Derby County takeover 'honesty' request amid Turki Alalshikh bid - Derbyshire Live",
