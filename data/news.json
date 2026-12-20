@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:45:46.782Z",
+  "updatedAt": "2026-12-20T00:09:31.470Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 47,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 67,
+      "score": 66,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 3,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Archie Brown",
-      "score": 54,
+      "score": 53,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Man Utd",
-      "score": 54,
+      "score": 53,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
