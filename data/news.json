@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T10:43:20.529Z",
+  "updatedAt": "2026-12-20T15:52:39.775Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 51,
+  "storyCount": 52,
   "targetCount": 12,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 64,
+      "score": 62,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 3,
@@ -46,8 +46,8 @@
     },
     {
       "name": "Archie Brown",
-      "score": 50,
-      "status": "Watch",
+      "score": 49,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -59,8 +59,8 @@
     },
     {
       "name": "Man Utd",
-      "score": 50,
-      "status": "Watch",
+      "score": 49,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Derbyshire Live",
@@ -98,10 +98,10 @@
     },
     {
       "name": "Dominic Iorfa",
-      "score": 47,
+      "score": 46,
       "status": "Watch",
       "independentReports": 1,
-      "totalStories": 2,
+      "totalStories": 3,
       "bestSource": "www.footballtransfers.com",
       "bestSourceScore": 48,
       "maxLikelihood": 43,
@@ -111,7 +111,7 @@
     },
     {
       "name": "Jacob Shilton",
-      "score": 36,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -176,6 +176,23 @@
       "status": "rumour",
       "edition": "nl",
       "overseas": true,
+      "players": [
+        "Dominic Iorfa"
+      ]
+    },
+    {
+      "id": "dHJhbnNmZXIgcnVtb3IgZG9taW5pYyBpb3JmYSBmcm",
+      "title": "Transfer rumor: Dominic Iorfa from Wolverhampton Wanderers to Derby County - www.footballtransfers.com",
+      "description": "Transfer rumor: Dominic Iorfa from Wolverhampton Wanderers to Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjllWFZjYl9USVBaNVo0ZjNseGRpZ093cnlSaHRNbThld0JVN2ZuQkpOcFFaR3plNFRnVE5NT1JVOTZ0ZlZ0UURsTk1lR0J3d2V6TmVELTRpQkNuUlV0VXY0dk5naDhqVDJpY2JuYUJKMmRxc1BvRTVMc3hVRndJSnhsbVJZanY1eldBY1JGSHp4bHNsX1JPaFNabS1RS3p5Z0xJ?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-20T01:01:00.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
       "players": [
         "Dominic Iorfa"
       ]
@@ -413,21 +430,6 @@
       "players": []
     },
     {
-      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
-      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
-      "published": "2026-12-12T02:27:05.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
       "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
       "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
       "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
@@ -467,6 +469,21 @@
       "reputation": 99,
       "likelihood": 75,
       "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
+      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
