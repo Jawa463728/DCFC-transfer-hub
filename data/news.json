@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T15:52:39.775Z",
+  "updatedAt": "2026-12-20T19:44:27.594Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 52,
+  "storyCount": 53,
   "targetCount": 12,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 62,
+      "score": 61,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 3,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Dominic Iorfa",
-      "score": 46,
+      "score": 45,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 3,
@@ -107,12 +107,12 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-20T01:22:40.000Z",
       "firstSeen": "2026-12-20T04:59:32.594Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Jacob Shilton",
-      "score": 35,
-      "status": "Watch",
+      "score": 34,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Football Insider",
@@ -163,6 +163,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
+      "title": "Derby County Jugend - Transfermarkt",
+      "description": "Derby County Jugend &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHBxcUZaV2ZNV0VQTlVLMVM4WFpfX2phbzhQVXloNlQxV3dQUTJta1k5blpraElzd1c4bjNqR09YWlpKcWVpcGRpaGtkWThESmVGandVX2ZYaDc2S1pkM1MzTWNUOEtaLTJqUUNWUzRjWmhSbUZFdnlxVDYwS1JwUUthWWxXSy1qdmt5ME54ZVY?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-20T11:12:23.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "dHJhbnNmZXJnZXJ1Y2h0IGRvbWluaWMgaW9yZmEgdm",
       "title": "Transfergerucht: Dominic Iorfa van Wolverhampton Wanderers naar Derby County - www.footballtransfers.com",
