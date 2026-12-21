@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T01:48:52.453Z",
+  "updatedAt": "2026-12-21T07:58:00.883Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 53,
-  "targetCount": 12,
+  "targetCount": 10,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 60,
-      "status": "Developing",
-      "independentReports": 1,
-      "totalStories": 3,
+      "score": 70,
+      "status": "Strong",
+      "independentReports": 2,
+      "totalStories": 4,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 76,
-      "lastMention": "2026-12-19T11:38:00.000Z",
+      "lastMention": "2026-12-21T05:07:35.000Z",
       "firstSeen": "2026-12-18T15:28:43.321Z",
       "isNew": false
     },
@@ -32,17 +32,17 @@
       "isNew": false
     },
     {
-      "name": "Valore Equo Contratti",
-      "score": 53,
-      "status": "Fading",
+      "name": "Arabian Business",
+      "score": 51,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
-      "bestSource": "懂球帝",
-      "bestSourceScore": 96,
-      "maxLikelihood": 73,
-      "lastMention": "2026-12-11T05:23:17.000Z",
-      "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": false
+      "bestSource": "Arabian Business",
+      "bestSourceScore": 48,
+      "maxLikelihood": 51,
+      "lastMention": "2026-12-21T05:07:35.000Z",
+      "firstSeen": "2026-12-21T07:58:00.883Z",
+      "isNew": true
     },
     {
       "name": "Archie Brown",
@@ -98,7 +98,7 @@
     },
     {
       "name": "Dominic Iorfa",
-      "score": 44,
+      "score": 42,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 3,
@@ -134,35 +134,27 @@
       "lastMention": "2026-12-15T11:35:47.000Z",
       "firstSeen": "2026-12-16T03:53:56.466Z",
       "isNew": false
-    },
-    {
-      "name": "Precio Justo",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "懂球帝",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-11T05:23:14.000Z",
-      "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": false
-    },
-    {
-      "name": "Preço Justo Sim",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "懂球帝",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-11T05:18:03.000Z",
-      "firstSeen": "2026-12-12T03:37:17.271Z",
-      "isNew": false
     }
   ],
   "stories": [
+    {
+      "id": "c2F1ZGkgYmlsbGlvbmFpcmUgdHVya2kgYWxhbHNoaW",
+      "title": "Saudi billionaire Turki Alalshikh teases Derby County takeover bid on its way - Arabian Business",
+      "description": "Saudi billionaire Turki Alalshikh teases Derby County takeover bid on its way &nbsp;&nbsp; Arabian Business",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVFVqczNPX0lDZTFBdGM3NDJ6eVEzc1N5V2RBdkhSaG9yZGF6TWpTc1BtVmNCaFpXSDdtQ1lHMFpQQUt5S0dYTjUwMjR6WDdBLXpqVGFfZVpBREtsTDhmaFNmWXlTdkpFdHExV05MbnBwLVBqS3MwRGFTSGhZM0dleDh5WmtTNWNPMnZjOFFNZi1XT0Izc0UtZWpiVGl5VmdUTm9UQnJMQzFKM1IwOXFOTnpWRlFvNGpFMHdaMEJHVDBSQko4bkE?oc=5",
+      "source": "Arabian Business",
+      "published": "2026-12-21T05:07:35.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh",
+        "Arabian Business"
+      ]
+    },
     {
       "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
       "title": "Derby County Jugend - Transfermarkt",
@@ -1002,21 +994,6 @@
       "reputation": 66,
       "likelihood": 62,
       "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGNvbnNpZGVyIG1vdmUgZm9yIG",
-      "title": "Derby County consider move for Championship promotion-winner as John Eustace pressure persists - The72",
-      "description": "Derby County consider move for Championship promotion-winner as John Eustace pressure persists &nbsp;&nbsp; The72",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMzJuU2dESjk5VVB1bnptM3hqVzBXUlJVcFp0ZVNjRjFBZU9ZTFQ2YzFTNW1nTTczNXpkTHlrcDVjS3hhUGV1WF9OODlIak5ZYmJycGhUc3RJTDlZNXA5bjdQd3d1cjVySkpZR0psRm00ZWh5T2hkV3dBc1g5aTFJUGNfbEQ?oc=5",
-      "source": "The72",
-      "published": "2026-11-30T07:00:00.000Z",
-      "reputation": 66,
-      "likelihood": 54,
-      "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
