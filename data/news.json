@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T04:44:00.160Z",
+  "updatedAt": "2026-12-22T12:10:29.500Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 56,
@@ -7,20 +7,20 @@
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 67,
-      "status": "Developing",
+      "score": 70,
+      "status": "Strong",
       "independentReports": 2,
-      "totalStories": 5,
+      "totalStories": 6,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 76,
-      "lastMention": "2026-12-21T14:29:00.000Z",
+      "lastMention": "2026-12-22T10:47:00.000Z",
       "firstSeen": "2026-12-18T15:28:43.321Z",
       "isNew": false
     },
     {
       "name": "Winter Sale",
-      "score": 66,
+      "score": 64,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 2,
@@ -85,7 +85,7 @@
     },
     {
       "name": "Arabian Business",
-      "score": 46,
+      "score": 44,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,7 +98,7 @@
     },
     {
       "name": "Dominic Iorfa",
-      "score": 37,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 3,
@@ -137,6 +137,23 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IHRha2VvdmVyIGxhdGVzdCB0dX",
+      "title": "Derby County takeover latest: Turki Alalshikh intervention, one-word response and his deal timeline - Derbyshire Live",
+      "description": "Derby County takeover latest: Turki Alalshikh intervention, one-word response and his deal timeline &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkRlMDRmc0JCSnAyZWJ6QjZMVWwwT055VTRhRExVei1pTThjTWRZbjdPOTR2UXg2YzhidXktNHdyVHRzLXAtRXpqYXFCdzdZWjJieEdfQXo5VjUxQmR3dEwtN3VpS2xWY0xtVEExYktURnRVRWF4YklJbmRqV2ttR0t5aFdnOUI4UUt3cWpKMWlhdWx2dVZ2MWdWZF80bHpuVXVsaDRxMTd3VG9y0gGyAUFVX3lxTE56eU5Cb3NjcjdaaXNUVWhJRzlQZk9xeGJvcnRYangwWkV5NU5CVGtMSVhiQ1M5cGdmQjNzS281QTg5QXBXZG1TbmhZV3JoTHp0WV9lNEUtTWJ1b1BfQmxnOGVOTS1jQUlSREdrQUNBNzhhSWx5S0N6SU9HUnZHUE5RU1JPQ2dQRGp6ZmQ5My1YMlVlUnJ1Nk5lUHJkQ1lxbXFGbllaV3BFei1aTHVma2NmS2c?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-22T10:47:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
     {
       "id": "d29sdmVyaGFtcHRvbiB3YW5kZXJlcnMgZmMgdTIxIG",
       "title": "Wolverhampton Wanderers FC U21 - Derby County FC U21. Mecz na żywo - Transfery.info",
@@ -1029,23 +1046,6 @@
       "overseas": false,
       "players": [
         "Pride Park"
-      ]
-    },
-    {
-      "id": "YmVsaWVmcyB3ZXJlbiB0IGFsaWduZWQgYmxhY2tidX",
-      "title": "'Beliefs weren't aligned' - Blackburn Rovers signing makes Derby County claim - Lancashire Telegraph",
-      "description": "'Beliefs weren't aligned' - Blackburn Rovers signing makes Derby County claim &nbsp;&nbsp; Lancashire Telegraph",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVi1HMU9nSjVHWmkydGNEOWppX3JBeFJSbThRUXlPNmRNS2xOdTRSZmxtLW4wRUhCcUVuQlRZMFRJSkxsRFlJNkRPSUgtTnZDMkJFSjNsTWtrQkVmdHhZb0NkbngzQlNiblRyR0tOM2M2THJnWXptRk9zYzg4dDB3YkNyRXUzQzI4OGxtYTZGSklOWnVHNnJwdWFnUjc2Y19TT1dNN1FZLUk4QVNydzVGWQ?oc=5",
-      "source": "Lancashire Telegraph",
-      "published": "2026-12-01T11:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Lancashire Telegraph"
       ]
     }
   ]
