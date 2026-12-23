@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:47:09.635Z",
+  "updatedAt": "2026-12-23T23:33:14.622Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 53,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 63,
+      "score": 61,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 6,
@@ -20,8 +20,8 @@
     },
     {
       "name": "Winter Sale",
-      "score": 57,
-      "status": "Developing",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 2,
       "bestSource": "Yahoo",
@@ -85,7 +85,7 @@
     },
     {
       "name": "Arabian Business",
-      "score": 36,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
