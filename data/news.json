@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T11:57:03.602Z",
+  "updatedAt": "2026-12-23T18:47:09.635Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 52,
+  "storyCount": 53,
   "targetCount": 10,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 64,
+      "score": 63,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 6,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Winter Sale",
-      "score": 58,
+      "score": 57,
       "status": "Developing",
       "independentReports": 1,
       "totalStories": 2,
@@ -85,7 +85,7 @@
     },
     {
       "name": "Arabian Business",
-      "score": 38,
+      "score": 36,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -137,6 +137,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IHBsYXllcnMgcGVybWl0dGVkIH",
+      "title": "Derby County players permitted to speak to rival clubs next week as January transfer window opens - Derbyshire Live",
+      "description": "Derby County players permitted to speak to rival clubs next week as January transfer window opens &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFprODE5NER6U0ZkRWo2eU5iRHhQSXNaa09yaElybzJOMmhRZHZTTy0wcER1MUxRcll0T292azhtLTRENkhUREF3S05BNTEzYzVkcDJFLTMyX2UzX2trU1ZWYXB2Q2RVWjZMVko5U1laak4tSTdCVHpCSXIxVDZYTGM2blNLUGhLbVVjb2hyQXViMUVqeUdEX25rWXhBenJxRFFaemlpQnh6ZmM?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-23T11:37:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
     {
       "id": "cG9sbCB3aWxsIHR1cmtpIGFsYWxzaGlraCBzIHBvdG",
       "title": "POLL: Will Turki Alalshikh’s potential Derby County takeover be the right move? - Derbyshire Live",
@@ -242,7 +257,7 @@
       "likelihood": 73,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Winter Sale"
@@ -309,7 +324,7 @@
       "likelihood": 32,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Dominic Iorfa"
@@ -326,7 +341,7 @@
       "likelihood": 32,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Dominic Iorfa"
@@ -441,7 +456,7 @@
       "likelihood": 46,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Jacob Shilton"
@@ -618,7 +633,7 @@
       "likelihood": 90,
       "ratingLabel": "Very strong",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": []
     },
@@ -925,7 +940,7 @@
       "likelihood": 80,
       "ratingLabel": "Strong",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Turki Alalshikh"
