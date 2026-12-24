@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:56:49.482Z",
+  "updatedAt": "2026-12-24T17:36:44.352Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 54,
@@ -7,7 +7,7 @@
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 59,
+      "score": 57,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 6,
@@ -23,7 +23,7 @@
       "score": 53,
       "status": "Fading",
       "independentReports": 1,
-      "totalStories": 2,
+      "totalStories": 1,
       "bestSource": "Yahoo",
       "bestSourceScore": 96,
       "maxLikelihood": 73,
@@ -137,6 +137,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "YWNhZGVteSBiYW5rcyBjb21wbGV0ZXMgY2hhc2V0b3",
+      "title": "ACADEMY: Banks completes Chasetown loan move - Derby County",
+      "description": "ACADEMY: Banks completes Chasetown loan move &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16QVk2eTkyZGZEOWtzSW1BeTBBQV8teC1EVjZjYkpzc2syUlo2V2I2aVRyRzA4SGRidUpKTndtYUhVcmNxMGhwcmhjYThPX05CVlNSZFhCSnk3UjJ3Q2RFS3FGZ05ZZnRjN2Q4cXB6UXRLaHVUM0FqN19saEVmYlE?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-24T15:03:59.000Z",
+      "reputation": 99,
+      "likelihood": 97,
+      "ratingLabel": "Very strong",
+      "status": "confirmed",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHNhIGRhcyByZWNvcmRlcyBnYW",
+      "title": "Derby County - Saídas recordes (Galeria) - Transfermarkt",
+      "description": "Derby County - Saídas recordes (Galeria) &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXZwSFU3WGFzZVRCSG44T3BaSG5uTkcxN0E2VFpaV0U4eXg4QnZRQlp2SDhVQTB4Qy16R3k0Y21TWVNuZTkwM2o4WHN1UnBwQ05zOXM5Qnc0ODgxWnhyUTluQ2NLSTlxbkhZMWhua2ZyUVBseXBWVGhSeFlDR2dsMEd0SUNVU2pHcTI3eVA3LXRad2Z1RkRxd3FQdVRFVFNYb1JrWmI0dUpQZ0JkcGoxZVVZYw?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-24T12:13:47.000Z",
+      "reputation": 96,
+      "likelihood": 73,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "pt",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "am9obiBldXN0YWNlIG1ha2VzIGhpcyBkZXJieSBjb3",
       "title": "John Eustace makes his Derby County transfer point and answers takeover question - Derbyshire Live",
@@ -593,6 +623,23 @@
       "players": []
     },
     {
+      "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
+      "title": "EVENTS: December Signing Session Sold Out - Derby County",
+      "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
+      "source": "Derby County",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "confirmed",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "December Signing Session Sold"
+      ]
+    },
+    {
       "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
       "title": "ACADEMY: Halliwell heads on loan with Stalybridge - Derby County",
       "description": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
@@ -651,23 +698,6 @@
       "edition": "gb",
       "overseas": false,
       "players": []
-    },
-    {
-      "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
-      "title": "EVENTS: December Signing Session Sold Out - Derby County",
-      "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "confirmed",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "December Signing Session Sold"
-      ]
     },
     {
       "id": "ZGVyYnkgY291bnR5IHN1YiAyMSBmYyBicmVudGZvcm",
@@ -824,7 +854,7 @@
       "description": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2dYVGZlcklMejdmZE5NM3l3WnlZRW9yNDBrZVMtMHRTWDFRdlB5SG9zNTBwSmFCbVd4clM1c0Jqbnp6RVd0X1hKamNlNTJMLW1HaGsybTFZR2d4Z3JvdXlEa1dhR1FvMEpHOThSYWdfR0tHbDNpSWVRYzc5cmFsNmhpVG1aSlI3MjNsNUw2bVBUMVVHSTdlWUJKdERtY3pMWjhmMWJHakFlR1VrR09HY1BCQQ?oc=5",
       "source": "Derby County",
-      "published": "2026-12-07T16:07:22.000Z",
+      "published": "2026-12-07T08:00:00.000Z",
       "reputation": 99,
       "likelihood": 75,
       "ratingLabel": "Strong",
@@ -976,40 +1006,6 @@
       "overseas": false,
       "players": [
         "Andreas Weimann"
-      ]
-    },
-    {
-      "id": "YmV2ZXN0aWdkIGFuZHJlYXMgd2VpbWFubiB0ZWtlbn",
-      "title": "BEVESTIGD: Andreas Weimann tekent voor Derby County - footballtransfers.com",
-      "description": "BEVESTIGD: Andreas Weimann tekent voor Derby County &nbsp;&nbsp; footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWWIteVl4RlA0WGpuWGhkN01IdG13M29ZZ0NndWU3ZVBLVkhJVzFSUkpiQUNKcl9ucFNiN0dpVmhFSlVpRDJ2bDVGcEdFT09TdTBjdGRkalJrb29RdzR3a0NhWW1FUXlscE5wYUw5cDlOcHBOU2NHdXZ1akhEbkF5Smk2Z1lrd0Q1RnlzUVF5QnhqMktFSkNQRTVKMmhCNE56MkZGV0Rsa0UwNERhODdtbnpR?oc=5",
-      "source": "footballtransfers.com",
-      "published": "2026-12-03T17:32:47.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "nl",
-      "overseas": true,
-      "players": [
-        "Andreas Weimann"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
-      "title": "Derby County press conference notebook: Transfer plans, contract hope and Carlton Morris backing - Derbyshire Live",
-      "description": "Derby County press conference notebook: Transfer plans, contract hope and Carlton Morris backing &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN0dTVUkwTVlGV3FMVkpSXzN5VVpfLUZNT2J6U0Yybm1ZdXRwOHJUbUZrS0NKNEU4WXpGNnNmSGxYRWpfaF95OGJEMkhIZ242WnYta016V2ljYk5YY2twQUtDNHNYYW1DZlpjUk1HU3FHT0duMk00YWFjclhWZm8yVS1yMjJKSk5XRFg0aDZRRXBObS1UQVc2VXd5Y1RmY3hTclRFVFMxb1NyMzQ1elE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-03T16:30:00.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Carlton Morris"
       ]
     }
   ]
