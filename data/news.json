@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T03:40:38.270Z",
+  "updatedAt": "2026-12-24T10:56:49.482Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 53,
+  "storyCount": 54,
   "targetCount": 10,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 60,
+      "score": 59,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 6,
@@ -20,8 +20,8 @@
     },
     {
       "name": "Winter Sale",
-      "score": 54,
-      "status": "Watch",
+      "score": 53,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 2,
       "bestSource": "Yahoo",
@@ -86,7 +86,7 @@
     {
       "name": "Arabian Business",
       "score": 34,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Arabian Business",
@@ -137,6 +137,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "am9obiBldXN0YWNlIG1ha2VzIGhpcyBkZXJieSBjb3",
+      "title": "John Eustace makes his Derby County transfer point and answers takeover question - Derbyshire Live",
+      "description": "John Eustace makes his Derby County transfer point and answers takeover question &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkFzN3kzVnJ6My1KYnFWQVVjdkQ2UVNiMTdUaDJ0VklFU0FHN29hMEVqMGs4RUd2VXVNXzNuY0luRnJlOG9TS3NFaFZzTmZVYlJFMkszSmpRU081ZS00SmlnTmM3Qld1YmFZNlh1c2hmeEhzdGtEeXdwSzZDTHNxUV9CWS1HMEtWRV9zZUpvNVo3aFc1WEtDMVFCcG1xVnZXcEo2OdIBqgFBVV95cUxQY3pMUVdxcTRGaW5OT01LVF9hbHVJRGJwS3JiT2NyZUpuQ0Y0NEFGdGxSODQyXzE3TTFhRXdqdFkwbVAyNmdmZXRYSV9kSE91aUtYTm5fSGRCWlp2T0RsQ0tQTHFfNFV5VXF4MFAxUks3S2JEZTFHVy1qekdLZENwSmdxZkhxaWZ5cnhsanNEbEd6NFVLby1aVG5rZ2NDaWZyRkZJRHhkSWxhQQ?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-24T09:45:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
     {
       "id": "ZGVyYnkgY291bnR5IHBsYXllcnMgcGVybWl0dGVkIH",
       "title": "Derby County players permitted to speak to rival clubs next week as January transfer window opens - Derbyshire Live",
