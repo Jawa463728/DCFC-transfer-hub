@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T17:36:44.352Z",
+  "updatedAt": "2026-12-24T22:11:13.818Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 54,
+  "storyCount": 53,
   "targetCount": 10,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 57,
+      "score": 56,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 6,
@@ -623,6 +623,21 @@
       "players": []
     },
     {
+      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
+      "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
+      "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjdIWHZiNG5wM0doX1MyMDE1dGJMRXpNVUoxdm1WNUYzcmp3SXBBMkF0YnZrSmVuTE4wNlBuZnBRU040Zm5IT25UbHFSb1IyaVNVbE9sYkw1TkU2R1pXVXBMVFJJYWpwM2hpejUxMC0teEVDenFhd3IyT2VXY2xhd2hBeWJEcFVQUjBERTlXbEVMVnEtSHFsODdWWWM0Q1phRnJXUkRONTg0bVpLektz?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 87,
+      "likelihood": 90,
+      "ratingLabel": "Very strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
       "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
       "title": "EVENTS: December Signing Session Sold Out - Derby County",
       "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
@@ -679,21 +694,6 @@
       "reputation": 87,
       "likelihood": 76,
       "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
-      "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
-      "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjdIWHZiNG5wM0doX1MyMDE1dGJMRXpNVUoxdm1WNUYzcmp3SXBBMkF0YnZrSmVuTE4wNlBuZnBRU040Zm5IT25UbHFSb1IyaVNVbE9sYkw1TkU2R1pXVXBMVFJJYWpwM2hpejUxMC0teEVDenFhd3IyT2VXY2xhd2hBeWJEcFVQUjBERTlXbEVMVnEtSHFsODdWWWM0Q1phRnJXUkRONTg0bVpLektz?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 90,
-      "ratingLabel": "Very strong",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
@@ -849,6 +849,21 @@
       ]
     },
     {
+      "id": "c2hlZmZpZWxkIHVuaXRlZCBkZXJieSBjb3VudHkgbX",
+      "title": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January - Yardbarker",
+      "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
+      "source": "Yardbarker",
+      "published": "2026-12-07T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "us",
+      "overseas": false,
+      "players": []
+    },
+    {
       "id": "c3VwcG9ydGVycyBiZSBhIHlvdW5nIHJhbXMgcmVwb3",
       "title": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session - Derby County",
       "description": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
@@ -864,21 +879,6 @@
       "players": [
         "Our Player Signing Session"
       ]
-    },
-    {
-      "id": "c2hlZmZpZWxkIHVuaXRlZCBkZXJieSBjb3VudHkgbX",
-      "title": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January - Yardbarker",
-      "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
-      "source": "Yardbarker",
-      "published": "2026-12-07T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "us",
-      "overseas": false,
-      "players": []
     },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
@@ -989,23 +989,6 @@
       "overseas": false,
       "players": [
         "Turki Alalshikh"
-      ]
-    },
-    {
-      "id": "Y29uZmlybWVkIGFuZHJlYXMgd2VpbWFubiBzaWducy",
-      "title": "CONFIRMED: Andreas Weimann signs for Derby County - www.footballtransfers.com",
-      "description": "CONFIRMED: Andreas Weimann signs for Derby County &nbsp;&nbsp; www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzYyd2o0aEtwaDJWQ3hnNkI2bXJXTExFUTRNZXYtX3lSelVuaHU3NGJ4V1pLSEJVQ3pISVktcjlKUW13Nl9ZemgzNXFTbnFxTGtxdW53SVFwbVV6Y290d1FwZXlZVG1ENE9wUWhiSWh0MFpiem91SURINlBPMWp2TWxLbDVpcE9kNjE3czhXNXYzMjRpMkVxeVhIczBpVkNuOU1qNA?oc=5",
-      "source": "www.footballtransfers.com",
-      "published": "2026-12-03T17:37:49.000Z",
-      "reputation": 48,
-      "likelihood": 65,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Andreas Weimann"
       ]
     }
   ]
