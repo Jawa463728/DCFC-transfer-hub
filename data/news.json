@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T02:36:22.755Z",
+  "updatedAt": "2026-12-25T09:29:31.147Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 54,
+  "storyCount": 55,
   "targetCount": 11,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 55,
+      "score": 53,
       "status": "Watch",
       "independentReports": 2,
       "totalStories": 6,
@@ -85,7 +85,7 @@
     },
     {
       "name": "Nat Phillips Return",
-      "score": 36,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -150,6 +150,36 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IHN1YiAyMSBlcXVpcGEgcHJpbm",
+      "title": "Derby County Sub-21 - Equipa principal da próxima época (Galeria) | Página 12 - Transfermarkt",
+      "description": "Derby County Sub-21 - Equipa principal da próxima época (Galeria) | Página 12 &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzEwMXVkc2RsTWZhMGNEX3lHclBrYmF4eVNpR1QwWl9uTngzVXEzdF9IV1BrdzUtbEtlQm1BNGN3SHk1YmlRcGF6b01ZUE0xZDZ6SEFfX1NsVW91dDBXRlhielFNMHlKWkRnQzZ3ZkJrV2daZUZUT3FHR3N6UWI3YTBmNS1xZGs0N2cyWlQwamRwZkJ0SVE4SkpSSjRHMG9pUjRDR3JKSkxLX0NObEhNVm9BNlhwdnNyQTRnUWZLUmw?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-25T05:28:47.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "pt",
+      "overseas": true,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGh1ZGRlcnNmaWVsZCB0b3duID",
+      "title": "Derby County - Huddersfield Town, 17.04.2017 - Championship - Spielbericht - Transfermarkt",
+      "description": "Derby County - Huddersfield Town, 17.04.2017 - Championship - Spielbericht &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWWlFaThKZTkyLXBIbFR6cmtBYUtfZ19wd1p0alYzWWlJU1daUHY3SHpqUVBXXzBCeVJCdzRyQkNSa3VVZDlHT05paEkweXotXzNZaC0yTHg0em5KSVBBMHo2c1dzX2RrZEhwTVZ0ZW04Q1NIQU1WVmhOaHMyRUVadmJHSC1hRjVnT19LQmZ6Wnpwbjhy?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-24T17:34:58.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "YWNhZGVteSBiYW5rcyBjb21wbGV0ZXMgY2hhc2V0b3",
       "title": "ACADEMY: Banks completes Chasetown loan move - Derby County",
@@ -1003,23 +1033,6 @@
       "edition": "gb",
       "overseas": false,
       "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHRha2VvdmVyIHR1cmtpIGFsYW",
-      "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club - BBC",
-      "description": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club &nbsp;&nbsp; BBC",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBGN2t3cW1BbXpjU3dmaHhMWTNuOG9NWTRTcWF6ZHVyQXFoOEQyYWh0WDRJbjdxYk5wVDhIX1g1aHVUZS03NjFmOERKV2JId3gyUU1vNHBieDgwQWlxNi1keUppdU5zYWli?oc=5",
-      "source": "BBC",
-      "published": "2026-12-04T08:00:00.000Z",
-      "reputation": 94,
-      "likelihood": 80,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Turki Alalshikh"
-      ]
     }
   ]
 }
