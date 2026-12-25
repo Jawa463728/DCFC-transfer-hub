@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-24T22:11:13.818Z",
+  "updatedAt": "2026-12-25T02:36:22.755Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 53,
-  "targetCount": 10,
+  "storyCount": 54,
+  "targetCount": 11,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 56,
-      "status": "Developing",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 2,
       "totalStories": 6,
       "bestSource": "Derbyshire Live",
@@ -82,6 +82,19 @@
       "lastMention": "2026-12-16T11:16:00.000Z",
       "firstSeen": "2026-12-16T15:04:49.155Z",
       "isNew": false
+    },
+    {
+      "name": "Nat Phillips Return",
+      "score": 36,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Howl.link",
+      "bestSourceScore": 48,
+      "maxLikelihood": 32,
+      "lastMention": "2026-12-23T07:21:33.000Z",
+      "firstSeen": "2026-12-25T02:36:22.755Z",
+      "isNew": true
     },
     {
       "name": "Arabian Business",
@@ -196,6 +209,23 @@
       "edition": "gb",
       "overseas": false,
       "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGxpbmtlZCB3aXRoIGh1Z2Ugbm",
+      "title": "🔴 Derby County Linked With HUGE Nat Phillips Return! | LIVE Transfer News - Howl.link",
+      "description": "🔴 Derby County Linked With HUGE Nat Phillips Return! | LIVE Transfer News &nbsp;&nbsp; Howl.link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBySEw0NzZlVGRqY0JoaTRSaGFEWi1kUmRZUjlLclI1dm9NZGtjZnhHYlhPbjZWSUlkLVdN?oc=5",
+      "source": "Howl.link",
+      "published": "2026-12-23T07:21:33.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "us",
+      "overseas": false,
+      "players": [
+        "Nat Phillips Return"
+      ]
     },
     {
       "id": "cG9sbCB3aWxsIHR1cmtpIGFsYWxzaGlraCBzIHBvdG",
@@ -623,15 +653,15 @@
       "players": []
     },
     {
-      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
-      "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
-      "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjdIWHZiNG5wM0doX1MyMDE1dGJMRXpNVUoxdm1WNUYzcmp3SXBBMkF0YnZrSmVuTE4wNlBuZnBRU040Zm5IT25UbHFSb1IyaVNVbE9sYkw1TkU2R1pXVXBMVFJJYWpwM2hpejUxMC0teEVDenFhd3IyT2VXY2xhd2hBeWJEcFVQUjBERTlXbEVMVnEtSHFsODdWWWM0Q1phRnJXUkRONTg0bVpLektz?oc=5",
-      "source": "Derbyshire Live",
+      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
+      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
       "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 90,
-      "ratingLabel": "Very strong",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
@@ -670,21 +700,6 @@
       "players": []
     },
     {
-      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
-      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
       "id": "ZXggbWFuIGNpdHkgYWR2aXNlciBpc3N1ZXMgdmVyZG",
       "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' - Derbyshire Live",
       "description": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' &nbsp;&nbsp; Derbyshire Live",
@@ -694,6 +709,21 @@
       "reputation": 87,
       "likelihood": 76,
       "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
+      "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
+      "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjdIWHZiNG5wM0doX1MyMDE1dGJMRXpNVUoxdm1WNUYzcmp3SXBBMkF0YnZrSmVuTE4wNlBuZnBRU040Zm5IT25UbHFSb1IyaVNVbE9sYkw1TkU2R1pXVXBMVFJJYWpwM2hpejUxMC0teEVDenFhd3IyT2VXY2xhd2hBeWJEcFVQUjBERTlXbEVMVnEtSHFsODdWWWM0Q1phRnJXUkRONTg0bVpLektz?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 87,
+      "likelihood": 90,
+      "ratingLabel": "Very strong",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
@@ -849,21 +879,6 @@
       ]
     },
     {
-      "id": "c2hlZmZpZWxkIHVuaXRlZCBkZXJieSBjb3VudHkgbX",
-      "title": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January - Yardbarker",
-      "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
-      "source": "Yardbarker",
-      "published": "2026-12-07T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "us",
-      "overseas": false,
-      "players": []
-    },
-    {
       "id": "c3VwcG9ydGVycyBiZSBhIHlvdW5nIHJhbXMgcmVwb3",
       "title": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session - Derby County",
       "description": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
@@ -879,6 +894,21 @@
       "players": [
         "Our Player Signing Session"
       ]
+    },
+    {
+      "id": "c2hlZmZpZWxkIHVuaXRlZCBkZXJieSBjb3VudHkgbX",
+      "title": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January - Yardbarker",
+      "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
+      "source": "Yardbarker",
+      "published": "2026-12-07T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "us",
+      "overseas": false,
+      "players": []
     },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
