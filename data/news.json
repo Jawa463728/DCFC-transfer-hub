@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T16:48:03.895Z",
+  "updatedAt": "2026-12-25T21:41:19.586Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 55,
+  "storyCount": 56,
   "targetCount": 10,
   "targets": [
     {
@@ -110,19 +110,6 @@
       "isNew": false
     },
     {
-      "name": "Nat Phillips Return",
-      "score": 33,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Howl.link",
-      "bestSourceScore": 48,
-      "maxLikelihood": 32,
-      "lastMention": "2026-12-23T07:21:33.000Z",
-      "firstSeen": "2026-12-25T02:36:22.755Z",
-      "isNew": false
-    },
-    {
       "name": "Dominic Iorfa",
       "score": 32,
       "status": "Fading",
@@ -133,6 +120,19 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-20T01:22:40.000Z",
       "firstSeen": "2026-12-20T04:59:32.594Z",
+      "isNew": false
+    },
+    {
+      "name": "Nat Phillips Return",
+      "score": 31,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Howl.link",
+      "bestSourceScore": 48,
+      "maxLikelihood": 32,
+      "lastMention": "2026-12-23T07:21:33.000Z",
+      "firstSeen": "2026-12-25T02:36:22.755Z",
       "isNew": false
     }
   ],
@@ -364,7 +364,7 @@
       "likelihood": 73,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": [
         "Winter Sale"
@@ -606,12 +606,27 @@
       ]
     },
     {
+      "id": "ZXhjbHVzaXZlIHdlc3QgYnJvbSBhbmQgZGVyYnkgY2",
+      "title": "Exclusive: West Brom and Derby County plotting Oxford United transfer raid - Football League World",
+      "description": "Exclusive: West Brom and Derby County plotting Oxford United transfer raid &nbsp;&nbsp; Football League World",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNejI0NUNZcTlFbVRtU3lucnRVdTZmWmZIam1kdEdpdi1pY1pvdzRWei1MMzE2ZnR2dmFMdktaM2t1c2V6QWk2ejZ3c3YzNmJlLUhvQlduMS1oY0htazZJRTBmRWdzVmdOaHhOTnZhS2tlYU5ZVktZd2pTaHVsanIxV01hYlBUb3BqVjdKV1A4eDhlSXFpUHh2U3dUNUJZaTBqeHc?oc=5",
+      "source": "Football League World",
+      "published": "2026-12-15T10:32:34.000Z",
+      "reputation": 61,
+      "likelihood": 40,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "us",
+      "overseas": false,
+      "players": []
+    },
+    {
       "id": "Y2FsY2lvbWVyY2F0byBwaXNhIHBvc3NpYmlsZSByaX",
       "title": "Calciomercato Pisa, possibile ritorno di Meister a gennaio: il Derby County riflette sul prestito - VTrend",
       "description": "Calciomercato Pisa, possibile ritorno di Meister a gennaio: il Derby County riflette sul prestito &nbsp;&nbsp; VTrend",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd0t3NldyTDlpNXEyaXFMLUdUTjZQcW5SS0NUTFpMSldGeVo4ZGRMV0VNYllpWWVPeEtsMldDWTF1UmNjT1daVjBOOTVGVHZxN216N0lNeUhmbk1Bck1kRmRVSERqa0U2d2dNdnNMRlFTRDZMSjExX0djZ3FXMk5nRlZuRE5hMjZzTHE0?oc=5",
       "source": "VTrend",
-      "published": "2026-12-15T11:35:47.000Z",
+      "published": "2026-12-15T08:00:00.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
