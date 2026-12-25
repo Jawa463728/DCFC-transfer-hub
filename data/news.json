@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-25T09:29:31.147Z",
+  "updatedAt": "2026-12-25T16:48:03.895Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 55,
-  "targetCount": 11,
+  "targetCount": 10,
   "targets": [
     {
       "name": "Turki Alalshikh",
       "score": 53,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 2,
       "totalStories": 6,
       "bestSource": "Derbyshire Live",
@@ -84,19 +84,6 @@
       "isNew": false
     },
     {
-      "name": "Nat Phillips Return",
-      "score": 35,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Howl.link",
-      "bestSourceScore": 48,
-      "maxLikelihood": 32,
-      "lastMention": "2026-12-23T07:21:33.000Z",
-      "firstSeen": "2026-12-25T02:36:22.755Z",
-      "isNew": true
-    },
-    {
       "name": "Arabian Business",
       "score": 34,
       "status": "Fading",
@@ -123,6 +110,19 @@
       "isNew": false
     },
     {
+      "name": "Nat Phillips Return",
+      "score": 33,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Howl.link",
+      "bestSourceScore": 48,
+      "maxLikelihood": 32,
+      "lastMention": "2026-12-23T07:21:33.000Z",
+      "firstSeen": "2026-12-25T02:36:22.755Z",
+      "isNew": false
+    },
+    {
       "name": "Dominic Iorfa",
       "score": 32,
       "status": "Fading",
@@ -134,19 +134,6 @@
       "lastMention": "2026-12-20T01:22:40.000Z",
       "firstSeen": "2026-12-20T04:59:32.594Z",
       "isNew": false
-    },
-    {
-      "name": "Calciomercato Pisa",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "VTrend",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-15T11:35:47.000Z",
-      "firstSeen": "2026-12-16T03:53:56.466Z",
-      "isNew": false
     }
   ],
   "stories": [
@@ -157,6 +144,21 @@
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVzEwMXVkc2RsTWZhMGNEX3lHclBrYmF4eVNpR1QwWl9uTngzVXEzdF9IV1BrdzUtbEtlQm1BNGN3SHk1YmlRcGF6b01ZUE0xZDZ6SEFfX1NsVW91dDBXRlhielFNMHlKWkRnQzZ3ZkJrV2daZUZUT3FHR3N6UWI3YTBmNS1xZGs0N2cyWlQwamRwZkJ0SVE4SkpSSjRHMG9pUjRDR3JKSkxLX0NObEhNVm9BNlhwdnNyQTRnUWZLUmw?oc=5",
       "source": "Transfermarkt",
       "published": "2026-12-25T05:28:47.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "pt",
+      "overseas": true,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHN1YiAyMSBjb250cmF0YSBlcy",
+      "title": "Derby County Sub-21 - Contratações mais caras | Página 6 - Transfermarkt",
+      "description": "Derby County Sub-21 - Contratações mais caras | Página 6 &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFdReHcyM1B1UW1rMTVYd0hDWGFUbWVVSFBMUGEtWEdCTjJKbmdVQ3Qwd3JERXdZd3p1R3pCS0ZRdzlXTGpHd1JjaG9PbG5ncXBBNWtNMFFwdmFkeFpXX1YtSEJrRzJfZURSRVFJdDRVbWlqakN1NnRBd3paN01JQ29zdU1vR0dmdTR5V1RraGxObDZ4TlZGSWZDTmJ2OU41VTRYamFrdk1PTTZVci1jUU9TaFpyelJkWlo3RS1RdmpLYnhSSDQw?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-25T05:21:51.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
@@ -1016,21 +1018,6 @@
       "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "us",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "c2hvdHMgb24gdGFyZ2V0IHBlciA5MCBkZXJieSBjb3",
-      "title": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 - FotMob",
-      "description": "Shots on target per 90 - Derby County U21 stats for Premier League 2 2026/2027 &nbsp;&nbsp; FotMob",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUVRsNnVHTEhyNXJhYW9HX3l4RmstTnY1d3JtSDRvUmQybEphLVJLbmNUTV9Qa1FnSW9aa0d4eE9NMG4tRlhXT2J4T05ERjVlQmVxV2RaNXRhSWlnUEFidlo4Q1h6SDRMLUdsekhIMTVhcnItZzhCTE1uZ2dyRXV0ZnVpbGhiRHVjVnhndUFUWUdxb2dMRGgyWmwtb1FkZnZLMWtNRGF6cS1XaTFfa0hvSk41eE5iSV9M?oc=5",
-      "source": "FotMob",
-      "published": "2026-12-04T10:21:31.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
       "overseas": false,
       "players": []
     }
