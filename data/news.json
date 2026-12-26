@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-26T07:51:56.347Z",
+  "updatedAt": "2026-12-26T14:36:13.017Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 55,
-  "targetCount": 10,
+  "storyCount": 52,
+  "targetCount": 8,
   "targets": [
     {
       "name": "Turki Alalshikh",
@@ -29,19 +29,6 @@
       "maxLikelihood": 73,
       "lastMention": "2026-12-21T07:55:00.000Z",
       "firstSeen": "2026-12-15T08:28:56.561Z",
-      "isNew": false
-    },
-    {
-      "name": "Dominic Iorfa",
-      "score": 50,
-      "status": "Watch",
-      "independentReports": 2,
-      "totalStories": 3,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-25T03:45:43.000Z",
-      "firstSeen": "2026-12-20T04:59:32.594Z",
       "isNew": false
     },
     {
@@ -71,29 +58,16 @@
       "isNew": false
     },
     {
-      "name": "Darren Bent",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-16T11:16:00.000Z",
-      "firstSeen": "2026-12-16T15:04:49.155Z",
-      "isNew": false
-    },
-    {
-      "name": "Carlton Morris",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-16T11:16:00.000Z",
-      "firstSeen": "2026-12-16T15:04:49.155Z",
+      "name": "Dominic Iorfa",
+      "score": 48,
+      "status": "Watch",
+      "independentReports": 2,
+      "totalStories": 3,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-25T03:45:43.000Z",
+      "firstSeen": "2026-12-20T04:59:32.594Z",
       "isNew": false
     },
     {
@@ -762,6 +736,23 @@
       "players": []
     },
     {
+      "id": "dHVya2kgYWxhbHNoaWtoIGZhY2VzIG5ldyBodXJkbG",
+      "title": "Turki Alalshikh faces new hurdle in Derby County takeover bid - Football League World",
+      "description": "Turki Alalshikh faces new hurdle in Derby County takeover bid &nbsp;&nbsp; Football League World",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3R2TTd2VjlZV09oOFRUYkJXM0ZNbTJfLTFOblpXWjVVeTcyNFVpU0R4b2lJV3dsVmctYkhjN1VLSDhYM3l3dTZqaTljNWt0WDRfWW9FMkUzNDZBbDRPZW1fejdScVZwaUxSUEZRdVZKbW44TDhhU0dpX0pkalMyLWdTcXo2QS1ybkttNGhIc3FULUEySHZreDRWbGk?oc=5",
+      "source": "Football League World",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 61,
+      "likelihood": 59,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
+    {
       "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
       "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
       "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
@@ -954,70 +945,6 @@
       "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "us",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
-      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live - Derbyshire Live",
-      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes | Derbyshire Live &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVJOc1ZwS1VWeHBIMTBma1M4enZGc0dlemZmQ3FfQ043QnJqOXpfS2xuUnNDekdfQ29QQlRNRUs1d3EzMlhqcjFEY2JjSmd2MU9sendaVHlaY3hIQ2ZUSkpxQlNGYWhHRmZ4c3luVmhXTzgzdFdmeDBSLVBKT2ROT1piU3J4Sk5COGR0dHN2VXJXaFJuVVZKUXBJSURLRHFqR0x0VlR2QmZmNXdPNUE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-05T12:23:00.000Z",
-      "reputation": 87,
-      "likelihood": 76,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "David Clowes"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGhhdmUgaWRlYWwgY2hhbmNlIH",
-      "title": "Derby County have ideal chance to rekindle interest in Manchester City player in January amid Southampton struggles: Opinion - Yahoo Sports",
-      "description": "Derby County have ideal chance to rekindle interest in Manchester City player in January amid Southampton struggles: Opinion &nbsp;&nbsp; Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN2pxWE1lUjZMc1QxNXhNcGR6RnhBUndTYk9ZaHZ1QzJUTXZJbEtsNnQwUDhwblZYSTdvRW84MmcwcXItNDRJLXNod1NyeEpmOUE5NDJBdjgtNWtyVXZUZ2x6dk9Mb2t2ZjNOd2Z6YlhBNUxtcGxWend2eUd1THpLTjNkQWJpNVNhcWc?oc=5",
-      "source": "Yahoo Sports",
-      "published": "2026-12-05T09:00:00.000Z",
-      "reputation": 70,
-      "likelihood": 65,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "dHVya2kgYWxhbHNoaWtoIHMgZGVyYnkgY291bnR5IH",
-      "title": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes - Derbyshire Live",
-      "description": "Turki Alalshikh's Derby County transfer stance as billionaire back in talks with David Clowes &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUVJOc1ZwS1VWeHBIMTBma1M4enZGc0dlemZmQ3FfQ043QnJqOXpfS2xuUnNDekdfQ29QQlRNRUs1d3EzMlhqcjFEY2JjSmd2MU9sendaVHlaY3hIQ2ZUSkpxQlNGYWhHRmZ4c3luVmhXTzgzdFdmeDBSLVBKT2ROT1piU3J4Sk5COGR0dHN2VXJXaFJuVVZKUXBJSURLRHFqR0x0VlR2QmZmNXdPNUE?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-05T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 76,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "David Clowes"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGNvdWxkIGJlIGhhbmRlZCBuZX",
-      "title": "Derby County could be handed new transfer mission after Middlesbrough worry - Derbyshire Live",
-      "description": "Derby County could be handed new transfer mission after Middlesbrough worry &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYXdIYjV4el9Jb3FIZDh0TlI0RkV5WUQwRG9xSUpoTjV0b2xmTlo5YTNJVjU4RWkxQmZPT1IwRlk0ZGZxTDRtSzU5c29ITWpFZnVKTTZtU3h0LWg1MHVLemI0LVEta2pyXzFiZDlNbWItUDBiSEM1VVpDaDdhbVJwT0ZPczRqeGlibVY2eDNnMDhmSEU4MUo2VUtNM1BsYUZaVkHSAacBQVVfeXFMUERMb1h6OXdmY2daVmpJMzB1STY0S3dlX3RiWlFQa3pMYWVNRHYxa0JlbDEwVV9lWkYtV0NTM2psMkV3UWFrU29zSG5faExCbU53LWFCRUNma18yZld2Z1JTREhKS1dtMmhjYVNFZkt2MGI4ZW40NGlpaXVaalMtdHNvamc5MU5CTW1ST29vZnJneEhTdzNWblRkZW9nVGdXUUNIOWZ3YjQ?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-05T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 57,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
       "overseas": false,
       "players": []
     }
