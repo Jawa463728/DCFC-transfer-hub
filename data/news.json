@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-25T21:41:19.586Z",
+  "updatedAt": "2026-12-26T01:49:06.320Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 56,
+  "storyCount": 55,
   "targetCount": 10,
   "targets": [
     {
@@ -84,6 +84,19 @@
       "isNew": false
     },
     {
+      "name": "Dominic Iorfa",
+      "score": 44,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 3,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-25T03:45:43.000Z",
+      "firstSeen": "2026-12-20T04:59:32.594Z",
+      "isNew": false
+    },
+    {
       "name": "Arabian Business",
       "score": 34,
       "status": "Fading",
@@ -110,21 +123,8 @@
       "isNew": false
     },
     {
-      "name": "Dominic Iorfa",
-      "score": 32,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 3,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-20T01:22:40.000Z",
-      "firstSeen": "2026-12-20T04:59:32.594Z",
-      "isNew": false
-    },
-    {
       "name": "Nat Phillips Return",
-      "score": 31,
+      "score": 30,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -166,6 +166,23 @@
       "edition": "pt",
       "overseas": true,
       "players": []
+    },
+    {
+      "id": "dHJhbnNmZXIgcnVtb3IgZG9taW5pYyBpb3JmYSBmcm",
+      "title": "Transfer rumor: Dominic Iorfa from Wolverhampton Wanderers to Derby County - www.footballtransfers.com",
+      "description": "Transfer rumor: Dominic Iorfa from Wolverhampton Wanderers to Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjllWFZjYl9USVBaNVo0ZjNseGRpZ093cnlSaHRNbThld0JVN2ZuQkpOcFFaR3plNFRnVE5NT1JVOTZ0ZlZ0UURsTk1lR0J3d2V6TmVELTRpQkNuUlV0VXY0dk5naDhqVDJpY2JuYUJKMmRxc1BvRTVMc3hVRndJSnhsbVJZanY1eldBY1JGSHp4bHNsX1JPaFNabS1RS3p5Z0xJ?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2026-12-25T03:45:43.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Dominic Iorfa"
+      ]
     },
     {
       "id": "ZGVyYnkgY291bnR5IGh1ZGRlcnNmaWVsZCB0b3duID",
@@ -364,7 +381,7 @@
       "likelihood": 73,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Winter Sale"
@@ -416,23 +433,6 @@
       "status": "rumour",
       "edition": "nl",
       "overseas": true,
-      "players": [
-        "Dominic Iorfa"
-      ]
-    },
-    {
-      "id": "dHJhbnNmZXIgcnVtb3IgZG9taW5pYyBpb3JmYSBmcm",
-      "title": "Transfer rumor: Dominic Iorfa from Wolverhampton Wanderers to Derby County - www.footballtransfers.com",
-      "description": "Transfer rumor: Dominic Iorfa from Wolverhampton Wanderers to Derby County &nbsp;&nbsp; www.footballtransfers.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTjllWFZjYl9USVBaNVo0ZjNseGRpZ093cnlSaHRNbThld0JVN2ZuQkpOcFFaR3plNFRnVE5NT1JVOTZ0ZlZ0UURsTk1lR0J3d2V6TmVELTRpQkNuUlV0VXY0dk5naDhqVDJpY2JuYUJKMmRxc1BvRTVMc3hVRndJSnhsbVJZanY1eldBY1JGSHp4bHNsX1JPaFNabS1RS3p5Z0xJ?oc=5",
-      "source": "www.footballtransfers.com",
-      "published": "2026-12-20T01:01:00.000Z",
-      "reputation": 48,
-      "likelihood": 32,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
       "players": [
         "Dominic Iorfa"
       ]
@@ -1018,21 +1018,6 @@
       "ratingLabel": "Watch",
       "status": "rumour",
       "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "dHVya2kgYWxhbHNoaWtoIHJldml2ZXMgZGVyYnkgY2",
-      "title": "Turki Alalshikh Revives Derby County Takeover Bid - cwibc.co.id",
-      "description": "Turki Alalshikh Revives Derby County Takeover Bid &nbsp;&nbsp; cwibc.co.id",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1MmpEZloyU1JYMG5IZzZEa3VSQ0I4RnJzSFZWOWNsVE11WXI4TG1nbjBabnJFbENsWlVBcmdSbi1WWW1oZFlsY0lYaE5LLVFCam5CZExsT2NoaXZxNlZYY1BLTQ?oc=5",
-      "source": "cwibc.co.id",
-      "published": "2026-12-04T23:13:00.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "us",
       "overseas": false,
       "players": []
     }
