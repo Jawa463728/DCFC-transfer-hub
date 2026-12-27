@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-27T15:39:49.726Z",
+  "updatedAt": "2026-12-27T20:03:18.201Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 54,
-  "targetCount": 6,
+  "storyCount": 56,
+  "targetCount": 7,
   "targets": [
     {
       "name": "Turki Alalshikh",
@@ -32,8 +32,21 @@
       "isNew": false
     },
     {
+      "name": "Shane Duffy's",
+      "score": 51,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "The 42",
+      "bestSourceScore": 48,
+      "maxLikelihood": 51,
+      "lastMention": "2026-12-27T16:56:00.000Z",
+      "firstSeen": "2026-12-27T20:03:18.200Z",
+      "isNew": true
+    },
+    {
       "name": "Lancashire Evening Post",
-      "score": 44,
+      "score": 43,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -46,7 +59,7 @@
     },
     {
       "name": "Dominic Iorfa",
-      "score": 42,
+      "score": 41,
       "status": "Watch",
       "independentReports": 2,
       "totalStories": 3,
@@ -85,6 +98,38 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZG91YnQgb3ZlciBzaGFuZSBkdWZmeSBzIGNvbnRyYW",
+      "title": "Doubt over Shane Duffy's contract at Derby County amid takeover bid - The 42",
+      "description": "Doubt over Shane Duffy's contract at Derby County amid takeover bid &nbsp;&nbsp; The 42",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFN3haSDEyZlZ3alpvZ1NzbGF2ZXRZcGFYTnItY0loaURDOTJ3TWx4T1BkYnAxM0txT2NlSzh1U2haY1Y1dE5SRGhHUV9QVkVxRlgzYmFIRy1vcWl2NWVxOXpGeHJDcWI1TGdXZEpHSXlkZl94RjVndlhXUQ?oc=5",
+      "source": "The 42",
+      "published": "2026-12-27T16:56:00.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Shane Duffy's"
+      ]
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHUxOCBwbGFudGVsIGRldGFsaG",
+      "title": "Derby County U18 - Plantel detalhado 25/26 (Galeria) | Página 23 - Transfermarkt",
+      "description": "Derby County U18 - Plantel detalhado 25/26 (Galeria) | Página 23 &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUk1IS1BHalcySHF0dGR0M2tzY2RhLWhpR3NiWkUxMkZ2NTV1WnhycTRtWXRlTnVBQXJBYlRad0wyb2kza1htenFMWFdUOW4yMk5uSXNEWHltbEsxVTMyeVczZVVheHAxdXo4MlZzZ3VjN2RIYVRCVVhOanQwMTE0enByR3FIb0ZQVnk4MmhPb2dDTWtFLUhHUHltcDZmQQ?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-27T09:39:27.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "pt",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "cHJlc3RvbiBub3J0aCBlbmQgcmVzY3VlIHBvaW50IH",
       "title": "Preston North End rescue point vs Derby County but a better 2027 hinges on the January transfer window - Lancashire Evening Post",
@@ -573,7 +618,7 @@
       "description": "Darren Bent picks out Derby County January transfer as Carlton Morris defended &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlRULUc2WlYwRThKTFFsWDkwYzBmalZ6QS14NlQxd1A4Z2pGM1A4empCZWpoVWd6NFJ0OGJzUm9hdENkR19nTk43bERBTFplb1o3TF9FOFZNRXNMcDlZWGJJU3d6bHlXa3M3TEh5SjRSTGRheHVJdnBkWktaQndkRW91dGE0ZHpOTGdXdmtLRUpkUVZmMzN6alA3X0pUUUZDbFFhTtIBqgFBVV95cUxNSWNYVUpGc3ZxcVlNbUNPWXVYYzY5MkNTUTBPYmtpOU1ZaUo0bXlJMHNINEM4aXRmbWFrQVVQeENZUWYzWS1zSklWVkhCUGNsQTVXTzRIYmdGb1Z4bU9hQmE5RFlOLTVrQ2JEOFJrV3Y5bmh1VEZMQ1R5MXpibjJUTGt0a3hyTEJONzdiTDRIaUJhODhWblB3QU80cXZWUW5yaVVKOXUzUDlxdw?oc=5",
       "source": "Derbyshire Live",
-      "published": "2026-12-16T11:16:00.000Z",
+      "published": "2026-12-16T08:00:00.000Z",
       "reputation": 87,
       "likelihood": 68,
       "ratingLabel": "Watch",
