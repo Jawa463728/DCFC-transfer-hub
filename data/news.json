@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T03:25:26.906Z",
+  "updatedAt": "2026-12-28T12:10:43.761Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 58,
+  "storyCount": 56,
   "targetCount": 7,
   "targets": [
     {
@@ -10,7 +10,7 @@
       "score": 53,
       "status": "Fading",
       "independentReports": 2,
-      "totalStories": 6,
+      "totalStories": 5,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 76,
@@ -33,20 +33,33 @@
     },
     {
       "name": "Shane Duffy's",
-      "score": 49,
+      "score": 47,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "The 42",
       "bestSourceScore": 48,
       "maxLikelihood": 51,
-      "lastMention": "2026-12-27T16:56:00.000Z",
+      "lastMention": "2026-12-27T17:05:28.000Z",
       "firstSeen": "2026-12-27T20:03:18.200Z",
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "name": "Dominic Iorfa",
+      "score": 39,
+      "status": "Fading",
+      "independentReports": 2,
+      "totalStories": 3,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-25T03:45:43.000Z",
+      "firstSeen": "2026-12-20T04:59:32.594Z",
+      "isNew": false
     },
     {
       "name": "Lancashire Evening Post",
-      "score": 41,
+      "score": 39,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -55,19 +68,6 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-26T18:11:00.000Z",
       "firstSeen": "2026-12-26T22:45:24.866Z",
-      "isNew": false
-    },
-    {
-      "name": "Dominic Iorfa",
-      "score": 39,
-      "status": "Watch",
-      "independentReports": 2,
-      "totalStories": 3,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-25T03:45:43.000Z",
-      "firstSeen": "2026-12-20T04:59:32.594Z",
       "isNew": false
     },
     {
@@ -134,7 +134,7 @@
       "description": "Doubt over Shane Duffy's contract at Derby County amid takeover bid &nbsp;&nbsp; The 42",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFN3haSDEyZlZ3alpvZ1NzbGF2ZXRZcGFYTnItY0loaURDOTJ3TWx4T1BkYnAxM0txT2NlSzh1U2haY1Y1dE5SRGhHUV9QVkVxRlgzYmFIRy1vcWl2NWVxOXpGeHJDcWI1TGdXZEpHSXlkZl94RjVndlhXUQ?oc=5",
       "source": "The 42",
-      "published": "2026-12-27T16:56:00.000Z",
+      "published": "2026-12-27T17:05:28.000Z",
       "reputation": 48,
       "likelihood": 51,
       "ratingLabel": "Speculative",
@@ -755,19 +755,21 @@
       "players": []
     },
     {
-      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
-      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
+      "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
+      "title": "EVENTS: December Signing Session Sold Out - Derby County",
+      "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
+      "source": "Derby County",
       "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
+      "reputation": 99,
+      "likelihood": 75,
+      "ratingLabel": "Strong",
+      "status": "confirmed",
       "edition": "gb",
       "overseas": false,
-      "players": []
+      "players": [
+        "December Signing Session Sold"
+      ]
     },
     {
       "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
@@ -779,6 +781,21 @@
       "reputation": 99,
       "likelihood": 75,
       "ratingLabel": "Strong",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
+      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
+      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
+      "source": "Brentford FC",
+      "published": "2026-12-11T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 51,
+      "ratingLabel": "Speculative",
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
@@ -798,23 +815,6 @@
       "edition": "gb",
       "overseas": false,
       "players": []
-    },
-    {
-      "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
-      "title": "EVENTS: December Signing Session Sold Out - Derby County",
-      "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "confirmed",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "December Signing Session Sold"
-      ]
     },
     {
       "id": "dHVya2kgYWxhbHNoaWtoIGZhY2VzIG5ldyBodXJkbG",
@@ -996,38 +996,6 @@
       "players": [
         "Simon Jordan"
       ]
-    },
-    {
-      "id": "c3VwcG9ydGVycyBiZSBhIHlvdW5nIHJhbXMgcmVwb3",
-      "title": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session - Derby County",
-      "description": "SUPPORTERS: Be a Young Rams Reporter at Our Player Signing Session &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT2dYVGZlcklMejdmZE5NM3l3WnlZRW9yNDBrZVMtMHRTWDFRdlB5SG9zNTBwSmFCbVd4clM1c0Jqbnp6RVd0X1hKamNlNTJMLW1HaGsybTFZR2d4Z3JvdXlEa1dhR1FvMEpHOThSYWdfR0tHbDNpSWVRYzc5cmFsNmhpVG1aSlI3MjNsNUw2bVBUMVVHSTdlWUJKdERtY3pMWjhmMWJHakFlR1VrR09HY1BCQQ?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-07T08:00:00.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "confirmed",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Our Player Signing Session"
-      ]
-    },
-    {
-      "id": "c2hlZmZpZWxkIHVuaXRlZCBkZXJieSBjb3VudHkgbX",
-      "title": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January - Yardbarker",
-      "description": "Sheffield United & Derby County must be smelling Barnsley transfer blood ahead of January &nbsp;&nbsp; Yardbarker",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeWtkMVFuRDA4dDJDOVRNdGdkdGF2RW9teVRyT3J1VTM5azMwbVRMblMtdFNSWkJhUjhhTXBTUDhNbnZfcmVmamxVZDRad0JjQ0FIazBoUWY0aVM2UzA3NFQ2TGtpcWh4ZzYzdWlXZ2ppeWlXdUx5b0pvOGpWUi10a0hwaGZvekJLYW1YY1hZOUlXQjhYUWNsYjljdDdhVzRsTWZfaXc3VHZKMXJOeXUzM0JGQzlwVTg0ZlJ2UWhjQ25wLWJyV0E2aVlLQl80VXVnR3VzMU5MZXhyUDNXZG5xRnV3?oc=5",
-      "source": "Yardbarker",
-      "published": "2026-12-07T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "us",
-      "overseas": false,
-      "players": []
     }
   ]
 }
