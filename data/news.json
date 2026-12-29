@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:29:42.844Z",
+  "updatedAt": "2026-12-29T04:22:36.075Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 56,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Shane Duffy's",
-      "score": 44,
+      "score": 43,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -59,7 +59,7 @@
     },
     {
       "name": "Lancashire Evening Post",
-      "score": 37,
+      "score": 35,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -98,6 +98,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
+      "title": "Derby County Jugend - Transfermarkt",
+      "description": "Derby County Jugend &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DamhhMWNyTVB6Z0wzZnRwOGtzQ3VaMUlBSFVycjJjbDRqRk5YekZUajNNWWtRUHV4QWVsTXF4SGFrMEEtZWFBOGQ0UkZLWUpZbVJQdWk4MWZKc2RxWmVIdzVWUEFOLXdSX2lEbGFtOFhZeHZ2TzFkdWJR?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-28T13:14:55.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "ZGVyYnkgY291bnR5IGZvcm1hIG98VHJhbnNmZXJtYX",
       "title": "Derby County Formação - Transfermarkt",
@@ -459,21 +474,6 @@
         "Turki Alalshikh",
         "Arabian Business"
       ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
-      "title": "Derby County Jugend - Transfermarkt",
-      "description": "Derby County Jugend &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHBxcUZaV2ZNV0VQTlVLMVM4WFpfX2phbzhQVXloNlQxV3dQUTJta1k5blpraElzd1c4bjNqR09YWlpKcWVpcGRpaGtkWThESmVGandVX2ZYaDc2S1pkM1MzTWNUOEtaLTJqUUNWUzRjWmhSbUZFdnlxVDYwS1JwUUthWWxXSy1qdmt5ME54ZVY?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-20T11:12:23.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
-      "players": []
     },
     {
       "id": "dHJhbnNmZXJnZXJ1Y2h0IGRvbWluaWMgaW9yZmEgdm",
@@ -964,23 +964,6 @@
       ]
     },
     {
-      "id": "bG9zc2VzIGRvdWJsZSBhdCBkZXJieSBjb3VudHkgZG",
-      "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded - Insider Media Ltd",
-      "description": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
-      "source": "Insider Media Ltd",
-      "published": "2026-12-08T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Insider Media Ltd"
-      ]
-    },
-    {
       "id": "c2ltb24gam9yZGFuIHJldmVhbHMga2V5IHRvIHR1cm",
       "title": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice - Derbyshire Live",
       "description": "Simon Jordan reveals key to Turki Alalshikh's Derby County takeover bid after Millwall advice &nbsp;&nbsp; Derbyshire Live",
@@ -995,6 +978,23 @@
       "overseas": false,
       "players": [
         "Simon Jordan"
+      ]
+    },
+    {
+      "id": "bG9zc2VzIGRvdWJsZSBhdCBkZXJieSBjb3VudHkgZG",
+      "title": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded - Insider Media Ltd",
+      "description": "Losses double at Derby County despite increased revenue - £14.4m transfer expenditure recorded &nbsp;&nbsp; Insider Media Ltd",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOdE1QaXhsR0RCWkZFalFnSTBVcW1zVDA2QW5MZW9nc2dQaU4zU0pCbzhpQ3Nab0d6REhtQWlISmVxbGx1RzBsZGJiaWlLc2dKUUtqTVkwR3RPMzNlOVlQU3FyTmphcDN1MHUtZVBYamVGZmpsSmtMWHpYS1IxWUl2YXRrLUplbzU1blNhbXJubFRlc281aU9XZWJjZHFkSE1NUThseTUzQmNzejlDTzVqNmo2akpmZkNWaWZtY0NPdC1JQ1FHa0VCeWNBRHk3M0U?oc=5",
+      "source": "Insider Media Ltd",
+      "published": "2026-12-08T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Insider Media Ltd"
       ]
     }
   ]
