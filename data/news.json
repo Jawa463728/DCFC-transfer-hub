@@ -1,10 +1,23 @@
 {
-  "updatedAt": "2026-12-29T12:54:45.288Z",
+  "updatedAt": "2026-12-29T20:38:18.855Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 56,
-  "targetCount": 7,
+  "targetCount": 8,
   "targets": [
+    {
+      "name": "Man Utd",
+      "score": 58,
+      "status": "Developing",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "TEAMtalk",
+      "bestSourceScore": 64,
+      "maxLikelihood": 61,
+      "lastMention": "2026-12-29T19:06:55.000Z",
+      "firstSeen": "2026-12-29T20:38:18.855Z",
+      "isNew": true
+    },
     {
       "name": "Winter Sale",
       "score": 53,
@@ -32,19 +45,6 @@
       "isNew": false
     },
     {
-      "name": "Shane Duffy's",
-      "score": 41,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "The 42",
-      "bestSourceScore": 48,
-      "maxLikelihood": 51,
-      "lastMention": "2026-12-27T17:05:28.000Z",
-      "firstSeen": "2026-12-27T20:03:18.200Z",
-      "isNew": false
-    },
-    {
       "name": "Dominic Iorfa",
       "score": 39,
       "status": "Fading",
@@ -55,6 +55,19 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-25T03:45:43.000Z",
       "firstSeen": "2026-12-20T04:59:32.594Z",
+      "isNew": false
+    },
+    {
+      "name": "Shane Duffy's",
+      "score": 39,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "The 42",
+      "bestSourceScore": 48,
+      "maxLikelihood": 51,
+      "lastMention": "2026-12-27T17:05:28.000Z",
+      "firstSeen": "2026-12-27T20:03:18.200Z",
       "isNew": false
     },
     {
@@ -72,8 +85,8 @@
     },
     {
       "name": "Lancashire Evening Post",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "Lancashire Evening Post",
@@ -98,6 +111,23 @@
     }
   ],
   "stories": [
+    {
+      "id": "bWFuIHV0ZCByZWFjdCBhZnRlciBiZWluZyBvZmZlcm",
+      "title": "Man Utd react after being offered former Derby County player of the year - TEAMtalk",
+      "description": "Man Utd react after being offered former Derby County player of the year &nbsp;&nbsp; TEAMtalk",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY2ZldmxpSkYyMmJiTlBsNFg0U1VvRkZEX3VHM252YmZiNWR5UXJ3RzQ5UXotcl9PODdacWtJZzRBQ0Yza3otajA2ckVsZ3Q1NndYcGNIdkw0TTVyNDN2aVR0ei11YXdGRzIzZzl6M3VUSExIQmsxVlBNWW84UUtBZW5JMllIMy02QU4yVzZsZVoyQzVNdld6YnFiWWtnd2IxZlZYZkN3?oc=5",
+      "source": "TEAMtalk",
+      "published": "2026-12-29T19:06:55.000Z",
+      "reputation": 64,
+      "likelihood": 61,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Man Utd"
+      ]
+    },
     {
       "id": "ZGVyYnkgY291bnR5IHlvdW5nc3RlciBtYWtlcyBsb2",
       "title": "Derby County youngster makes loan move to Chasetown - Lichfield Live",
@@ -129,12 +159,27 @@
       "players": []
     },
     {
+      "id": "ZGVyYnkgY291bnR5IGJ8VHJhbnNmZXJtYXJrdA",
+      "title": "Derby County B - Transfermarkt",
+      "description": "Derby County B &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWVVaTXR2cVYxaUxxU21aT09CNWc5MHBDejVwRXhMbGRfcmI3V201cENwdGlTQXJoYWdsdnVZeVRESXBGVUdaaklfUzJKRGlWRlhwNV85dXlOaHcwMUFGVE92cFVJNVpBVHBLQ0xXUGxTZEhaOHJSQTNMeTZHS3YzYnlTS24?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-29T02:31:49.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
+    {
       "id": "ZGVyYnkgY291bnR5IHVlZmEgdTE5fFRyYW5zZmVybW",
       "title": "Derby County UEFA U19 - Transfermarkt",
       "description": "Derby County UEFA U19 &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1loV1lvZ1JGQThaRVNjV21FLW5mVGppVUozT29HeWpsd1JId3Z2TzdHYTVIR3NHUGhhVElXYVU2WDAwVUtHdjVaRkw4QWdjblZnbFQ0dGdNelRNN2dKTTBCbzJvUDE1QnRfOFM1aFBuckVHT3llZ0NLWkp5eENTQ0lPdGU3Ti1QX09Yd3Bn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWUyZFFsWmFTWFJoLUh3cHV0ZUxKZ19STDFFZzZaS052bC02Ny1DZmdjZnhqN3JDWWJuT0I4VUM5M0dkRDZrUkZRNHRuWWpubUxIQjV0dExNM3NXZDVFZHJ4X3A2WUhyd2NQOUJKX1YzT3ppeU9GT1d0TDJ1V1FVSA?oc=5",
       "source": "Transfermarkt",
-      "published": "2026-12-28T20:40:21.000Z",
+      "published": "2026-12-29T02:22:07.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
@@ -156,6 +201,21 @@
       "status": "rumour",
       "edition": "pt",
       "overseas": true,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHN0cnVjayB0cmFuc2ZlciBnb2",
+      "title": "Derby County struck transfer gold with Hull City deal in 2015 - Yardbarker",
+      "description": "Derby County struck transfer gold with Hull City deal in 2015 &nbsp;&nbsp; Yardbarker",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQanlZNTdYQnJReXhuTU0xT3NESlFfbWkyRjJTaTA4R1Bybmc3ckZQWjNzclFCRWxkLWpscnRNYWFJY3RKbDZhZ0E4WVdRUVdPLTAzZDg3dGM5aWYxTEs2aF96T2RoeDJTYnd0TmY0elYydHVXWXhfZlYwUlN3TlNrQklUQk5PTGRmU3ptNlZBTW02eUd0Rll0X2dBVVpZMW9vbEk4eFZvcS0zdXBBRU9YeHdNR3lYMnR6Ry1MQXh6MA?oc=5",
+      "source": "Yardbarker",
+      "published": "2026-12-27T21:18:10.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
       "players": []
     },
     {
@@ -439,23 +499,6 @@
       "players": []
     },
     {
-      "id": "dHVya2kgYWxhbHNoaWtoIGFkZHJlc3NlcyBkZXJieS",
-      "title": "Turki Alalshikh addresses Derby County takeover claims amid January transfer window aim - Derbyshire Live",
-      "description": "Turki Alalshikh addresses Derby County takeover claims amid January transfer window aim &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOem52YXZkSnFpS3VLakFVd0o5LWFROURRaDZjZUZOcHNiUXB2Mzk3bzRKbkNWZkVlMU9JNmhYNThhUHhqV2tTRzdfcG5lNHpBaE1kd2p6N3padkIzNU1ac1dqVFQwTllYbUVMT3BNU0M2dGtyMkZwVmxpaG01THpjRlhabEg1a25uM0l4c3V5LXJzV1FBSHd1MnhXYmxpTmhCY0NNWGNHc1FCQThN0gGyAUFVX3lxTE9IX205LVU3MThNYXZ5dDVoOTcybjlGaDFST0ZNZG5NUkJWd1pOel93V0xldWpENXRBd3ZWY2FkZGRyaVZ3SVU4M2gwMENVMlJhbHNZQ0RPTHlzNkljejNZQnR5aTFBZDlQaUZnb0VPbS1CTXNnVzlONU9iTEVnejhhTVdaTmlyNlJnSDVzQXlQam1QSDB6enJnZ3BrT2NQOWZUVFdHTkhhWnhfZVJid2tYemc?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-21T14:29:00.000Z",
-      "reputation": 87,
-      "likelihood": 68,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Turki Alalshikh"
-      ]
-    },
-    {
       "id": "ZGVyYnkgY291bnR5IGV4cGxvcmUgYmFtYmEgZGllbm",
       "title": "Derby County Explore Bamba Dieng Move Amid Burnley Interest - Football.com",
       "description": "Derby County Explore Bamba Dieng Move Amid Burnley Interest &nbsp;&nbsp; Football.com",
@@ -469,6 +512,23 @@
       "edition": "us",
       "overseas": false,
       "players": []
+    },
+    {
+      "id": "dHVya2kgYWxhbHNoaWtoIGFkZHJlc3NlcyBkZXJieS",
+      "title": "Turki Alalshikh addresses Derby County takeover claims amid January transfer window aim - Derbyshire Live",
+      "description": "Turki Alalshikh addresses Derby County takeover claims amid January transfer window aim &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOem52YXZkSnFpS3VLakFVd0o5LWFROURRaDZjZUZOcHNiUXB2Mzk3bzRKbkNWZkVlMU9JNmhYNThhUHhqV2tTRzdfcG5lNHpBaE1kd2p6N3padkIzNU1ac1dqVFQwTllYbUVMT3BNU0M2dGtyMkZwVmxpaG01THpjRlhabEg1a25uM0l4c3V5LXJzV1FBSHd1MnhXYmxpTmhCY0NNWGNHc1FCQThN0gGyAUFVX3lxTE9IX205LVU3MThNYXZ5dDVoOTcybjlGaDFST0ZNZG5NUkJWd1pOel93V0xldWpENXRBd3ZWY2FkZGRyaVZ3SVU4M2gwMENVMlJhbHNZQ0RPTHlzNkljejNZQnR5aTFBZDlQaUZnb0VPbS1CTXNnVzlONU9iTEVnejhhTVdaTmlyNlJnSDVzQXlQam1QSDB6enJnZ3BrT2NQOWZUVFdHTkhhWnhfZVJid2tYemc?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2026-12-21T08:00:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
     },
     {
       "id": "bGFzdCBjaGFuY2UgZ2V0IGV2ZW4gbW9yZSBkZXJieS",
@@ -546,21 +606,6 @@
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoZzhscGVTc09VZW5aTy1DX3VYZ1dFaTRhMEVFaG5YcGpWNllZMTFjMk9PQzcyaFBRcVZJV1kzX1hDWU9JOUVRcXZSRkRYTDc2cDNNV2szdjhJVklTejhkeWZXWFE5N19QcGJPeVhsX0Z3TUxFWWpz?oc=5",
       "source": "Transfermarkt",
       "published": "2026-12-19T15:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGJ8VHJhbnNmZXJtYXJrdA",
-      "title": "Derby County B - Transfermarkt",
-      "description": "Derby County B &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44dDdOUXBYM0tIUzJqbk1hcFMxNEhOeVNtUVROY1pmRHM5R05oaGJnd3ZGMGtlMDk3NGZEQUpYekZuSUlIejJlcFV3YTh5MVhybVVzMmJDdGF2aW1wakxQelZDaVI2SXhJN0xISGVQYXZ5T0E?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-19T14:42:02.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
@@ -959,38 +1004,6 @@
       "overseas": false,
       "players": [
         "Jordan Backs Alalshikh Bid"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGFsIHNoZWlraCBhY2NlbGVyYS",
-      "title": "Derby County, Al-Sheikh accelera! Accordo atteso in settimana: obiettivo mercato di gennaio - DirettaCalcioMercato",
-      "description": "Derby County, Al-Sheikh accelera! Accordo atteso in settimana: obiettivo mercato di gennaio &nbsp;&nbsp; DirettaCalcioMercato",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZENPM2RDYXE4Mi1DYzcyMEFYT0h0azNtRkpPcUF4ZzR5bVpCLVRLcHlBZzBhSGNscmR3R3hzTnBWM3hOaEppU1FUQlFFRVo5T0ZSanF2cVdoalRZY3JvTFRwZlpEaXpEejZERUxhODJvM0ZyaHFXbVIzcE5iZXllam5SUzItQnYzMkR3TUdjTnNvNjNIcDRsTENxaEVoTFcyME9HcWg5QlF4YXlVTDg1azJRX0JZTUd3eEhnaFRsLWFCVEFw?oc=5",
-      "source": "DirettaCalcioMercato",
-      "published": "2026-12-08T18:40:47.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "it",
-      "overseas": true,
-      "players": []
-    },
-    {
-      "id": "dHVya2kgYWxhbHNoZWlraCBleWVzIGZhc3QgZGVyYn",
-      "title": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week - Yahoo",
-      "description": "Turki Alalsheikh eyes fast Derby County takeover deal with UK visit set for this week &nbsp;&nbsp; Yahoo",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHpHM1pkWUU2V2tlQlVydVNTektRUHZlVzhFSWNsRUVQU0ROejV3d2l4X0lDc09MREhOM1JWVFVncnd6NDNnakVyeUt4QmsyZUJWbFk3SWMyTTQ5b0hTQmdzLXZQMGJKWUZtMU11cG9uZ1N4TDdZejVmVzE0c3dOTWd2Y3FPeXM?oc=5",
-      "source": "Yahoo",
-      "published": "2026-12-08T13:51:58.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Turki Alalsheikh"
       ]
     }
   ]
