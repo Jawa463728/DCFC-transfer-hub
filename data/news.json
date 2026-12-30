@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-30T16:33:35.738Z",
+  "updatedAt": "2026-12-30T22:26:45.658Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 55,
+  "storyCount": 56,
   "targetCount": 9,
   "targets": [
-    {
-      "name": "Man Utd",
-      "score": 53,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "TEAMtalk",
-      "bestSourceScore": 64,
-      "maxLikelihood": 61,
-      "lastMention": "2026-12-29T19:06:55.000Z",
-      "firstSeen": "2026-12-29T20:38:18.855Z",
-      "isNew": false
-    },
     {
       "name": "Winter Sale",
       "score": 53,
@@ -29,6 +16,19 @@
       "maxLikelihood": 73,
       "lastMention": "2026-12-21T07:55:00.000Z",
       "firstSeen": "2026-12-15T08:28:56.561Z",
+      "isNew": false
+    },
+    {
+      "name": "Man Utd",
+      "score": 52,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "TEAMtalk",
+      "bestSourceScore": 64,
+      "maxLikelihood": 61,
+      "lastMention": "2026-12-29T19:06:55.000Z",
+      "firstSeen": "2026-12-29T20:38:18.855Z",
       "isNew": false
     },
     {
@@ -46,7 +46,7 @@
     },
     {
       "name": "Former Celtic",
-      "score": 44,
+      "score": 42,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -60,7 +60,7 @@
     {
       "name": "Shane Duffy's",
       "score": 34,
-      "status": "Watch",
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "The 42",
@@ -246,6 +246,21 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
+      "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IHUxOHxUcmFuc2Zlcm1hcmt0",
+      "title": "Derby County U18 - Transfermarkt",
+      "description": "Derby County U18 &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdTV3Umw1TjRCVXE0bEhmVl8xSzdyeVBVcFNxcVZlOUlXallXa0h6TG1mY0JlWnZvSWdDTU54cW1vR1NtZWd6SjNySUNrYzlUUndQQ0p5d3AwdWhBOGNfMk9DUmh0U2RzZnJOMWljaXA4aDNfNW5obFFLOTNZeGtWalRBck5CbHBsR1FvX0xvc2dFMXFPNFNfckxBRzZvdmhZYWtnaW1kVzN3NjhlRXoxTXZMYWZRdHZOZHF3X1hsYTJpTW1TblJORFpXTktuUVlVVFE?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-27T17:36:02.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
       "players": []
     },
     {
