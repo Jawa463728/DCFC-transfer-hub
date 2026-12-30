@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T01:37:29.430Z",
+  "updatedAt": "2026-12-30T08:39:24.310Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 57,
+  "storyCount": 55,
   "targetCount": 9,
   "targets": [
     {
       "name": "Man Utd",
-      "score": 57,
-      "status": "Developing",
+      "score": 55,
+      "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "TEAMtalk",
@@ -16,7 +16,7 @@
       "maxLikelihood": 61,
       "lastMention": "2026-12-29T19:06:55.000Z",
       "firstSeen": "2026-12-29T20:38:18.855Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Winter Sale",
@@ -46,7 +46,7 @@
     },
     {
       "name": "Former Celtic",
-      "score": 48,
+      "score": 46,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -59,7 +59,7 @@
     },
     {
       "name": "Shane Duffy's",
-      "score": 38,
+      "score": 36,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -246,21 +246,6 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHUxOHxUcmFuc2Zlcm1hcmt0",
-      "title": "Derby County U18 - Transfermarkt",
-      "description": "Derby County U18 &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdTV3Umw1TjRCVXE0bEhmVl8xSzdyeVBVcFNxcVZlOUlXallXa0h6TG1mY0JlWnZvSWdDTU54cW1vR1NtZWd6SjNySUNrYzlUUndQQ0p5d3AwdWhBOGNfMk9DUmh0U2RzZnJOMWljaXA4aDNfNW5obFFLOTNZeGtWalRBck5CbHBsR1FvX0xvc2dFMXFPNFNfckxBRzZvdmhZYWtnaW1kVzN3NjhlRXoxTXZMYWZRdHZOZHF3X1hsYTJpTW1TblJORFpXTktuUVlVVFE?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-27T17:36:02.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
       "players": []
     },
     {
@@ -1017,23 +1002,6 @@
       "overseas": true,
       "players": [
         "Preço Justo Sim"
-      ]
-    },
-    {
-      "id": "am9yZGFuIGJhY2tzIGFsYWxzaGlraCBiaWQgdG8gdG",
-      "title": "Jordan Backs Alalshikh Bid to Take Over Derby County - Peradaban.id",
-      "description": "Jordan Backs Alalshikh Bid to Take Over Derby County &nbsp;&nbsp; Peradaban.id",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JR2puNUc5MUtFb3RydVlJbTU5SmdVcVYyNFpTYkNyLWxnMGRSU1FOMkJMU0NCQ1QtTG1vRTNYTkdJeUw3YzZBcEdOaWxEeF9WYjczRnBZY2pNOUtTRzFfeW9FY1E3QQ?oc=5",
-      "source": "Peradaban.id",
-      "published": "2026-12-09T05:18:00.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Jordan Backs Alalshikh Bid"
       ]
     }
   ]
