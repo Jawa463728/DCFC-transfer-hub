@@ -1,39 +1,13 @@
 {
-  "updatedAt": "2026-12-31T02:57:46.349Z",
+  "updatedAt": "2026-12-31T10:30:55.565Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 56,
-  "targetCount": 9,
+  "targetCount": 7,
   "targets": [
     {
-      "name": "Winter Sale",
-      "score": 53,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Yahoo",
-      "bestSourceScore": 96,
-      "maxLikelihood": 73,
-      "lastMention": "2026-12-21T07:55:00.000Z",
-      "firstSeen": "2026-12-15T08:28:56.561Z",
-      "isNew": false
-    },
-    {
-      "name": "Turki Alalshikh",
-      "score": 51,
-      "status": "Fading",
-      "independentReports": 2,
-      "totalStories": 3,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-22T10:47:00.000Z",
-      "firstSeen": "2026-12-18T15:28:43.321Z",
-      "isNew": false
-    },
-    {
       "name": "Man Utd",
-      "score": 51,
+      "score": 49,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -45,8 +19,21 @@
       "isNew": false
     },
     {
+      "name": "Turki Alalshikh",
+      "score": 49,
+      "status": "Fading",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2026-12-22T10:47:00.000Z",
+      "firstSeen": "2026-12-18T15:28:43.321Z",
+      "isNew": false
+    },
+    {
       "name": "Former Celtic",
-      "score": 41,
+      "score": 39,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -68,19 +55,6 @@
       "maxLikelihood": 51,
       "lastMention": "2026-12-27T17:05:28.000Z",
       "firstSeen": "2026-12-27T20:03:18.200Z",
-      "isNew": false
-    },
-    {
-      "name": "Arabian Business",
-      "score": 34,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Arabian Business",
-      "bestSourceScore": 48,
-      "maxLikelihood": 51,
-      "lastMention": "2026-12-21T05:07:35.000Z",
-      "firstSeen": "2026-12-21T07:58:00.883Z",
       "isNew": false
     },
     {
@@ -718,12 +692,12 @@
       "description": "Derby County academy graduate Archie Brown eyed for sensational Man Utd transfer &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2M0a2JxV1A0RU1RWFRRbnNkMS0wQXhjMDI5eV9nYzN4T2xvN3g3Ri1QdkNQUDF2NDhUdWRUaGVVZGNnal9zUFVVbUE5dGFLZ2doMDBNTW1CLTM0aWhOeWIxRFRTRUNOV1N5MERlXzVsci1hOTFpdDVLcVJ4bmJkUDROakdCNk1Udl9aanpoOUtiM1NvYnRlM1BEbVFWei0tZklON2NaS3NFQ1pOM0HSAbMBQVVfeXFMT3RnOGpFNzhjZTZ2Wnc3TE1GYllPMVJ2MVZRdC1veTI5YW53aU1lUmk4SER3V0w0OUE4dk95eVFTUEJKcl9NWUVBZXota0hkcDQyclQyTGpNT2EtU0pQR1NkVDlkaE5FTlAyQlpITENBMXRvTEV3MWhaUzBucTF3VTBPX1hlZURmanFsd3JQTlREMmRzSGJSSTgxMlZ6RExxVjV3aGJMWHZLMWt6SjJvdzl1bHM?oc=5",
       "source": "Derbyshire Live",
-      "published": "2026-12-17T14:32:00.000Z",
+      "published": "2026-12-17T08:00:00.000Z",
       "reputation": 87,
       "likelihood": 68,
       "ratingLabel": "Watch",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Archie Brown",
