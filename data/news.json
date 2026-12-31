@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:26:45.658Z",
+  "updatedAt": "2026-12-31T02:57:46.349Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 56,
@@ -19,19 +19,6 @@
       "isNew": false
     },
     {
-      "name": "Man Utd",
-      "score": 52,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "TEAMtalk",
-      "bestSourceScore": 64,
-      "maxLikelihood": 61,
-      "lastMention": "2026-12-29T19:06:55.000Z",
-      "firstSeen": "2026-12-29T20:38:18.855Z",
-      "isNew": false
-    },
-    {
       "name": "Turki Alalshikh",
       "score": 51,
       "status": "Fading",
@@ -45,8 +32,21 @@
       "isNew": false
     },
     {
+      "name": "Man Utd",
+      "score": 51,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "TEAMtalk",
+      "bestSourceScore": 64,
+      "maxLikelihood": 61,
+      "lastMention": "2026-12-29T19:06:55.000Z",
+      "firstSeen": "2026-12-29T20:38:18.855Z",
+      "isNew": false
+    },
+    {
       "name": "Former Celtic",
-      "score": 42,
+      "score": 41,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
