@@ -1,14 +1,53 @@
 {
-  "updatedAt": "2027-01-01T12:31:04.000Z",
+  "updatedAt": "2027-01-01T20:23:57.287Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 45,
-  "targetCount": 6,
+  "storyCount": 52,
+  "targetCount": 10,
   "targets": [
     {
-      "name": "Man Utd",
-      "score": 42,
+      "name": "Turki Alalshikh",
+      "score": 68,
+      "status": "Developing",
+      "independentReports": 2,
+      "totalStories": 2,
+      "bestSource": "Derbyshire Live",
+      "bestSourceScore": 87,
+      "maxLikelihood": 68,
+      "lastMention": "2027-01-01T18:34:00.000Z",
+      "firstSeen": "2027-01-01T20:23:57.287Z",
+      "isNew": true
+    },
+    {
+      "name": "Tom Lawrence",
+      "score": 51,
       "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 65,
+      "lastMention": "2027-01-01T03:15:11.000Z",
+      "firstSeen": "2027-01-01T20:23:57.287Z",
+      "isNew": true
+    },
+    {
+      "name": "Christian Walton",
+      "score": 44,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 32,
+      "lastMention": "2027-01-01T07:13:58.000Z",
+      "firstSeen": "2027-01-01T20:23:57.287Z",
+      "isNew": true
+    },
+    {
+      "name": "Man Utd",
+      "score": 41,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "TEAMtalk",
@@ -33,8 +72,8 @@
     },
     {
       "name": "Former Celtic",
-      "score": 33,
-      "status": "Watch",
+      "score": 32,
+      "status": "Fading",
       "independentReports": 1,
       "totalStories": 1,
       "bestSource": "GlasgowWorld",
@@ -43,6 +82,19 @@
       "lastMention": "2026-12-29T17:00:00.000Z",
       "firstSeen": "2026-12-30T01:37:29.430Z",
       "isNew": false
+    },
+    {
+      "name": "First Division",
+      "score": 32,
+      "status": "Fading",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "Transfermarkt",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-29T00:12:16.000Z",
+      "firstSeen": "2027-01-01T20:23:57.287Z",
+      "isNew": true
     },
     {
       "name": "Lancashire Evening Post",
@@ -86,6 +138,38 @@
   ],
   "stories": [
     {
+      "id": "dHVya2kgYWxhbHNoaWtoIGNvbmZyb250ZWQgYnkgZG",
+      "title": "Turki Alalshikh confronted by Derby County reality as John Eustace drops transfer hint - Derbyshire Live",
+      "description": "Turki Alalshikh confronted by Derby County reality as John Eustace drops transfer hint &nbsp;&nbsp; Derbyshire Live",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDNGTlhlRFliMlpRSXFHYmJLNHJZaUpiVnJrU3Y4MW1LZ2k4TldaYW5fa0dCZHVuaFpEdWpsQWtoT2xjbEUwUU9kRzhGQmxJUjhKbzhfX19JcUROX2tzMzZzRnMwRWtrLU8wYTlzYkUyZUd5S0o3dWlKMmRBcmFIMDVwM1RmekduZ1Jlc1EwNW9BOUVQaldFcUpOWGhGNm5aMGNPMWM1ZFRNQk01?oc=5",
+      "source": "Derbyshire Live",
+      "published": "2027-01-01T18:34:00.000Z",
+      "reputation": 87,
+      "likelihood": 68,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
+      ]
+    },
+    {
+      "id": "Zml2ZSBwbGF5ZXJzIGRlcmJ5IGNvdW50eSBjb3VsZC",
+      "title": "Five players Derby County could sign in the January transfer window - news.bet365.com",
+      "description": "Five players Derby County could sign in the January transfer window &nbsp;&nbsp; news.bet365.com",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTdhOGtjMHQ1YVg4ZkpuOGF2eFhRMkx2eUZCaGQzQmF5emNDWjhmQVBtTTZpS093YVZtMFdtbEpjaEdHZkdiODd4cE14SDVKal9nZGNUeFdXZnExVTdWcUVpd0hOc3BuTWwyOUxMNmNnbHpWQzhodmtFLW1xMkRaZjRzSFJ5aXNNSUJ5YW1oQnJ0eWxNeWFPWWlTRFk0azRUYjU1ZGZqZ0pLWDBSemJfTS1aZVFMdjlrdkFVUlNVYldaSm5jbHhNWlFn?oc=5",
+      "source": "news.bet365.com",
+      "published": "2027-01-01T12:36:34.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
       "id": "ZGVyYnkgY291bnR5IG5ldyBzaWduaW5ncyBqYW51YX",
       "title": "Derby County new signings January 2027: Full list of confirmed transfers in and out, plus net spend - Sports Mole",
       "description": "Derby County new signings January 2027: Full list of confirmed transfers in and out, plus net spend &nbsp;&nbsp; Sports Mole",
@@ -98,6 +182,55 @@
       "status": "rumour",
       "edition": "gb",
       "overseas": false,
+      "players": []
+    },
+    {
+      "id": "dHJhbnNmZXIgcnVtb3VyIGNocmlzdGlhbiB3YWx0b2",
+      "title": "Transfer rumour: Christian Walton from Brighton & Hove Albion to Derby County - www.footballtransfers.com",
+      "description": "Transfer rumour: Christian Walton from Brighton & Hove Albion to Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTl4d0ZGanBxMXk3eXZVWFdEZTRKdjNtR1FrQ1p5ejJMb3J0bUZ4MWxpaC0yb3MtUGV6T1RLcjcwUHBJX2JhZFlOUFYtUnlYaEs2MjUtRWtIaXd2NVpHNVQwRlNidFdSMmx6SzZmNXRENHljNkI2SDRXMnVVMjQzRVcxS0taRVNfRFQxeW1CUkkyb1dTckd3SHdiam1UdDhHeFE?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2027-01-01T07:13:58.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Christian Walton"
+      ]
+    },
+    {
+      "id": "Y29uZmlybWVkIHRvbSBsYXdyZW5jZSBzaWducyBmb3",
+      "title": "CONFIRMED: Tom Lawrence signs for Derby County - www.footballtransfers.com",
+      "description": "CONFIRMED: Tom Lawrence signs for Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQVBsUGxFTWhTeE1MWTRickxHVklvckdzT0o4NEwwN1pONnhER0ZGd2dIZFBoR0NFM0Z4RXFqRHdyLVdYanpSUS1UY3h0ZlZqdm0wQ2pMekE4ay04ZE9kRE1vRlVObFJBaURrZ2otRHU2S3FocklSUVZFVkk1NmZvajBGN1hVQ0xRQWszbFpqQUQ2X0JFZ1pYb0dGbUtlUQ?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2027-01-01T03:15:11.000Z",
+      "reputation": 48,
+      "likelihood": 65,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Tom Lawrence"
+      ]
+    },
+    {
+      "id": "dHJhbnNmZXJ0cyBkZXJieSBjb3VudHkgYXJyaXYgZX",
+      "title": "Transferts Derby County : arrivées et départs, mercato par mercato - 懂球帝",
+      "description": "Transferts Derby County : arrivées et départs, mercato par mercato &nbsp;&nbsp; 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxY0RQM2RpeFpPcXVaUWVmaEtjM3JjYnNTMndnekU4RVI5QUtKVjR5WVljTTEyX0o3T3JLQm55QW9QTXdTX3ZhUk5MV3Zvclo3TGZua1FIbmJ5TERGZ0Jj?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-31T08:00:00.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "fr",
+      "overseas": true,
       "players": []
     },
     {
@@ -132,6 +265,23 @@
       "overseas": false,
       "players": [
         "Former Celtic"
+      ]
+    },
+    {
+      "id": "am9obiBldXN0YWNlIG1ha2VzIGRlcmJ5IGNvdW50eS",
+      "title": "John Eustace makes Derby County transfer window promise as Turki Alalshikh takeover looms - Yardbarker",
+      "description": "John Eustace makes Derby County transfer window promise as Turki Alalshikh takeover looms &nbsp;&nbsp; Yardbarker",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObzA0XzZSdlhVNC1GSFNoYlRqZlp6Rzl4T0JjbUxCY1JwNlFPSEtRNlR4ZG9lZ3hUTWN4aXFOWGVCMlZlb0szUktDSS1xSllGREk1bFlXNVNBZlloTGVFaDZLUlh6TDRuYV9INjBham5NcjVKNEpPTTFoVnJWM2xWZVZmajByTWU2aXliY0NHWUdhbUx5dng3ZmJNM0c2OV82WHJOU1hPU1hMRk9DNkxGMm42NzR4LUVCYkw1QjFKMGt2SVhYcHJyNGdENjlvQmlCYlhheTFRcTB0Zmw2a0tKbVBfbnl3alQtdnVWa0lQSQ?oc=5",
+      "source": "Yardbarker",
+      "published": "2026-12-29T13:02:40.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Turki Alalshikh"
       ]
     },
     {
@@ -193,6 +343,23 @@
       "edition": "de",
       "overseas": true,
       "players": []
+    },
+    {
+      "id": "ZGVyYnkgY291bnR5IGJsYWNrYnVybiByb3ZlcnMgMT",
+      "title": "Derby County - Blackburn Rovers, 16.11.1901 - First Division (- 91/92) - Spielbericht - Transfermarkt",
+      "description": "Derby County - Blackburn Rovers, 16.11.1901 - First Division (- 91/92) - Spielbericht &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYlY2QnhUV2hVUV9WSXhPdlYzVl9XVmdaODR2WWJmMVpmNFlNckZ2Z1ZvMjZYcXdlaktQSmRRX05rUmljSF9BRnFKcGhoRUtkeU1QZENHX1NMYkxDelZLdW9JdHItb3k2TEpsX2o2MDY5WkFsWmc2SXc4eWEwTmRQZnhOSEI2NFFjTEhuOHRR?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-29T00:12:16.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": [
+        "First Division"
+      ]
     },
     {
       "id": "ZGVyYnkgY291bnR5IGZvcm1hIG98VHJhbnNmZXJtYX",
@@ -662,7 +829,7 @@
       "description": "Turki Alalshikh doubles down on Derby County as he sends new message amid takeover bid &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLTRQdTd1elY0LXh3QnF3S3ZSd05xN2Y5dDZTbTJOcXlxQTc3cHppb0g5dDNaOUVibkRFdy16TkhfM0RzWUtzMjRyWFJTMTF4LWZ4a3RpVi1scFc3RlFZNVNVUW9Pa0RocXIybHZXMGJyUUFoRDlRVklSRXhETDk4dG9CTDdMYU5sbThpSGdfbFBfYTl4YTZWXzRRNGU5RzEtd1dNY3c2NHrSAa4BQVVfeXFMTmVmNnJPX1lLQThZNVhfOUh3a1hwVHFIcnlfYjNGZTk4NUxXMTRDMDEtWlNDZkNRb3dfTTU0Zy0tVnZRbE10My1PZ0ZaN0EzM0NBMHZhVzhhSndtNFRKb3V3R1dKM1k0VHlVZXg0SHF5SXJHU2M3TWFqVEZfZmt3eTJpNWQ3aEJvcEY5MVptUUhfV2wzb0ZfTmNNNjZvWUlhbFhVbjhyN0pCNDBfLTBR?oc=5",
       "source": "Derbyshire Live",
-      "published": "2026-12-18T09:30:00.000Z",
+      "published": "2026-12-18T08:00:00.000Z",
       "reputation": 87,
       "likelihood": 76,
       "ratingLabel": "Strong",
