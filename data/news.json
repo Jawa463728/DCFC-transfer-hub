@@ -1,26 +1,13 @@
 {
-  "updatedAt": "2027-01-01T03:57:57.958Z",
+  "updatedAt": "2027-01-01T12:31:04.000Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 55,
-  "targetCount": 7,
+  "storyCount": 45,
+  "targetCount": 6,
   "targets": [
     {
-      "name": "Turki Alalshikh",
-      "score": 49,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Derbyshire Live",
-      "bestSourceScore": 87,
-      "maxLikelihood": 68,
-      "lastMention": "2026-12-22T10:47:00.000Z",
-      "firstSeen": "2026-12-18T15:28:43.321Z",
-      "isNew": false
-    },
-    {
       "name": "Man Utd",
-      "score": 45,
+      "score": 42,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -29,19 +16,6 @@
       "maxLikelihood": 61,
       "lastMention": "2026-12-29T19:06:55.000Z",
       "firstSeen": "2026-12-29T20:38:18.855Z",
-      "isNew": false
-    },
-    {
-      "name": "Former Celtic",
-      "score": 35,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "GlasgowWorld",
-      "bestSourceScore": 48,
-      "maxLikelihood": 43,
-      "lastMention": "2026-12-29T17:00:00.000Z",
-      "firstSeen": "2026-12-30T01:37:29.430Z",
       "isNew": false
     },
     {
@@ -55,6 +29,19 @@
       "maxLikelihood": 51,
       "lastMention": "2026-12-27T17:05:28.000Z",
       "firstSeen": "2026-12-27T20:03:18.200Z",
+      "isNew": false
+    },
+    {
+      "name": "Former Celtic",
+      "score": 33,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "GlasgowWorld",
+      "bestSourceScore": 48,
+      "maxLikelihood": 43,
+      "lastMention": "2026-12-29T17:00:00.000Z",
+      "firstSeen": "2026-12-30T01:37:29.430Z",
       "isNew": false
     },
     {
@@ -98,6 +85,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IG5ldyBzaWduaW5ncyBqYW51YX",
+      "title": "Derby County new signings January 2027: Full list of confirmed transfers in and out, plus net spend - Sports Mole",
+      "description": "Derby County new signings January 2027: Full list of confirmed transfers in and out, plus net spend &nbsp;&nbsp; Sports Mole",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSEVhZzd0MzdWYkZ1NEZiaVNnZ1JQeW5NVjlnU3J1MHhTWGJzSjJqMlVuZWc4bmlSNEFaaFZvdG45VGhXZUE5WHcyYm5vdXRZOUdrZ1otQzZXUTFpTVlSaGwtOEtUc0V6NDlHN1JxUnJJTXdXSmV5ZTNzcFN1SjdfWUppemgwMFRWREQ1Vy0tVk15eTd2Rzl5RVJxZEMwOGtvUUFZTG9VZmhmZ2FvUW1NWGkxTHdMWmtLd21PLWpGNWxEVEpMbmJXNHlRcE1MSnB3VTFSdlBLa2trcmxNM1ltVmV5dnY?oc=5",
+      "source": "Sports Mole",
+      "published": "2027-01-01T08:15:00.000Z",
+      "reputation": 55,
+      "likelihood": 69,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
     {
       "id": "bWFuIHV0ZCByZWFjdCBhZnRlciBiZWluZyBvZmZlcm",
       "title": "Man Utd react after being offered former Derby County player of the year - TEAMtalk",
@@ -148,6 +150,21 @@
       "players": []
     },
     {
+      "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
+      "title": "Derby County Jugend - Transfermarkt",
+      "description": "Derby County Jugend &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNVVubXV6OUYtRm5GZ19hYTFpYTV0dlFnb2JsOHZxdDhIZUFabTZWUzVNN2d4bHV4Wjd0NXlzRW5jU0VfM0ZYS1hHcXJiVkxVb1NNQ1cwM3NLSVNKR1JFcVlkN1ZfUC1adTZNd2piRmwtTXp1eWd4SDdvaVpuNlpXNzZuRQ?oc=5",
+      "source": "Transfermarkt",
+      "published": "2026-12-29T04:24:32.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "de",
+      "overseas": true,
+      "players": []
+    },
+    {
       "id": "ZGVyYnkgY291bnR5IGJ8VHJhbnNmZXJtYXJrdA",
       "title": "Derby County B - Transfermarkt",
       "description": "Derby County B &nbsp;&nbsp; Transfermarkt",
@@ -169,21 +186,6 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWUyZFFsWmFTWFJoLUh3cHV0ZUxKZ19STDFFZzZaS052bC02Ny1DZmdjZnhqN3JDWWJuT0I4VUM5M0dkRDZrUkZRNHRuWWpubUxIQjV0dExNM3NXZDVFZHJ4X3A2WUhyd2NQOUJKX1YzT3ppeU9GT1d0TDJ1V1FVSA?oc=5",
       "source": "Transfermarkt",
       "published": "2026-12-29T02:22:07.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "de",
-      "overseas": true,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IGp1Z2VuZHxUcmFuc2Zlcm1hcm",
-      "title": "Derby County Jugend - Transfermarkt",
-      "description": "Derby County Jugend &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DamhhMWNyTVB6Z0wzZnRwOGtzQ3VaMUlBSFVycjJjbDRqRk5YekZUajNNWWtRUHV4QWVsTXF4SGFrMEEtZWFBOGQ0UkZLWUpZbVJQdWk4MWZKc2RxWmVIdzVWUEFOLXdSX2lEbGFtOFhZeHZ2TzFkdWJR?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-28T13:14:55.000Z",
       "reputation": 48,
       "likelihood": 43,
       "ratingLabel": "Speculative",
@@ -802,181 +804,6 @@
       "edition": "gb",
       "overseas": false,
       "players": []
-    },
-    {
-      "id": "YmxhY2tidXJuIHJvdmVycyBkZXJieSBjb3VudHkgcH",
-      "title": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 - ToffeeWeb",
-      "description": "Blackburn Rovers-Derby County: Pronostico e Quote Championship – 12/12/2026 &nbsp;&nbsp; ToffeeWeb",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUtpRlR2VERaSUNCWHJ6bGJDRTlzNkJ2S1B5cjZQV2JoUEM0Q0xoNzRnTXo0YUQ3YXNQQXdDbnVxUEtBdkViNUw0VmtMSjRFR3N4UVVUQXMzMGo5aUM3NDY4WUloaFZ5M1FuVmRRX1lVYkdFcDVpc2Z4dE5hT1RYYlpScmRIb0d4QzZhcWYxTWN1OEtCd29lby1uLUExWkNaVWxpQw?oc=5",
-      "source": "ToffeeWeb",
-      "published": "2026-12-11T10:01:58.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "it",
-      "overseas": true,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHUyMXMgMiBicmVudGZvcmQgYi",
-      "title": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game - Brentford FC",
-      "description": "Derby County U21s 2 Brentford B 1: Giscombe on target as Bees lose final Premier League Cup group game &nbsp;&nbsp; Brentford FC",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbS1LTzZhUkR4VzlBbVVITVBxLWdfR2h2WVF1cVpyZ0g5V2ppWTZ4eE42SDlOLUhRa1VCYWJtZVlieS1PcmtGOG5SclUxMmR3aFdlYWhXaEJCOGpZdlFiTHZhZWpZYmQ1eENwWkFmZXdtZXVaTEdHLTRyYVIwV1otcEllOW1rb0UtMENMbXZscm5LdzBleW9IU2xEenlLdzNpOXFZTlBLd3pQWWhmdzBxOUJUXzVJQlN6?oc=5",
-      "source": "Brentford FC",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 48,
-      "likelihood": 51,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "YWNhZGVteSBoYWxsaXdlbGwgaGVhZHMgb24gbG9hbi",
-      "title": "ACADEMY: Halliwell heads on loan with Stalybridge - Derby County",
-      "description": "ACADEMY: Halliwell heads on loan with Stalybridge &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjhJOFRpa1BrbTAxTmRGNG1mVTZSZVhsYWJ5Y3BITTJWZE9jUzhhMlJlM2xIcTVqMEhSbFRkbDZsWEZEU05NM2NZX0hOemxHREstaFZTNFdCUldJM2ZiUXVGbWlSdmVwOG9DbTVGSFVROVR6SzBVam54bnk3Q3pHWmE1Z2x6RmNhYWRzWg?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZXggbWFuIGNpdHkgYWR2aXNlciBpc3N1ZXMgdmVyZG",
-      "title": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' - Derbyshire Live",
-      "description": "Ex-Man City adviser issues verdict on Turki Alalshikh's Derby County bid and what's 'restricted' &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMmIwcHl4b3Z6RHBwQWVZYnJzN1M5NV9iSlFfRXJZcm9DY0lrZjBVN3VDTzFMSXVZcmVMVDQ1eW10WVNmaTJKVjBaTzQtVmNSd054eVZjR0pLNnEzbmpXeXdMdEZsRXdua0ZIemc0ODBPZDJpRDFJbU5qM3NQU3hPbG5XNU9XeDM2NU00ZjFTSTZjUDBRUl9MbGUwQmN1Q0lpcHZhdkZHVnF3a09V?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 76,
-      "ratingLabel": "Strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZXZlbnRzIGRlY2VtYmVyIHNpZ25pbmcgc2Vzc2lvbi",
-      "title": "EVENTS: December Signing Session Sold Out - Derby County",
-      "description": "EVENTS: December Signing Session Sold Out &nbsp;&nbsp; Derby County",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQd1V3TXBXOWtkV1ZEU3BoSGloRURHZ1ZPUkllVFotLTNPb1dVSTRkcFlQMTc3dWpKUmY0VGNvZFo4UFJvYXNGcXJfY0p2czhKTW5DX0hYeGFVX2FRNzFESkJSUkd5endQQXczaDRxUWhNMjZHNkhFdTFMcnF5aVVYcHhOVlJIbVppX0JKY2Ewemt6N3hEMXJEYWJNNjY5RGwzcnZ5Y201SVhwb3ozZ1c1OVpHMGY?oc=5",
-      "source": "Derby County",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 99,
-      "likelihood": 75,
-      "ratingLabel": "Strong",
-      "status": "confirmed",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "December Signing Session Sold"
-      ]
-    },
-    {
-      "id": "dHVya2kgYWxhbHNoaWtoIGZhY2VzIG5ldyBodXJkbG",
-      "title": "Turki Alalshikh faces new hurdle in Derby County takeover bid - Football League World",
-      "description": "Turki Alalshikh faces new hurdle in Derby County takeover bid &nbsp;&nbsp; Football League World",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ3R2TTd2VjlZV09oOFRUYkJXM0ZNbTJfLTFOblpXWjVVeTcyNFVpU0R4b2lJV3dsVmctYkhjN1VLSDhYM3l3dTZqaTljNWt0WDRfWW9FMkUzNDZBbDRPZW1fejdScVZwaUxSUEZRdVZKbW44TDhhU0dpX0pkalMyLWdTcXo2QS1ybkttNGhIc3FULUEySHZreDRWbGk?oc=5",
-      "source": "Football League World",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 61,
-      "likelihood": 59,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Turki Alalshikh"
-      ]
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHByZXNzIGNvbmZlcmVuY2Ugbm",
-      "title": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk - Derbyshire Live",
-      "description": "Derby County press conference notes as blow confirmed and transfer plans intensify amid takeover talk &nbsp;&nbsp; Derbyshire Live",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjdIWHZiNG5wM0doX1MyMDE1dGJMRXpNVUoxdm1WNUYzcmp3SXBBMkF0YnZrSmVuTE4wNlBuZnBRU040Zm5IT25UbHFSb1IyaVNVbE9sYkw1TkU2R1pXVXBMVFJJYWpwM2hpejUxMC0teEVDenFhd3IyT2VXY2xhd2hBeWJEcFVQUjBERTlXbEVMVnEtSHFsODdWWWM0Q1phRnJXUkRONTg0bVpLektz?oc=5",
-      "source": "Derbyshire Live",
-      "published": "2026-12-11T08:00:00.000Z",
-      "reputation": 87,
-      "likelihood": 90,
-      "ratingLabel": "Very strong",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": []
-    },
-    {
-      "id": "ZGVyYnkgY291bnR5IHN1YiAyMSBmYyBicmVudGZvcm",
-      "title": "Derby County Sub-21 - FC Brentford U21, 11/12/2026 - Premier League Cup - Ficha de jogo - Transfermarkt",
-      "description": "Derby County Sub-21 - FC Brentford U21, 11/12/2026 - Premier League Cup - Ficha de jogo &nbsp;&nbsp; Transfermarkt",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHX2ZMYUtfSnZHQjFmTmk2Zy1iOGV4MlZzYlM5bG5qVzk1d1JxeHQwb0hIU2d5bjBVYUdkRXJfUnBtcWptdUxibnZpTTJEVk1FV0xGT0drVHdjSTJDQ2FTa0VKajlKaHFva0lqS25UTmpEUXBlQVhZ?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-11T06:48:05.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "pt",
-      "overseas": true,
-      "players": []
-    },
-    {
-      "id": "bWVyY2F0byBwcmVkaXR0aXZvIGJsYWNrYnVybiByb3",
-      "title": "Mercato Predittivo Blackburn Rovers vs Derby County – Valore Equo Contratti Sì/No e Analisi | All Football - 懂球帝",
-      "description": "Mercato Predittivo Blackburn Rovers vs Derby County – Valore Equo Contratti Sì/No e Analisi | All Football &nbsp;&nbsp; 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OVDhQdnlFS2g3cWk5NGVuQW1rbjcwOUluUktwRExobmJRR2pRN3VzUHAwS2JrQ2Q0Zm9kLUVwZmhRNzRDOVp3SUJ5ZE1iUGNheGh2dmg3WlM3Q0NsTEFLMGZOb1FFS1VqeUxvTg?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-11T05:23:17.000Z",
-      "reputation": 96,
-      "likelihood": 73,
-      "ratingLabel": "Watch",
-      "status": "rumour",
-      "edition": "it",
-      "overseas": true,
-      "players": [
-        "Valore Equo Contratti"
-      ]
-    },
-    {
-      "id": "bWVyY2FkbyBkZSBwcmVkaWNjaSBuIGJsYWNrYnVybi",
-      "title": "Mercado de Predicción Blackburn Rovers vs Derby County – Precio Justo de Contratos Sí/No y Estrategia | All Football - 懂球帝",
-      "description": "Mercado de Predicción Blackburn Rovers vs Derby County – Precio Justo de Contratos Sí/No y Estrategia | All Football &nbsp;&nbsp; 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwaUZZOU9TaUlGQndtNUkzRGRCZG5vdmI4RVV3ZG1QUGdJbC1nbWN1VGVmM291SlFOczE3VGFFOHVTQ1l3c1VuNUdTaFpjYXpLY0E0ZllTNlozT0pvOW1fN0RJNS13OXprVllQTA?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-11T05:23:14.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "es",
-      "overseas": true,
-      "players": [
-        "Precio Justo"
-      ]
-    },
-    {
-      "id": "bWVyY2FkbyBkZSBwcmV2aXMgbyBibGFja2J1cm4gcm",
-      "title": "Mercado de Previsão Blackburn Rovers vs Derby County – Preço Justo Sim/Não e Estratégia | All Football - 懂球帝",
-      "description": "Mercado de Previsão Blackburn Rovers vs Derby County – Preço Justo Sim/Não e Estratégia | All Football &nbsp;&nbsp; 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kcm51R3lFY0RuckxfMlRQbVpnc2dVWHNQOTg2eGxRclRvUl9vYk9raXg1N2w2Y2xNZEpkaEFUN3FRdkc5S25SR1JPSmtFQlVBQ0xZM08zcER5bk5fYUNFdHloUUlsU25MVWlfRw?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-11T05:18:03.000Z",
-      "reputation": 48,
-      "likelihood": 43,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "pt",
-      "overseas": true,
-      "players": [
-        "Preço Justo Sim"
-      ]
     }
   ]
 }
