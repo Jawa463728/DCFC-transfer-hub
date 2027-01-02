@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T08:13:48.053Z",
+  "updatedAt": "2027-01-02T15:27:02.294Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 52,
+  "storyCount": 54,
   "targetCount": 9,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 65,
+      "score": 64,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 2,
@@ -16,11 +16,11 @@
       "maxLikelihood": 68,
       "lastMention": "2027-01-01T18:34:57.000Z",
       "firstSeen": "2027-01-01T20:23:57.287Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Tom Lawrence",
-      "score": 48,
+      "score": 46,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -29,20 +29,7 @@
       "maxLikelihood": 65,
       "lastMention": "2027-01-01T03:15:11.000Z",
       "firstSeen": "2027-01-01T20:23:57.287Z",
-      "isNew": true
-    },
-    {
-      "name": "Christian Walton",
-      "score": 41,
-      "status": "Watch",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "www.footballtransfers.com",
-      "bestSourceScore": 48,
-      "maxLikelihood": 32,
-      "lastMention": "2027-01-01T07:13:58.000Z",
-      "firstSeen": "2027-01-01T20:23:57.287Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Man Utd",
@@ -55,6 +42,19 @@
       "maxLikelihood": 61,
       "lastMention": "2026-12-29T19:06:55.000Z",
       "firstSeen": "2026-12-29T20:38:18.855Z",
+      "isNew": false
+    },
+    {
+      "name": "Christian Walton",
+      "score": 39,
+      "status": "Watch",
+      "independentReports": 1,
+      "totalStories": 1,
+      "bestSource": "www.footballtransfers.com",
+      "bestSourceScore": 48,
+      "maxLikelihood": 32,
+      "lastMention": "2027-01-01T07:13:58.000Z",
+      "firstSeen": "2027-01-01T20:23:57.287Z",
       "isNew": false
     },
     {
@@ -94,7 +94,7 @@
       "maxLikelihood": 43,
       "lastMention": "2026-12-29T00:12:16.000Z",
       "firstSeen": "2027-01-01T20:23:57.287Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "name": "Lancashire Evening Post",
@@ -125,6 +125,21 @@
   ],
   "stories": [
     {
+      "id": "Y29uZmlybWVkIGMgaG91cmloYW5lIHNpZ25zIGZvci",
+      "title": "CONFIRMED: C. Hourihane signs for Derby County - www.footballtransfers.com",
+      "description": "CONFIRMED: C. Hourihane signs for Derby County &nbsp;&nbsp; www.footballtransfers.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb3A5SVNKU2dhc3F3b1Q5MFVLbjBlSGVvZU9Jdlp2R2pGMXlueUV0ZElFQ21oYkppejNWZ1VpbkwzU2JCcHFsZ3BqZy16TThMbnd6Z3FIZERET0VxTTRaUjdDNDlMMURxeFpVa2pvSlpsSjdJVElscmVnV1BBVEMxZldyVl9WcW1PSTdTZlFVVDZma3JyaE50eUduN0NRTjhMWlh4UGVqZGVhQQ?oc=5",
+      "source": "www.footballtransfers.com",
+      "published": "2027-01-02T00:41:06.000Z",
+      "reputation": 48,
+      "likelihood": 65,
+      "ratingLabel": "Watch",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
+    },
+    {
       "id": "dHVya2kgYWxhbHNoaWtoIGNvbmZyb250ZWQgYnkgZG",
       "title": "Turki Alalshikh confronted by Derby County reality as John Eustace drops transfer hint - Derbyshire Live",
       "description": "Turki Alalshikh confronted by Derby County reality as John Eustace drops transfer hint &nbsp;&nbsp; Derbyshire Live",
@@ -140,6 +155,21 @@
       "players": [
         "Turki Alalshikh"
       ]
+    },
+    {
+      "id": "Zml2ZSBwbGF5ZXJzIGRlcmJ5IGNvdW50eSBjb3VsZC",
+      "title": "Five players Derby County could sign in the January transfer window - Sports & Betting News - bet365",
+      "description": "Five players Derby County could sign in the January transfer window &nbsp;&nbsp; Sports & Betting News - bet365",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONTdhOGtjMHQ1YVg4ZkpuOGF2eFhRMkx2eUZCaGQzQmF5emNDWjhmQVBtTTZpS093YVZtMFdtbEpjaEdHZkdiODd4cE14SDVKal9nZGNUeFdXZnExVTdWcUVpd0hOc3BuTWwyOUxMNmNnbHpWQzhodmtFLW1xMkRaZjRzSFJ5aXNNSUJ5YW1oQnJ0eWxNeWFPWWlTRFk0azRUYjU1ZGZqZ0pLWDBSemJfTS1aZVFMdjlrdkFVUlNVYldaSm5jbHhNWlFn?oc=5",
+      "source": "Sports & Betting News - bet365",
+      "published": "2027-01-01T12:36:34.000Z",
+      "reputation": 48,
+      "likelihood": 32,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": []
     },
     {
       "id": "Zml2ZSBwbGF5ZXJzIGRlcmJ5IGNvdW50eSBjb3VsZC",
@@ -540,7 +570,7 @@
       "description": "John Eustace makes his Derby County transfer point and answers takeover question &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVkFzN3kzVnJ6My1KYnFWQVVjdkQ2UVNiMTdUaDJ0VklFU0FHN29hMEVqMGs4RUd2VXVNXzNuY0luRnJlOG9TS3NFaFZzTmZVYlJFMkszSmpRU081ZS00SmlnTmM3Qld1YmFZNlh1c2hmeEhzdGtEeXdwSzZDTHNxUV9CWS1HMEtWRV9zZUpvNVo3aFc1WEtDMVFCcG1xVnZXcEo2OdIBqgFBVV95cUxQY3pMUVdxcTRGaW5OT01LVF9hbHVJRGJwS3JiT2NyZUpuQ0Y0NEFGdGxSODQyXzE3TTFhRXdqdFkwbVAyNmdmZXRYSV9kSE91aUtYTm5fSGRCWlp2T0RsQ0tQTHFfNFV5VXF4MFAxUks3S2JEZTFHVy1qekdLZENwSmdxZkhxaWZ5cnhsanNEbEd6NFVLby1aVG5rZ2NDaWZyRkZJRHhkSWxhQQ?oc=5",
       "source": "Derbyshire Live",
-      "published": "2026-12-24T09:45:00.000Z",
+      "published": "2026-12-24T08:00:00.000Z",
       "reputation": 87,
       "likelihood": 68,
       "ratingLabel": "Watch",
