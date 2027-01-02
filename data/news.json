@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:23:57.287Z",
+  "updatedAt": "2027-01-02T01:25:51.512Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 52,
@@ -7,20 +7,20 @@
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 68,
+      "score": 67,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 2,
       "bestSource": "Derbyshire Live",
       "bestSourceScore": 87,
       "maxLikelihood": 68,
-      "lastMention": "2027-01-01T18:34:00.000Z",
+      "lastMention": "2027-01-01T18:34:57.000Z",
       "firstSeen": "2027-01-01T20:23:57.287Z",
       "isNew": true
     },
     {
       "name": "Tom Lawrence",
-      "score": 51,
+      "score": 49,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Christian Walton",
-      "score": 44,
+      "score": 43,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -143,7 +143,7 @@
       "description": "Turki Alalshikh confronted by Derby County reality as John Eustace drops transfer hint &nbsp;&nbsp; Derbyshire Live",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRDNGTlhlRFliMlpRSXFHYmJLNHJZaUpiVnJrU3Y4MW1LZ2k4TldaYW5fa0dCZHVuaFpEdWpsQWtoT2xjbEUwUU9kRzhGQmxJUjhKbzhfX19JcUROX2tzMzZzRnMwRWtrLU8wYTlzYkUyZUd5S0o3dWlKMmRBcmFIMDVwM1RmekduZ1Jlc1EwNW9BOUVQaldFcUpOWGhGNm5aMGNPMWM1ZFRNQk01?oc=5",
       "source": "Derbyshire Live",
-      "published": "2027-01-01T18:34:00.000Z",
+      "published": "2027-01-01T18:34:57.000Z",
       "reputation": 87,
       "likelihood": 68,
       "ratingLabel": "Watch",
@@ -496,7 +496,7 @@
       "likelihood": 32,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": [
         "Dominic Iorfa"
@@ -869,7 +869,7 @@
       "likelihood": 46,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "gb",
+      "edition": "us",
       "overseas": false,
       "players": [
         "Jacob Shilton"
