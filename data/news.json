@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T15:27:02.294Z",
+  "updatedAt": "2027-01-02T20:14:21.029Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
-  "storyCount": 54,
+  "storyCount": 55,
   "targetCount": 9,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 64,
+      "score": 62,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 2,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Tom Lawrence",
-      "score": 46,
+      "score": 45,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -46,7 +46,7 @@
     },
     {
       "name": "Christian Walton",
-      "score": 39,
+      "score": 38,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -124,6 +124,21 @@
     }
   ],
   "stories": [
+    {
+      "id": "ZGVyYnkgY291bnR5IHBsYW50aWxsYSBkZXRhbGxhZG",
+      "title": "Derby County - Plantilla detallada 1929/30 (Galería) - Transfermarkt",
+      "description": "Derby County - Plantilla detallada 1929/30 (Galería) &nbsp;&nbsp; Transfermarkt",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT090YjllSlhnRUpNM0tMYXhzWmRDZmNpeWt3aVJwOEtPYTdxNHdnaG5HWGZValppRDU4b21BU1FMckR5clA0UWFvM2taYWpfeGVwQXdLMnMxQkRfQW1zTlU3Zm5zTHoyUTE4NHFFdmMzOUROMnpqdmw5NDA3Nng0OXIwWjlzeW80X0E?oc=5",
+      "source": "Transfermarkt",
+      "published": "2027-01-02T07:40:45.000Z",
+      "reputation": 48,
+      "likelihood": 43,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "es",
+      "overseas": true,
+      "players": []
+    },
     {
       "id": "Y29uZmlybWVkIGMgaG91cmloYW5lIHNpZ25zIGZvci",
       "title": "CONFIRMED: C. Hourihane signs for Derby County - www.footballtransfers.com",
@@ -858,6 +873,23 @@
       ]
     },
     {
+      "id": "c291cmNlcyBkZXJieSBjb3VudHkgam9pbmVkIGJ5IG",
+      "title": "Sources: Derby County joined by Fulham and Coventry City in race to sign Jacob Shilton - Football Insider",
+      "description": "Sources: Derby County joined by Fulham and Coventry City in race to sign Jacob Shilton &nbsp;&nbsp; Football Insider",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOGJvZzE3Z3VjRGNVV1ZrNC1FdHFXSWhMaXRseXBMMjlKVmNrLWV3T1hnQmdEQnlubXo4ejVZQnZVbW5vVGQ3bFR4el9WX0hMX0szLTJOUEd5bUpvMGYzR3VjdDRnOS1ZMXBGRTMtQXdrbDJ6Vll5VjdqWE90eTRZUlo5UFNSLU9BTFAzb2NTX1JvUTdGM0RuS2c3ck9jMFJJaUpGelNLNlJOWmxHdWlEcjlMb1VzOXBueEoyeGZUQXpERUJkU1ducDJ1SEY5QjFIRnVlS21fWQ?oc=5",
+      "source": "Football Insider",
+      "published": "2026-12-17T08:00:00.000Z",
+      "reputation": 53,
+      "likelihood": 46,
+      "ratingLabel": "Speculative",
+      "status": "rumour",
+      "edition": "gb",
+      "overseas": false,
+      "players": [
+        "Jacob Shilton"
+      ]
+    },
+    {
       "id": "ZGVyYnkgY291bnR5IGFjYWRlbXkgZ3JhZHVhdGUgYX",
       "title": "Derby County academy graduate Archie Brown eyed for sensational Man Utd transfer - Derbyshire Live",
       "description": "Derby County academy graduate Archie Brown eyed for sensational Man Utd transfer &nbsp;&nbsp; Derbyshire Live",
@@ -873,23 +905,6 @@
       "players": [
         "Archie Brown",
         "Man Utd"
-      ]
-    },
-    {
-      "id": "c291cmNlcyBkZXJieSBjb3VudHkgam9pbmVkIGJ5IG",
-      "title": "Sources: Derby County joined by Fulham and Coventry City in race to sign Jacob Shilton - Football Insider",
-      "description": "Sources: Derby County joined by Fulham and Coventry City in race to sign Jacob Shilton &nbsp;&nbsp; Football Insider",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOGJvZzE3Z3VjRGNVV1ZrNC1FdHFXSWhMaXRseXBMMjlKVmNrLWV3T1hnQmdEQnlubXo4ejVZQnZVbW5vVGQ3bFR4el9WX0hMX0szLTJOUEd5bUpvMGYzR3VjdDRnOS1ZMXBGRTMtQXdrbDJ6Vll5VjdqWE90eTRZUlo5UFNSLU9BTFAzb2NTX1JvUTdGM0RuS2c3ck9jMFJJaUpGelNLNlJOWmxHdWlEcjlMb1VzOXBueEoyeGZUQXpERUJkU1ducDJ1SEY5QjFIRnVlS21fWQ?oc=5",
-      "source": "Football Insider",
-      "published": "2026-12-17T08:00:00.000Z",
-      "reputation": 53,
-      "likelihood": 46,
-      "ratingLabel": "Speculative",
-      "status": "rumour",
-      "edition": "gb",
-      "overseas": false,
-      "players": [
-        "Jacob Shilton"
       ]
     },
     {
