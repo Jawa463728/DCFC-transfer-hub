@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T01:25:51.512Z",
+  "updatedAt": "2027-01-02T08:13:48.053Z",
   "deadline": "2026-09-01T23:00:00+01:00",
   "scanIntervalMinutes": 5,
   "storyCount": 52,
-  "targetCount": 10,
+  "targetCount": 9,
   "targets": [
     {
       "name": "Turki Alalshikh",
-      "score": 67,
+      "score": 65,
       "status": "Developing",
       "independentReports": 2,
       "totalStories": 2,
@@ -20,7 +20,7 @@
     },
     {
       "name": "Tom Lawrence",
-      "score": 49,
+      "score": 48,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -33,7 +33,7 @@
     },
     {
       "name": "Christian Walton",
-      "score": 43,
+      "score": 41,
       "status": "Watch",
       "independentReports": 1,
       "totalStories": 1,
@@ -120,19 +120,6 @@
       "maxLikelihood": 32,
       "lastMention": "2026-12-25T03:45:43.000Z",
       "firstSeen": "2026-12-20T04:59:32.594Z",
-      "isNew": false
-    },
-    {
-      "name": "Nat Phillips Return",
-      "score": 29,
-      "status": "Fading",
-      "independentReports": 1,
-      "totalStories": 1,
-      "bestSource": "Howl.link",
-      "bestSourceScore": 48,
-      "maxLikelihood": 32,
-      "lastMention": "2026-12-23T07:21:33.000Z",
-      "firstSeen": "2026-12-25T02:36:22.755Z",
       "isNew": false
     }
   ],
@@ -869,7 +856,7 @@
       "likelihood": 46,
       "ratingLabel": "Speculative",
       "status": "rumour",
-      "edition": "us",
+      "edition": "gb",
       "overseas": false,
       "players": [
         "Jacob Shilton"
